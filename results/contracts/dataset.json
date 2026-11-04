@@ -1,0 +1,110 @@
+{
+  "accessed_on": "2026-11-04",
+  "dataset_id": "en05-synthetic-days-v1",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Original invented T2 assets, weather and participation; no empirical validation.",
+    "Availability intervals are not physical capacity guarantees. No market or customer-control qualification.",
+    "Charging input power is exclusively owned by this export; reject duplicate physical controls."
+  ],
+  "parent_dataset_ids": [],
+  "payload": {
+    "artifact_id": "en05-cases-v1",
+    "hash_scope": "payload",
+    "locator": "data/main-cases.json.gz",
+    "sha256": "4dc760f4bb10380cc718b13050904b5da59eef4d90c12679f0a22e49b7613dc6"
+  },
+  "project_id": "EN-05",
+  "rights": {
+    "allowed_uses": [
+      "private research",
+      "offline verification"
+    ],
+    "basis": "Original invented fixtures for user-authorized private research development",
+    "redistribution": "requires_review",
+    "status": "permission_confirmed"
+  },
+  "row_count": 60,
+  "schema_version": "0.1.0",
+  "sensitivity": "synthetic_only",
+  "source_url": "urn:en05:original-synthetic-event-days:v1",
+  "source_version": "1.0.0",
+  "split_policy": {
+    "deduplication_policy": "Disjoint generator seeds/dates; exact disturbance fingerprints independently checked",
+    "grouping_key": "whole event-day, including every device and stress variant",
+    "holdout_access_policy": "Materialized after pilot decisions and main protocol; no main-outcome tuning",
+    "time_policy": "Pilot 2030-01-01..09 seed 50100; main dates 2030-04-11..06-09 seed 60200, with all holdout cases materialized only at main freeze. Calibration seed 77000 independent of both event-day generators and disturbance seed 99000. No external data and no main-outcome controller tuning."
+  },
+  "splits": [
+    {
+      "name": "standard-mix",
+      "record_ids": [
+        "main-000",
+        "main-001",
+        "main-002",
+        "main-003",
+        "main-004",
+        "main-005",
+        "main-006",
+        "main-007",
+        "main-008",
+        "main-009",
+        "main-010",
+        "main-011",
+        "main-012",
+        "main-013",
+        "main-014",
+        "main-015",
+        "main-016",
+        "main-017",
+        "main-018",
+        "main-019",
+        "main-020",
+        "main-021",
+        "main-022",
+        "main-023"
+      ]
+    },
+    {
+      "name": "heldout-mix",
+      "record_ids": [
+        "main-024",
+        "main-025",
+        "main-026",
+        "main-027",
+        "main-028",
+        "main-029",
+        "main-030",
+        "main-031",
+        "main-032",
+        "main-033",
+        "main-034",
+        "main-035",
+        "main-036",
+        "main-037",
+        "main-038",
+        "main-039",
+        "main-040",
+        "main-041",
+        "main-042",
+        "main-043",
+        "main-044",
+        "main-045",
+        "main-046",
+        "main-047",
+        "main-048",
+        "main-049",
+        "main-050",
+        "main-051",
+        "main-052",
+        "main-053",
+        "main-054",
+        "main-055",
+        "main-056",
+        "main-057",
+        "main-058",
+        "main-059"
+      ]
+    }
+  ]
+}

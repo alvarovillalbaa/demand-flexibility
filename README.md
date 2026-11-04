@@ -5,6 +5,8 @@ Last updated: 2026-11-04
 EN-05: offline, service-constrained demand-flexibility SDK and synthetic
 counterfactual benchmark. Python 3.11+; standard library only.
 
+Current publication and proof limits: [release status](docs/release-status.json).
+
 ```sh
 PYTHONPATH=src python3.12 -m demand_flexibility demo
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
@@ -21,5 +23,9 @@ Simulation results establish behavior of the declared model only.
 The delivery includes thermal demand, interruptible/noninterruptible jobs and
 charging obligations. Charging is owned exclusively by this SDK in its exports;
 a consumer must reject another export of the same physical control variable.
+The main study retains 1920 runs on 60 event-days. It demonstrates load shifting
+in its invented model; total-horizon energy is conserved, and late departures
+can still prevent service completion. Correlation-aware calibration remains
+inconclusive under the declared paired uncertainty test.
 No real customer control, market qualification or capacity guarantee is implied.
 No code redistribution license is assigned.

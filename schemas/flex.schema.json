@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:en05:flex:1.0.0",
+  "title": "EN-05 domain records; trajectory feasibility is a separate semantic gate",
+  "oneOf": [
+    {"$ref": "#/$defs/asset"}, {"$ref": "#/$defs/envelope"}, {"$ref": "#/$defs/portfolio"},
+    {"$ref": "#/$defs/request"}, {"$ref": "#/$defs/schedule"}, {"$ref": "#/$defs/delivery"}
+  ],
+  "$defs": {
+    "series": {"type": "array", "minItems": 1, "items": {"type": "number", "minimum": 0}},
+    "asset": {
+      "title": "FlexAsset",
+      "type": "object",
+      "required": ["asset_id", "physical_id", "control_variable", "control_owner", "type", "model_version", "quantum_kwh", "efficiency", "max_units", "available", "state", "uncertainty"],
+      "properties": {
+        "type": {"enum": ["thermal", "job", "charging"]},
+        "asset_id": {"type": "string", "minLength": 1}, "physical_id": {"type": "string", "minLength": 1},
+        "control_owner": {"type": "string", "minLength": 1}, "control_variable": {"const": "input_power_kw"},
+        "state": {"type": "object", "required": ["at_utc", "initial_thermal_kwh", "remaining_useful_kwh"]},
+        "uncertainty": {"type": "object", "required": ["physical_parameters", "participation", "calibration_split"]},
+        "model_version": {"const": "1.0.0"}, "quantum_kwh": {"type": "number", "exclusiveMinimum": 0},
+        "efficiency": {"type": "number", "exclusiveMinimum": 0}, "max_units": {"type": "integer", "minimum": 1},
+        "available": {"type": "array", "minItems": 1, "items": {"type": "boolean"}},
+        "arrival": {"type": "integer", "minimum": 0}, "deadline": {"type": "integer", "minimum": 1},
+        "required_units": {"type": "integer", "minimum": 1}, "initial_units": {"type": "integer", "minimum": 0},
+        "capacity_units": {"type": "integer", "minimum": 1}, "interruptible": {"type": "boolean"}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"const": "thermal"}}}, "then": {"required": ["capacity_units", "initial_units", "lower_temperature_c", "heat_capacity_kwh_per_k"]}, "else": {"required": ["arrival", "deadline", "required_units"]}},
+        {"if": {"properties": {"type": {"const": "job"}}}, "then": {"required": ["interruptible"]}}
+      ]
+    },
+    "scenario": {
+      "type": "object", "required": ["schema_version", "scenario_id", "start_utc", "source_timezone", "dst_policy", "interval_s", "simulator_s", "steps", "event", "heat_units", "uncontrolled_kw"],
+      "properties": {
+        "schema_version": {"const": "1.0.0"}, "source_timezone": {"const": "UTC"},
+        "start_utc": {"type": "string", "format": "date-time", "pattern": "Z$"},
+        "steps": {"type": "integer", "minimum": 1}, "interval_s": {"type": "integer", "minimum": 1},
+        "simulator_s": {"type": "integer", "minimum": 1},
+        "event": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 0}},
+        "heat_units": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 0}},
+        "uncontrolled_kw": {"$ref": "#/$defs/series"}
+      }
+    },
+    "envelope": {
+      "title": "FlexEnvelope", "type": "object",
+      "required": ["type", "schema_version", "asset", "scenario", "snapshot_sha256", "valid_from_utc", "valid_until_utc", "units", "coupling", "initial_state", "uncertainty_method", "validity"],
+      "properties": {
+        "type": {"const": "FlexEnvelope"}, "schema_version": {"const": "1.0.0"},
+        "asset": {"$ref": "#/$defs/asset"}, "scenario": {"$ref": "#/$defs/scenario"},
+        "snapshot_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "valid_from_utc": {"type": "string", "format": "date-time"}, "valid_until_utc": {"type": "string", "format": "date-time"},
+        "units": {"type": "object", "required": ["power", "electrical_energy", "thermal_energy"],
+                  "properties": {"power": {"const": "kW"}, "electrical_energy": {"const": "kWh"}, "thermal_energy": {"const": "kWh_th"}}},
+        "coupling": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "portfolio": {
+      "type": "object", "required": ["type", "schema_version", "envelopes", "uncertainty", "snapshot_sha256"],
+      "properties": {"type": {"const": "FlexPortfolio"}, "schema_version": {"const": "1.0.0"},
+                     "envelopes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/envelope"}},
+                     "uncertainty": {"type": "object", "required": ["method", "samples"],
+                                     "properties": {"method": {"enum": ["joint_empirical", "independent"]},
+                                                    "samples": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": {"type": "boolean"}}}}}}
+    },
+    "request": {
+      "title": "FlexRequest", "type": "object",
+      "required": ["type", "schema_version", "request_id", "start_utc", "end_utc", "interval_s", "requested_reduction_kw", "notice_time_utc", "recovery_horizon_s", "baseline_id", "service_priorities"],
+      "properties": {"type": {"const": "FlexRequest"}, "schema_version": {"const": "1.0.0"},
+                     "requested_reduction_kw": {"type": "number", "minimum": 0}, "baseline_id": {"const": "reference-v1"},
+                     "start_utc": {"type": "string", "format": "date-time"}, "end_utc": {"type": "string", "format": "date-time"},
+                     "notice_time_utc": {"type": "string", "format": "date-time"}, "interval_s": {"type": "integer", "minimum": 1},
+                     "recovery_horizon_s": {"type": "integer", "minimum": 1}}
+    },
+    "schedule": {
+      "title": "FlexSchedule", "type": "object",
+      "required": ["type", "schema_version", "request", "portfolio", "activation_id", "power_kw", "baseline_power_kw", "proposed_power_kw", "remaining_obligation", "fallback_policy", "rejected_asset_ids", "solver_failures"],
+      "properties": {"type": {"const": "FlexSchedule"}, "schema_version": {"const": "1.0.0"},
+                     "request": {"$ref": "#/$defs/request"}, "portfolio": {"$ref": "#/$defs/portfolio"},
+                     "power_kw": {"type": "object", "additionalProperties": {"$ref": "#/$defs/series"}}}
+    },
+    "delivery": {
+      "title": "FlexDelivery", "type": "object",
+      "required": ["type", "schema_version", "scenario_id", "baseline_id", "activation_id", "observed_power_kw", "baseline_power_kw", "event_peak_reduction_kw", "event_mean_reduction_kw", "rebound_kwh", "total_horizon_energy_change_kwh", "service_complete", "service_violation_count", "predictions", "availability_flags", "unrecovered_kwh"],
+      "properties": {"type": {"const": "FlexDelivery"}, "schema_version": {"const": "1.0.0"},
+                     "baseline_id": {"const": "reference-v1"}, "service_complete": {"type": "boolean"},
+                     "observed_power_kw": {"$ref": "#/$defs/series"}, "baseline_power_kw": {"$ref": "#/$defs/series"},
+                     "service_violation_count": {"type": "integer", "minimum": 0}}
+    }
+  }
+}

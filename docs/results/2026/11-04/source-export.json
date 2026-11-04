@@ -1,0 +1,234 @@
+{
+  "CLI_payload_matches": 4,
+  "checks": 13,
+  "commands": [
+    {
+      "arguments": [
+        "-c",
+        "import socket;\ntry: socket.socket()\nexcept RuntimeError: print('network block active')\nelse: raise AssertionError('network available')"
+      ],
+      "exit_code": 0,
+      "output_tail": "network block active\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "output_tail": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.625s\n\nOK\n"
+    },
+    {
+      "arguments": [
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"scheduled\": 1920, \"independent_event_days\": 60, \"heldout_mix_days\": 36, \"paired_baseline_and_exogenous_realizations\": \"PASS\", \"duplicate_disturbance_trajectories\": 0, \"nominal_service_constraints\": \"PASS\", \"independent_decimal_asset_intervals\": 774144, \"maximum_normalized_decimal_residual\": 2.32e-14, \"gate\": 0.001, \"energy_sign_and_rebound_identity\": \"PASS\", \"all_failures_retained\": true, \"service_failures_by_arm\": {\"intertemporal\": 20, \"no_intervention\": 12, \"rule\": 12, \"pointwise\": 12}}\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "demand_flexibility",
+        "estimate",
+        "--input",
+        "examples/estimate-args.json",
+        "--output",
+        "<task-temp>/estimate.json"
+      ],
+      "exit_code": 0,
+      "output_tail": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "demand_flexibility",
+        "compose",
+        "--input",
+        "examples/compose-args.json",
+        "--output",
+        "<task-temp>/compose.json"
+      ],
+      "exit_code": 0,
+      "output_tail": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "demand_flexibility",
+        "schedule",
+        "--input",
+        "examples/schedule-args.json",
+        "--output",
+        "<task-temp>/schedule.json"
+      ],
+      "exit_code": 0,
+      "output_tail": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "demand_flexibility",
+        "verify",
+        "--input",
+        "examples/verify-args.json",
+        "--output",
+        "<task-temp>/verify.json"
+      ],
+      "exit_code": 0,
+      "output_tail": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "demand_flexibility",
+        "demo",
+        "--output",
+        "<task-temp>/demo.json"
+      ],
+      "exit_code": 0,
+      "output_tail": ""
+    },
+    {
+      "arguments": [
+        "scripts/consume.py",
+        "--root",
+        ".",
+        "--artifact",
+        "results/contracts/portfolio.artifact.json"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"accepted_artifact_id\": \"en05-portfolio-v1\", \"payload_sha256\": \"f0d196a6467ae93c1dc865772633bb6b9b279b92730a114843830c4a6129af1a\", \"assets\": 4, \"control_ownership\": \"unique\", \"physical_dispatch_authorized\": false}\n"
+    },
+    {
+      "arguments": [
+        "scripts/study.py",
+        "main",
+        "--replay"
+      ],
+      "exit_code": 0,
+      "output_tail": "021\ncompleted main-022\ncompleted main-023\ncompleted main-024\ncompleted main-025\ncompleted main-026\ncompleted main-027\ncompleted main-028\ncompleted main-029\ncompleted main-030\ncompleted main-031\ncompleted main-032\ncompleted main-033\ncompleted main-034\ncompleted main-035\ncompleted main-036\ncompleted main-037\ncompleted main-038\ncompleted main-039\ncompleted main-040\ncompleted main-041\ncompleted main-042\ncompleted main-043\ncompleted main-044\ncompleted main-045\ncompleted main-046\ncompleted main-047\ncompleted main-048\ncompleted main-049\ncompleted main-050\ncompleted main-051\ncompleted main-052\ncompleted main-053\ncompleted main-054\ncompleted main-055\ncompleted main-056\ncompleted main-057\ncompleted main-058\ncompleted main-059\n{\"attempted\": 1920, \"code_sha256\": \"c1e19370f3b24a054120047efc582c49a3da202703e1a3af486d481c4a82c18a\", \"cpu_energy_measured\": false, \"errors\": 0, \"exact_match\": true, \"external_calls\": 0, \"finished_at_utc\": \"2026-11-04T10:40:00.438430Z\", \"human_labeling_minutes\": 0, \"independent_event_days\": 60, \"ledger_sha256\": \"454714e34c31ca3aa5336d7712327e7ac58fc6045d07b38db9dc6ccfc1d539d9\", \"protocol_sha256\": \"43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c\", \"provider_spend\": 0, \"replay\": true, \"retries\": 0, \"scheduled\": 1920, \"stage\": \"main\", \"started_at_utc\": \"2026-11-04T10:39:35.545794Z\", \"unattempted\": 0, \"valid\": 1920, \"wall_clock_s\": 24.892471291008405}\n"
+    },
+    {
+      "arguments": [
+        "scripts/analyze.py",
+        "main"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"stage\": \"main\", \"H1\": {\"event_days\": 60, \"mean_peak_reduction_fraction\": 0.5114819575582334, \"paired_event_day_ci95\": [0.46496832718009395, 0.5512692778241247], \"all_service_obligations_met\": true, \"target_fraction\": 0.1, \"target_met\": true}, \"H2\": {\"mean_avoided_proposal_violations\": 111.35, \"paired_ci95\": [110.36666666666666, 112.33333333333333], \"scope\": \"Proposal-level temporal violations; all accepted plans pass the gate\"}, \"H3\": {\"mean_independent_minus_joint_brier\": 0.005992753398815791, \"paired_ci95\": [-0.0016301718085010694, 0.01595784554958343]}, \"sample_size\": null}\n"
+    },
+    {
+      "arguments": [
+        "scripts/study.py",
+        "pilot",
+        "--replay"
+      ],
+      "exit_code": 0,
+      "output_tail": "completed pilot-000\ncompleted pilot-001\ncompleted pilot-002\ncompleted pilot-003\ncompleted pilot-004\ncompleted pilot-005\ncompleted pilot-006\ncompleted pilot-007\ncompleted pilot-008\n{\"attempted\": 288, \"code_sha256\": \"7acd5f1403d834521726885f856dbc42ceddb10bde51c2b8b0fa728a97c6204b\", \"cpu_energy_measured\": false, \"errors\": 0, \"exact_match\": true, \"external_calls\": 0, \"finished_at_utc\": \"2026-11-04T10:40:04.637497Z\", \"human_labeling_minutes\": 0, \"independent_event_days\": 9, \"ledger_sha256\": \"0d4abf1975561053a1532e7d28da1ce825c98bbcbc97cd6aa6a236e3c70d71f5\", \"protocol_sha256\": \"0339861d342fc853a067d33427851ccae3445357904a83447056b899a844b2bc\", \"provider_spend\": 0, \"replay\": true, \"retries\": 0, \"scheduled\": 288, \"stage\": \"pilot\", \"started_at_utc\": \"2026-11-04T10:40:01.610745Z\", \"unattempted\": 0, \"valid\": 288, \"wall_clock_s\": 3.0265187080949545}\n"
+    },
+    {
+      "arguments": [
+        "scripts/analyze.py",
+        "pilot"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\"stage\": \"pilot\", \"H1\": {\"event_days\": 9, \"mean_peak_reduction_fraction\": 0.3211462249448432, \"paired_event_day_ci95\": [0.16791026405709567, 0.4701295401656849], \"all_service_obligations_met\": true, \"target_fraction\": 0.1, \"target_met\": true}, \"H2\": {\"mean_avoided_proposal_violations\": 109.88888888888889, \"paired_ci95\": [107.22222222222223, 112.66666666666667], \"scope\": \"Proposal-level temporal violations; all accepted plans pass the gate\"}, \"H3\": {\"mean_independent_minus_joint_brier\": -0.0035234875149198304, \"paired_ci95\": [-0.033960870107015005, 0.01730594635009748]}, \"sample_size\": {\"pilot_paired_sd\": 0.24686450405019686, \"chosen_main_days\": 36, \"approximate_80pct_power_effect\": 0.11520343522342519, \"normal_95pct_halfwidth_at_36\": 0.08064240465639765, \"normal_approx_n_for_10pct_effect\": 48, \"reason\": \"36 >= 30 coverage floor; 3 regimes, 12 held-out asset-mix days. Pilot sensitivity is approximate, not assurance.\"}}\n"
+    }
+  ],
+  "export_and_replay_directories_removed": true,
+  "file_count": 86,
+  "fresh_installation": false,
+  "main_exact_replay": true,
+  "mode": "Gitless byte-identical source export; networking disabled; standard library only",
+  "original_pilot_exact_replay": true,
+  "source_file_sha256": {
+    ".gitignore": "8b79238e4a8c47314831bd23b2f728b22b1a038a3ca4c30a2e1ef29005a450e3",
+    "AGENTS.md": "deee365106600f82e9e2e3abc6ec047a166c6ceeed6cf174b9d41cd7d7e63dad",
+    "README.md": "34d12f146f169e440468ddc6f16001405c9b7096e526b8a341821e0312327197",
+    "configs/environment.json": "c05c30e109e387c0909f6787c26201930a4d36ec6e88570906ec695c00518e43",
+    "configs/intertemporal.json": "5840a11706ad58ac3c8d3423783cf0281f56c767536bb07cfefe9412de1eb5c9",
+    "configs/no_intervention.json": "f7eb42c23118d455c6cd3a1f9613eaf55ecce7fba59d92759b88335f2b1da37b",
+    "configs/pointwise.json": "4617eaa08550fe216a7bdacdab18718c0d23dc4dbd907b0b11d4d460918517db",
+    "configs/rule.json": "bf74db8781cb8ff192a9318d394c5a52c1b7c9b1317d04038fe0d6d6fdb3150c",
+    "data/main-cases.json.gz": "4dc760f4bb10380cc718b13050904b5da59eef4d90c12679f0a22e49b7613dc6",
+    "data/pilot-cases.json.gz": "9c4d10bb50f22583c1f04230baf0f61965f83b11b53481617eedec1118c226be",
+    "docs/references/acceptance.md": "2ca8746ccbee17f4aaa36e8e88372e3ea8f69a166deafba63bb328c1fa5437f2",
+    "docs/references/commands.md": "744296238a0ac09eee686c56f7b3ce9a33d51003f74ef8c7d1d11769556da182",
+    "docs/references/deviations.md": "2f96fd780d6dc85f3e7b7bf36cc57151dcc78a3d93a45649e10f4b749125a327",
+    "docs/references/model.md": "3fac988d77e7794bb0192b07c0745325ab282c71884fa3c11c6c5594d5348185",
+    "docs/results/2026/11-04/contracts.json": "e1a8d1b493a51d26c540f68f1dec561a05e832de665c012806eaace669453d3f",
+    "docs/results/2026/11-04/source-export.json": "b51131f99bf3947ad0c3769cba443018965a782d796b84c531c8b227ec6e153d",
+    "docs/results/2026/11-04/verification.json": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71",
+    "docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+    "docs/sources/02-interface-contracts.md": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+    "docs/sources/03-execution-plan.md": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945",
+    "docs/sources/EN-05-demand-flexibility.md": "6ac085e8cab2c5e7780272cc09b6d680f0d3f1f72cf084747e01129fd492ecb5",
+    "docs/sources/archive-provenance.json": "9c9546b234d9b1d4ff3c9452092eca5b6ca9d89613777b6ee8aff6af1ccfbd63",
+    "docs/sources/references.md": "35b8dfb68f9e5a30daf0997fccbbfdbb22ef27b258161f846b396315a26b33e1",
+    "examples/asset.json": "0ba48dd737f79c0e78dac0f2166e7023cdc69a2e3bb0c46d4073caf8b244a210",
+    "examples/compose-args.json": "34f596fa2f8d00ed8b758b7289d745c6a0470b26fdfc371e48a35e78c2f5de2e",
+    "examples/delivery.json": "cdf2c26e6a40c28fbbaa6160fc3167c03800d27f0d7d45ac77be1fb45b91fc0a",
+    "examples/envelope.json": "0baa4284081c11cfa36de86b87e4453582bc418247d26fd83362c126994d0536",
+    "examples/estimate-args.json": "605f0fb34529ee41b3c8759ccfca55f1233e938a2ae031ad995a06833f1a6232",
+    "examples/portfolio.json": "f0d196a6467ae93c1dc865772633bb6b9b279b92730a114843830c4a6129af1a",
+    "examples/request.json": "57b1c34e735bcffffaa3eaec9acc773dbd878978b35f99e6af95f73276a99336",
+    "examples/schedule-args.json": "9beea37f0496493a06ef01cc8c04e275693f19b7f9b0d58213164542d703c1ca",
+    "examples/schedule.json": "6445337fb1b5f160b18a90954d85421e89f0cb360a59926444e0bd76071e0fd8",
+    "examples/verify-args.json": "6e8013d46a65ffa5c0ca3a60bc0864d9266b6c315e8a19e29aa114dd2eaa9fdf",
+    "experiments/main-freeze.json": "94e893cdc38bb3655f19dd89160f1a2da1535eca8a3b3d2e6bbfc5c4e5d5f495",
+    "experiments/main-protocol.json": "43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c",
+    "experiments/pilot-freeze.json": "b20ea4178ba278b87af1f4a14718084538bac274ef9dfda72c1fb5e536900cfc",
+    "experiments/pilot-protocol.json": "0339861d342fc853a067d33427851ccae3445357904a83447056b899a844b2bc",
+    "reports/main/analysis.json": "623b68396c03de15e61de087e47cfc203898f156ca99015ea470e01e1450d16d",
+    "reports/main/comparison.csv": "3d27b3fc967da9ddf5b4397d9b01af475309221a605cacb859bdacab5d576b3d",
+    "reports/main/peak-reduction.svg": "d15eb568d2d0f6de43a2c5a6d63a233d0e63b237180f729c05780fb2ecf87497",
+    "reports/pilot/analysis.json": "32b7ee38296c99f3f1b107f964645d0035ae53271e03bc32256d4681de83a91b",
+    "reports/pilot/comparison.csv": "a15cabb6ef45709ade056ec1ce131e7668e8eb0e58c7c6b2fdf3eb9998470718",
+    "reports/pilot/peak-reduction.svg": "94ae1af66c0a1c1b79b6174fb60cc715237d45c81b2b8cd2a3178a41ac12ec58",
+    "reports/thesis.md": "9137ec8bc7f1492d4893c861f66c8e910977b98137a77226fb65dbe111ea1ac6",
+    "results/contracts/analysis.artifact.json": "1f7a5e0c7a8623a057782acfe704c3adb5ac4b4895f8716153ee8428a0ecdf0b",
+    "results/contracts/bundle.json": "d10149200f24a8dc67d43da19f0257a30446b22206c4b8c589e50aa7c3c8d1d1",
+    "results/contracts/cases.artifact.json": "414b917117d15a589208d4015498a125ea9cba7ac138dc4688dca02b94481585",
+    "results/contracts/dataset.json": "6d236b765a10e54611288ee808287e74f11546827174f5d039be0c1c89b09a7d",
+    "results/contracts/delivery.artifact.json": "8447fc300d2bc739f41848955e8b355b392ac47e4deb7d804a953e83b0153ab6",
+    "results/contracts/experiment.json": "b7baa522974f83cfc7c610f634e9f7d2846660c8fdf71f0dbc017965bf038126",
+    "results/contracts/intertemporal-all.result.json": "5891db7da37db454b409fb45f1dbc78b0d1e46ef8d54ac56ead884c421ef0637",
+    "results/contracts/intertemporal-nominal.result.json": "4c075d857e88eb02a65859468b8b04683cf617cdbeb42addd1f69ccfb8f77dd4",
+    "results/contracts/ledger.artifact.json": "3bbb754fb49acb8fd8553260d1c68e7b52e8dd35e38f3d487981d82f951ace79",
+    "results/contracts/no_intervention-all.result.json": "00e88ee7026cfb4dca4918260e837cdbe66158b60cbf567ec5cb1f5144c6fbd8",
+    "results/contracts/no_intervention-nominal.result.json": "394851d788434361b8ddc6a67c4d97785900d10c28d444fb0eb2337905e47e18",
+    "results/contracts/pointwise-all.result.json": "7b5451bf6fb7defee13c20881f42fa16ea662674f5af9def66d53af409742b70",
+    "results/contracts/pointwise-nominal.result.json": "08e6a9bd808fdd6adcada4131253e5923dc70aded079c386dbd88e8b609e8c2b",
+    "results/contracts/portfolio.artifact.json": "30c640637c99dda41d30bcd29202e2749ae6e0dbe5b1c2e9e4173bbda55bb10f",
+    "results/contracts/rule-all.result.json": "f163b2b7675c22bfda95aecc8bcf226cb4dcb3094b34e49a2b5bcb2d81d63faf",
+    "results/contracts/rule-nominal.result.json": "eca50e84a2642dda7cbc0734fb92188cdf1ee014eece9be42ddb791538984f31",
+    "results/contracts/schedule.artifact.json": "276b55bbd8b87a55d88e7d2c60cf07a9ca010f527de086f5ddf5f966c6fee86f",
+    "results/main/execution.json": "ea9490bc45b38134fb6b5b8338f9b57651fffc945bd5109565c251daaac583ba",
+    "results/main/ledger.json.gz": "454714e34c31ca3aa5336d7712327e7ac58fc6045d07b38db9dc6ccfc1d539d9",
+    "results/main/source.tar.gz": "9bb61d536f8296cf98d930ef1665336697583e8779daa990ac2632a871a965b0",
+    "results/pilot/execution.json": "30da8548c44303f0697731ab17538940adb59b2e16a584acfb69eb8c3d68fc85",
+    "results/pilot/ledger.json.gz": "0d4abf1975561053a1532e7d28da1ce825c98bbcbc97cd6aa6a236e3c70d71f5",
+    "results/pilot/source.tar.gz": "5d1f5d09e9cf8485cc422f06da91c15679e21ef047ac3a46fcadd23afdf0be8a",
+    "schemas/flex.schema.json": "82ec1fed8952c8b00ccb2763726d92cff2002041f2ef2e6107354312b40a4365",
+    "scripts/analyze.py": "20b3081a56e7a4d0ea5b4db979bf6758add114fcb51dfe8e1442e99015752de0",
+    "scripts/check_contracts.py": "31fef27d681399f123d78428307e7d61b96056574cdc0180b59791879dcb88e7",
+    "scripts/check_source_export.py": "2d0d3c0f0ae4b99b5a0d9062af6e91fb40c148dee4f3132da7aef14bb12dfb4d",
+    "scripts/consume.py": "f61fbff553fecdde6b58c52d7a0d1e4e369d12e946e7e77c5c2ed5b3970ad1c2",
+    "scripts/export.py": "54652bd998cfb81a351adee2679217ca8f890960918efc7f4f59ea385c05c14d",
+    "scripts/study.py": "6276e0be1c730a99293d4faf8059022045fc44da3fd8defd139b6fbc0edddb5f",
+    "scripts/verify.py": "0c8dff43113bad3364ae5a455ceee0030d69340b08902fd2867ad55bbc4bed0c",
+    "src/demand_flexibility/__init__.py": "b9e2f6bfc3a670281becd53db64bbb0653b3411e98ea55bff3f8275a95663305",
+    "src/demand_flexibility/__main__.py": "0938675674221e16e72935bd794058b077d095c0811a78a7490f9a630b373a38",
+    "src/demand_flexibility/aggregation.py": "f4845ed50748c06b11613525923e4bb2faf1d6a4f0eb40719b13926e7c271e24",
+    "src/demand_flexibility/assets.py": "8f0701048b0e3807db04419ce4c3dbf297a06cbb6061e3fb3f4e902b45a6bb09",
+    "src/demand_flexibility/counterfactuals.py": "009ecd920b0642efe896b3c1fb30c2854fab0c586447a4900db9fc48780f532f",
+    "src/demand_flexibility/envelopes.py": "6c5cf1ffa0a486c68534084e15192e0134452b6b1d8881fde3437ac243d50ae8",
+    "src/demand_flexibility/fixtures.py": "3590609a7757e5f077357bb4198cc4bace939393872fa02ad37d756c833daedc",
+    "src/demand_flexibility/scheduling.py": "0d0bd6da2da9ce3fc012d9e84be737ac001f54b1f40a415ccd5624fe4eac9330",
+    "src/demand_flexibility/verification.py": "aa3d30264d91b88c290a2641edbf83fd78a0f521da46cb207d960631f14e2ba4",
+    "tests/unit/test_consumer.py": "b6c81a615648233f3de5f302da048fb17681c724dccaa30ce5d61ad33e9c61cb",
+    "tests/unit/test_sdk.py": "f03275deb0c0a6f708c8d604bcc6c1eba2cfedc06f0555514312cf0729fe2037"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "en05-analysis-v1",
+    "hash_scope": "payload",
+    "locator": "reports/main/analysis.json",
+    "sha256": "623b68396c03de15e61de087e47cfc203898f156ca99015ea470e01e1450d16d"
+  },
+  "arm_id": "intertemporal",
+  "attempted_count": 480,
+  "estimate": {
+    "method": "all: service-complete descriptive mean; no favorable estimate when any selected service fails",
+    "status": "not_estimated",
+    "unit": "kW",
+    "value": null
+  },
+  "evidence_class": "simulated",
+  "experiment_id": "en05-synthetic-main-v1",
+  "failed_count": 20,
+  "failures": [
+    {
+      "count": 20,
+      "type": "service-or-execution-failure"
+    }
+  ],
+  "independent_unit_count": 60,
+  "limitations": [
+    "Original invented T2 assets, weather and participation; no empirical validation.",
+    "Availability intervals are not physical capacity guarantees. No market or customer-control qualification.",
+    "Charging input power is exclusively owned by this export; reject duplicate physical controls."
+  ],
+  "metric_id": "event-peak-reduction",
+  "project_id": "EN-05",
+  "result_id": "en05-intertemporal-all-v1",
+  "scheduled_count": 480,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 460
+}

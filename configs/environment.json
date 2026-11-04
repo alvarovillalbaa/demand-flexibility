@@ -1,0 +1,11 @@
+{
+  "python": ">=3.11",
+  "dependencies": [],
+  "execution": "offline standard library",
+  "model_version": "1.0.0",
+  "equipment_quantum_kwh": 0.25,
+  "scheduling_interval_s": 900,
+  "simulator_interval_s": 300,
+  "coordinate_sweeps": 4,
+  "portfolio_global_optimality": false
+}

@@ -1,0 +1,22 @@
+{
+  "attempted": 1920,
+  "code_sha256": "c1e19370f3b24a054120047efc582c49a3da202703e1a3af486d481c4a82c18a",
+  "cpu_energy_measured": false,
+  "errors": 0,
+  "exact_match": null,
+  "external_calls": 0,
+  "finished_at_utc": "2026-11-04T10:27:08.722882Z",
+  "human_labeling_minutes": 0,
+  "independent_event_days": 60,
+  "ledger_sha256": "454714e34c31ca3aa5336d7712327e7ac58fc6045d07b38db9dc6ccfc1d539d9",
+  "protocol_sha256": "43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c",
+  "provider_spend": 0,
+  "replay": false,
+  "retries": 0,
+  "scheduled": 1920,
+  "stage": "main",
+  "started_at_utc": "2026-11-04T10:26:43.823449Z",
+  "unattempted": 0,
+  "valid": 1920,
+  "wall_clock_s": 24.899788750102744
+}

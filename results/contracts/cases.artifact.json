@@ -1,0 +1,31 @@
+{
+  "artifact_id": "en05-cases-v1",
+  "artifact_type": "FlexCases",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Original invented T2 assets, weather and participation; no empirical validation.",
+    "Availability intervals are not physical capacity guarantees. No market or customer-control qualification.",
+    "Charging input power is exclusively owned by this export; reject duplicate physical controls."
+  ],
+  "payload_path": "data/main-cases.json.gz",
+  "payload_schema": "urn:en05:cases:1.0.0",
+  "payload_sha256": "4dc760f4bb10380cc718b13050904b5da59eef4d90c12679f0a22e49b7613dc6",
+  "producer_version": "1.0.0",
+  "project_id": "EN-05",
+  "provenance": {
+    "created_at": "2026-11-04T10:27:08.722882Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "585ab8520540caa95e3904b46745dbaf093232a8",
+    "source_refs": [
+      "EN-05-spec-2026-10-28",
+      "original-discrete-equipment-fixtures-v1"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "thermal_energy": "kWh_th",
+    "time": "s"
+  }
+}

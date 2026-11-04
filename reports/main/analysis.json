@@ -1,0 +1,1858 @@
+{
+  "H1": {
+    "all_service_obligations_met": true,
+    "event_days": 60,
+    "mean_peak_reduction_fraction": 0.5114819575582334,
+    "paired_event_day_ci95": [
+      0.46496832718009395,
+      0.5512692778241247
+    ],
+    "target_fraction": 0.1,
+    "target_met": true
+  },
+  "H2": {
+    "mean_avoided_proposal_violations": 111.35,
+    "paired_ci95": [
+      110.36666666666666,
+      112.33333333333333
+    ],
+    "scope": "Proposal-level temporal violations; all accepted plans pass the gate"
+  },
+  "H3": {
+    "mean_independent_minus_joint_brier": 0.005992753398815791,
+    "paired_ci95": [
+      -0.0016301718085010694,
+      0.01595784554958343
+    ]
+  },
+  "all_stress_event_day_ci95": [
+    0.2343364618012485,
+    0.2792946970662
+  ],
+  "all_stress_event_day_mean": 0.2590015273163754,
+  "asset_subgroups": {
+    "charging": {
+      "asset_attempts_not_independent": 768,
+      "mean_energy_change_kwh": 2.0007144089599174e-16,
+      "mean_event_reduction_kw": 0.8186848958333333,
+      "service_completed": 768
+    },
+    "job": {
+      "asset_attempts_not_independent": 480,
+      "mean_energy_change_kwh": -0.03125,
+      "mean_event_reduction_kw": 0.27447916666666666,
+      "service_completed": 460
+    },
+    "thermal": {
+      "asset_attempts_not_independent": 480,
+      "mean_energy_change_kwh": 1.3507713466272737e-16,
+      "mean_event_reduction_kw": 0.24791666666666665,
+      "service_completed": 480
+    }
+  },
+  "calibration": {
+    "changed_departure/independent": {
+      "available_offer_coverage": 0.9166666666666666,
+      "brier": 0.08772192006548246,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 1,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0.9107142857142857,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "changed_departure/joint_empirical": {
+      "available_offer_coverage": 0.9666666666666667,
+      "brier": 0.08172916666666667,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.38333333333333336,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0.9166666666666666,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "communication_loss/independent": {
+      "available_offer_coverage": 0,
+      "brier": 0.9026651166800657,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 0,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "communication_loss/joint_empirical": {
+      "available_offer_coverage": 0.6,
+      "brier": 0.8108958333333334,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.23333333333333334,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "correlated_optout/independent": {
+      "available_offer_coverage": 0.4166666666666667,
+      "brier": 0.5232730268363157,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.4166666666666667,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 0,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0.44642857142857145,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "correlated_optout/joint_empirical": {
+      "available_offer_coverage": 0.7333333333333333,
+      "brier": 0.47839583333333335,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.5333333333333333,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0.4166666666666667,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "delayed_instructions/independent": {
+      "available_offer_coverage": 0.9166666666666666,
+      "brier": 0.08772192006548246,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 1,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0.9107142857142857,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "delayed_instructions/joint_empirical": {
+      "available_offer_coverage": 0.9666666666666667,
+      "brier": 0.08172916666666667,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.23333333333333334,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0.9166666666666666,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "depleted_headroom/independent": {
+      "available_offer_coverage": 0.9166666666666666,
+      "brier": 0.08772192006548246,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9166666666666666,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 1,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0.9107142857142857,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "depleted_headroom/joint_empirical": {
+      "available_offer_coverage": 0.9666666666666667,
+      "brier": 0.08172916666666667,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9333333333333333,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0.9166666666666666,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "nominal/independent": {
+      "available_offer_coverage": 0.9166666666666666,
+      "brier": 0.08772192006548246,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9166666666666666,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 1,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0.9107142857142857,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "nominal/joint_empirical": {
+      "available_offer_coverage": 0.9666666666666667,
+      "brier": 0.08172916666666667,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9166666666666666,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0.9166666666666666,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "simultaneous_recovery/independent": {
+      "available_offer_coverage": 0.9166666666666666,
+      "brier": 0.09225211456596852,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9166666666666666,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 20,
+          "lower": 0.0,
+          "mean_predicted": 0,
+          "observed": 0,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 6,
+          "lower": 0.4,
+          "mean_predicted": 0.55304443359375,
+          "observed": 0.6666666666666666,
+          "upper": 0.6
+        },
+        {
+          "count": 12,
+          "lower": 0.6,
+          "mean_predicted": 0.6926513671875,
+          "observed": 0.8333333333333334,
+          "upper": 0.8
+        },
+        {
+          "count": 22,
+          "lower": 0.8,
+          "mean_predicted": 0.9017236328124999,
+          "observed": 0.9090909090909091,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "simultaneous_recovery/joint_empirical": {
+      "available_offer_coverage": 0.9666666666666667,
+      "brier": 0.0864375,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9333333333333333,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 20,
+          "lower": 0.0,
+          "mean_predicted": 0,
+          "observed": 0,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 11,
+          "lower": 0.6,
+          "mean_predicted": 0.7738636363636364,
+          "observed": 0.7272727272727273,
+          "upper": 0.8
+        },
+        {
+          "count": 29,
+          "lower": 0.8,
+          "mean_predicted": 0.8737068965517242,
+          "observed": 0.896551724137931,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "weather_bias/independent": {
+      "available_offer_coverage": 0.9166666666666666,
+      "brier": 0.08772192006548246,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9166666666666666,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 4,
+          "lower": 0.6,
+          "mean_predicted": 0.7696289062499999,
+          "observed": 1,
+          "upper": 0.8
+        },
+        {
+          "count": 56,
+          "lower": 0.8,
+          "mean_predicted": 0.9603925432477678,
+          "observed": 0.9107142857142857,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    },
+    "weather_bias/joint_empirical": {
+      "available_offer_coverage": 0.9666666666666667,
+      "brier": 0.08172916666666667,
+      "count": 60,
+      "delivered_mean_reduction_coverage": 0.9166666666666666,
+      "nominal_interval_coverage": 0.9,
+      "reliability_bins": [
+        {
+          "count": 0,
+          "lower": 0.0,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "lower": 0.2,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "lower": 0.4,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "lower": 0.6,
+          "mean_predicted": null,
+          "observed": null,
+          "upper": 0.8
+        },
+        {
+          "count": 60,
+          "lower": 0.8,
+          "mean_predicted": 0.9,
+          "observed": 0.9166666666666666,
+          "upper": 1.0
+        }
+      ],
+      "scope": "Availability-only probability and interval; not a guarantee of physical delivered peak response"
+    }
+  },
+  "controllers_and_stresses": {
+    "intertemporal/changed_departure": {
+      "attempted": 60,
+      "baseline_service_completed": 48,
+      "completed_over_scheduled": 0.6666666666666666,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": -0.001543209876543293,
+        "event_peak_reduction_fraction": 0.02421673711037469,
+        "event_peak_reduction_kw": 0.3053657777777776,
+        "event_reduction_kwh": -0.10740740740740747,
+        "net_reduction_kwh": 0.25000000000000056,
+        "post_event_peak_kw": 7.417642555555555,
+        "preconditioning_kwh": -0.575462962962963,
+        "rebound_kwh": 0.21805555555555492,
+        "shifted_energy_kwh": 3.376851851851851,
+        "total_horizon_energy_change_kwh": -0.25000000000000056
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 7,
+      "scheduled": 60,
+      "service_completed": 40,
+      "service_violation_count": 50,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 0.3333333333333377,
+      "worst_unrecovered_kwh": 2.0
+    },
+    "intertemporal/communication_loss": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": -0.20015432098765432,
+        "event_peak_reduction_fraction": 0.01450440656244509,
+        "event_peak_reduction_kw": 0.178339,
+        "event_reduction_kwh": -0.42546296296296293,
+        "net_reduction_kwh": -9.25185853854297e-18,
+        "post_event_peak_kw": 7.684923555555556,
+        "preconditioning_kwh": -0.575462962962963,
+        "rebound_kwh": 0.15000000000000002,
+        "shifted_energy_kwh": 1.1490740740740737,
+        "total_horizon_energy_change_kwh": 9.25185853854297e-18
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 1.0000000000000004,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "intertemporal/correlated_optout": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 1.7069444444444444,
+        "event_peak_reduction_fraction": 0.23522340080987275,
+        "event_peak_reduction_kw": 3.1062725555555555,
+        "event_reduction_kwh": 2.8921296296296295,
+        "net_reduction_kwh": 1.6653345369377347e-17,
+        "post_event_peak_kw": 8.096111703703704,
+        "preconditioning_kwh": -0.575462962962963,
+        "rebound_kwh": 3.4675925925925926,
+        "shifted_energy_kwh": 5.13148148148148,
+        "total_horizon_energy_change_kwh": -1.6653345369377347e-17
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 41,
+      "runs_with_optout": 41,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 12.222222222222227,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "intertemporal/delayed_instructions": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": -0.20015432098765432,
+        "event_peak_reduction_fraction": 0.01450440656244509,
+        "event_peak_reduction_kw": 0.178339,
+        "event_reduction_kwh": -0.42546296296296293,
+        "net_reduction_kwh": -9.25185853854297e-18,
+        "post_event_peak_kw": 7.684923555555556,
+        "preconditioning_kwh": -0.575462962962963,
+        "rebound_kwh": 0.15000000000000002,
+        "shifted_energy_kwh": 1.1490740740740737,
+        "total_horizon_energy_change_kwh": 9.25185853854297e-18
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 1.0000000000000004,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "intertemporal/depleted_headroom": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 4.021450617283951,
+        "event_peak_reduction_fraction": 0.5134751733648031,
+        "event_peak_reduction_kw": 6.6832125,
+        "event_reduction_kwh": 6.831944444444444,
+        "net_reduction_kwh": 2.516505522483688e-16,
+        "post_event_peak_kw": 8.6123685,
+        "preconditioning_kwh": -0.34490740740740755,
+        "rebound_kwh": 7.176851851851851,
+        "shifted_energy_kwh": 9.977777777777776,
+        "total_horizon_energy_change_kwh": -2.516505522483688e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 11.888888888888893,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "intertemporal/nominal": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 4.01358024691358,
+        "event_peak_reduction_fraction": 0.5114819575582334,
+        "event_peak_reduction_kw": 6.657004777777777,
+        "event_reduction_kwh": 6.813888888888888,
+        "net_reduction_kwh": 4.810966440042345e-17,
+        "post_event_peak_kw": 8.586058555555557,
+        "preconditioning_kwh": -0.575462962962963,
+        "rebound_kwh": 7.389351851851852,
+        "shifted_energy_kwh": 9.808333333333332,
+        "total_horizon_energy_change_kwh": -4.810966440042345e-17
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 12.222222222222227,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "intertemporal/simultaneous_recovery": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 1.4032407407407406,
+        "event_peak_reduction_fraction": 0.28767688254094814,
+        "event_peak_reduction_kw": 3.6582218148148145,
+        "event_reduction_kwh": 2.6874999999999996,
+        "net_reduction_kwh": 2.997602166487923e-16,
+        "post_event_peak_kw": 11.916500777777777,
+        "preconditioning_kwh": -0.10277777777777782,
+        "rebound_kwh": 2.790277777777777,
+        "shifted_energy_kwh": 6.154166666666665,
+        "total_horizon_energy_change_kwh": -2.997602166487923e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 4.666666666666671,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "intertemporal/weather_bias": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 3.914969135802469,
+        "event_peak_reduction_fraction": 0.47092925402188085,
+        "event_peak_reduction_kw": 6.3002755,
+        "event_reduction_kwh": 6.595833333333332,
+        "net_reduction_kwh": -7.494005416219807e-16,
+        "post_event_peak_kw": 8.969399833333334,
+        "preconditioning_kwh": -0.575462962962963,
+        "rebound_kwh": 7.171296296296297,
+        "shifted_energy_kwh": 7.780555555555555,
+        "total_horizon_energy_change_kwh": 7.494005416219807e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 10,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 11.88888888888889,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/changed_departure": {
+      "attempted": 60,
+      "baseline_service_completed": 48,
+      "completed_over_scheduled": 0.8,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 7,
+      "scheduled": 60,
+      "service_completed": 48,
+      "service_violation_count": 30,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 1.0
+    },
+    "no_intervention/communication_loss": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/correlated_optout": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 41,
+      "runs_with_optout": 41,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/delayed_instructions": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/depleted_headroom": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/nominal": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/simultaneous_recovery": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "no_intervention/weather_bias": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 10,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/changed_departure": {
+      "attempted": 60,
+      "baseline_service_completed": 48,
+      "completed_over_scheduled": 0.8,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 7,
+      "scheduled": 60,
+      "service_completed": 48,
+      "service_violation_count": 30,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 1.0
+    },
+    "pointwise/communication_loss": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/correlated_optout": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 41,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/delayed_instructions": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/depleted_headroom": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6852,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/nominal": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/simultaneous_recovery": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "pointwise/weather_bias": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 60,
+      "proposal_violation_count": 6681,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 10,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/changed_departure": {
+      "attempted": 60,
+      "baseline_service_completed": 48,
+      "completed_over_scheduled": 0.8,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.1749999999999999,
+        "event_peak_reduction_fraction": 0.02520990312123245,
+        "event_peak_reduction_kw": 0.30134050000000007,
+        "event_reduction_kwh": 0.29444444444444434,
+        "net_reduction_kwh": -6.106226635438361e-17,
+        "post_event_peak_kw": 7.7413905,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.2944444444444444,
+        "shifted_energy_kwh": 0.2944444444444442,
+        "total_horizon_energy_change_kwh": 6.106226635438361e-17
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 7,
+      "scheduled": 60,
+      "service_completed": 48,
+      "service_violation_count": 30,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 0.3333333333333339,
+      "worst_unrecovered_kwh": 1.0
+    },
+    "rule/communication_loss": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/correlated_optout": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 1.5841049382716048,
+        "event_peak_reduction_fraction": 0.19010350332599102,
+        "event_peak_reduction_kw": 2.530070611111111,
+        "event_reduction_kwh": 2.744444444444444,
+        "net_reduction_kwh": -6.29126380620922e-17,
+        "post_event_peak_kw": 9.420692,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 2.7444444444444445,
+        "shifted_energy_kwh": 2.744444444444444,
+        "total_horizon_energy_change_kwh": 6.29126380620922e-17
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 41,
+      "runs_with_optout": 41,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 11.222222222222223,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/delayed_instructions": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 0.0,
+        "event_peak_reduction_fraction": 0.0,
+        "event_peak_reduction_kw": 0.0,
+        "event_reduction_kwh": 0.0,
+        "net_reduction_kwh": 0.0,
+        "post_event_peak_kw": 7.284923555555555,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 0.0,
+        "shifted_energy_kwh": 0.0,
+        "total_horizon_energy_change_kwh": 0.0
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 0,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": -0.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/depleted_headroom": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 3.330246913580247,
+        "event_peak_reduction_fraction": 0.41528354062400724,
+        "event_peak_reduction_kw": 5.4414335,
+        "event_reduction_kwh": 5.659259259259259,
+        "net_reduction_kwh": -1.5173048003210473e-16,
+        "post_event_peak_kw": 11.452556,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 5.659259259259259,
+        "shifted_energy_kwh": 5.659259259259259,
+        "total_horizon_energy_change_kwh": 1.5173048003210473e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 10.888888888888891,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/nominal": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 3.5052469135802466,
+        "event_peak_reduction_fraction": 0.4327304754008821,
+        "event_peak_reduction_kw": 5.656799888888888,
+        "event_reduction_kwh": 5.953703703703703,
+        "net_reduction_kwh": -9.251858538542972e-17,
+        "post_event_peak_kw": 12.033079388888888,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 5.953703703703703,
+        "shifted_energy_kwh": 5.953703703703703,
+        "total_horizon_energy_change_kwh": 9.251858538542972e-17
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 12,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 11.222222222222223,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/simultaneous_recovery": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 1.0296296296296297,
+        "event_peak_reduction_fraction": 0.15097442880099554,
+        "event_peak_reduction_kw": 1.9446779444444442,
+        "event_reduction_kwh": 1.911111111111111,
+        "net_reduction_kwh": 8.696747026230393e-17,
+        "post_event_peak_kw": 10.965247444444444,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 1.911111111111111,
+        "shifted_energy_kwh": 3.0736111111111106,
+        "total_horizon_energy_change_kwh": -8.696747026230393e-17
+      },
+      "proposal_rejections": 36,
+      "proposal_violation_count": 72,
+      "runs_with_fallback": 38,
+      "runs_with_optout": 12,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 3.0,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "rule/weather_bias": {
+      "attempted": 60,
+      "baseline_service_completed": 60,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 3.3302469135802464,
+        "event_peak_reduction_fraction": 0.40479139240065104,
+        "event_peak_reduction_kw": 5.4414335,
+        "event_reduction_kwh": 5.659259259259259,
+        "net_reduction_kwh": -3.1456319031046104e-16,
+        "post_event_peak_kw": 11.452556,
+        "preconditioning_kwh": 0.0,
+        "rebound_kwh": 5.659259259259259,
+        "shifted_energy_kwh": 5.659259259259258,
+        "total_horizon_energy_change_kwh": 3.1456319031046104e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 60,
+      "runs_with_optout": 10,
+      "scheduled": 60,
+      "service_completed": 60,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 60,
+      "worst_rebound_kwh": 10.888888888888891,
+      "worst_unrecovered_kwh": 0.0
+    }
+  },
+  "independent_event_days": 60,
+  "max_normalized_energy_residual": 0.0,
+  "nominal_subgroups": {
+    "heldout_asset_mix=False": {
+      "attempted": 24,
+      "baseline_service_completed": 24,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 2.0752314814814814,
+        "event_peak_reduction_fraction": 0.45948139248192604,
+        "event_peak_reduction_kw": 4.974987222222222,
+        "event_reduction_kwh": 3.695601851851852,
+        "net_reduction_kwh": 6.152485928131076e-16,
+        "post_event_peak_kw": 7.402431111111111,
+        "preconditioning_kwh": -0.829861111111111,
+        "rebound_kwh": 4.525462962962962,
+        "shifted_energy_kwh": 6.781249999999998,
+        "total_horizon_energy_change_kwh": -6.152485928131076e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 2,
+      "runs_with_optout": 2,
+      "scheduled": 24,
+      "service_completed": 24,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 24,
+      "worst_rebound_kwh": 5.388888888888892,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "heldout_asset_mix=True": {
+      "attempted": 36,
+      "baseline_service_completed": 36,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 5.305812757201646,
+        "event_peak_reduction_fraction": 0.5461490009424383,
+        "event_peak_reduction_kw": 7.778349814814814,
+        "event_reduction_kwh": 8.892746913580247,
+        "net_reduction_kwh": -3.29982954541366e-16,
+        "post_event_peak_kw": 9.375143518518518,
+        "preconditioning_kwh": -0.4058641975308642,
+        "rebound_kwh": 9.29861111111111,
+        "shifted_energy_kwh": 11.826388888888888,
+        "total_horizon_energy_change_kwh": 3.29982954541366e-16
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 10,
+      "runs_with_optout": 10,
+      "scheduled": 36,
+      "service_completed": 36,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 36,
+      "worst_rebound_kwh": 12.222222222222227,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "regime=high_heat": {
+      "attempted": 20,
+      "baseline_service_completed": 20,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 2.240740740740741,
+        "event_peak_reduction_fraction": 0.44752200837593437,
+        "event_peak_reduction_kw": 6.107432166666666,
+        "event_reduction_kwh": 6.722222222222222,
+        "net_reduction_kwh": 5.5622173533720344e-15,
+        "post_event_peak_kw": 9.123001333333333,
+        "preconditioning_kwh": -0.6138888888888893,
+        "rebound_kwh": 7.336111111111106,
+        "shifted_energy_kwh": 9.498611111111108,
+        "total_horizon_energy_change_kwh": -5.5622173533720344e-15
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 5,
+      "runs_with_optout": 5,
+      "scheduled": 20,
+      "service_completed": 20,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 20,
+      "worst_rebound_kwh": 12.222222222222216,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "regime=mild": {
+      "attempted": 20,
+      "baseline_service_completed": 20,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 5.8805555555555555,
+        "event_peak_reduction_fraction": 0.5473841200841985,
+        "event_peak_reduction_kw": 6.868251166666666,
+        "event_reduction_kwh": 5.8805555555555555,
+        "net_reduction_kwh": -1.73749903353837e-15,
+        "post_event_peak_kw": 8.025730333333334,
+        "preconditioning_kwh": -0.5791666666666665,
+        "rebound_kwh": 6.459722222222224,
+        "shifted_energy_kwh": 9.170833333333333,
+        "total_horizon_energy_change_kwh": 1.73749903353837e-15
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 5,
+      "runs_with_optout": 5,
+      "scheduled": 20,
+      "service_completed": 20,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 20,
+      "worst_rebound_kwh": 8.833333333333336,
+      "worst_unrecovered_kwh": 0.0
+    },
+    "regime=variable": {
+      "attempted": 20,
+      "baseline_service_completed": 20,
+      "completed_over_scheduled": 1.0,
+      "errors": 0,
+      "means_over_valid_attempts": {
+        "event_mean_reduction_kw": 3.9194444444444443,
+        "event_peak_reduction_fraction": 0.5395397442145673,
+        "event_peak_reduction_kw": 6.995330999999999,
+        "event_reduction_kwh": 7.838888888888889,
+        "net_reduction_kwh": -3.680389326632394e-15,
+        "post_event_peak_kw": 8.609444,
+        "preconditioning_kwh": -0.5333333333333332,
+        "rebound_kwh": 8.372222222222225,
+        "shifted_energy_kwh": 10.755555555555555,
+        "total_horizon_energy_change_kwh": 3.680389326632394e-15
+      },
+      "proposal_rejections": 0,
+      "proposal_violation_count": 0,
+      "runs_with_fallback": 2,
+      "runs_with_optout": 2,
+      "scheduled": 20,
+      "service_completed": 20,
+      "service_violation_count": 0,
+      "unattempted": 0,
+      "valid": 20,
+      "worst_rebound_kwh": 12.222222222222227,
+      "worst_unrecovered_kwh": 0.0
+    }
+  },
+  "scheduled": 1920,
+  "scope": "Invented simulator distribution only. Stress variants and devices are not independent units.",
+  "stage": "main",
+  "uncertainty": "2000 paired event-day bootstrap draws, seed 61800, percentile 2.5/97.5; secondary H2/H3 exploratory without multiplicity adjustment"
+}
