@@ -1,7 +1,10 @@
 {
   "spec": "EN-05",
   "version": "1.0.0",
-  "development_delivery": "verified_locally_publication_pending",
+  "development_delivery": "complete_and_integrated",
+  "pr_url": "https://github.com/alvarovillalbaa/demand-flexibility/pull/1",
+  "merge_sha": "4400aafdd3eb1ad36f543e3661e3b24df486b68c",
+  "publication_receipt": "docs/results/2026/11-04/publication.json",
   "acceptance_map": "docs/references/acceptance.md",
   "thesis": "reports/thesis.md",
   "human_research_review": "deferred_by_user",

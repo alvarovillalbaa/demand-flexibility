@@ -24,7 +24,9 @@
     "CLI_payload_matches": 4,
     "temporary_export_directories_removed": true,
     "markdown_links_JSON_and_SVG": "PASS",
-    "diff_check": "PASS"
+    "diff_check": "PASS",
+    "verified_runtime_and_payload_files_at_published_head": 63,
+    "AFS_placement": "PASS with expected recommendations for an uninstalled full shell; documentation lives in docs/"
   },
   "research_limits": {
     "evidence": "invented synthetic model only",
@@ -39,7 +41,7 @@
     "physical_or_market_qualification": false
   },
   "storage": "15.3 GiB free; guard failed the 30 GiB reserve. No dependency installs, environments, large worktrees or builds. Source/evidence approximately 1.8 MB without Git.",
-  "publication": "pending",
-  "required_remaining_development_actions": ["Publish checked branch and PR; integrate through standard GitHub merge if gates permit; verify remote tree and synchronize clean main"],
+  "publication": "PASS: private repository, PR #1 verified closed/merged at 4400aafdd3eb1ad36f543e3661e3b24df486b68c; fetched main tree equals checked f2fba5c tree; clean local main fast-forward synchronized",
+  "required_remaining_development_actions": [],
   "next_scientific_action": "Acquire permitted measured data and independently validated equipment dynamics, then freeze an external validation study."
 }

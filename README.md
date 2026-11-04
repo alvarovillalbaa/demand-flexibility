@@ -6,6 +6,7 @@ EN-05: offline, service-constrained demand-flexibility SDK and synthetic
 counterfactual benchmark. Python 3.11+; standard library only.
 
 Current publication and proof limits: [release status](docs/release-status.json).
+Integrated in [PR #1](https://github.com/alvarovillalbaa/demand-flexibility/pull/1).
 
 ```sh
 PYTHONPATH=src python3.12 -m demand_flexibility demo
