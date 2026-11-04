@@ -1,0 +1,187 @@
+{
+  "analysis_plan": "2000 event-day paired bootstrap draws seed 61800; all stress variants stay within their day block. Primary nominal all 60 days; subgroup by regime and asset mix, asset-class service/energy diagnostics. Secondary H2/H3 exploratory without multiplicity adjustment. No inference on interval/device counts. No primary estimate if any scheduled row is missing or erroneous.",
+  "arms": [
+    {
+      "arm_id": "no_intervention",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 60000
+      },
+      "configuration_ref": "configs/no_intervention.json",
+      "configuration_sha256": "f7eb42c23118d455c6cd3a1f9613eaf55ecce7fba59d92759b88335f2b1da37b",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "rule",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 60000
+      },
+      "configuration_ref": "configs/rule.json",
+      "configuration_sha256": "bf74db8781cb8ff192a9318d394c5a52c1b7c9b1317d04038fe0d6d6fdb3150c",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "pointwise",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 60000
+      },
+      "configuration_ref": "configs/pointwise.json",
+      "configuration_sha256": "4617eaa08550fe216a7bdacdab18718c0d23dc4dbd907b0b11d4d460918517db",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "intertemporal",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 60000
+      },
+      "configuration_ref": "configs/intertemporal.json",
+      "configuration_sha256": "5840a11706ad58ac3c8d3423783cf0281f56c767536bb07cfefe9412de1eb5c9",
+      "kind": "classical"
+    }
+  ],
+  "code_revision": "585ab8520540caa95e3904b46745dbaf093232a8",
+  "dependency_lock_sha256": "c05c30e109e387c0909f6787c26201930a4d36ec6e88570906ec695c00518e43",
+  "experiment_id": "en05-synthetic-main-v1",
+  "failure_policy": "One attempt per scheduled row. Errors, invalid proposals, opt-outs, fallbacks and service failures retained. No retries, exclusions or failed-case substitution.",
+  "independent_unit": "Invented event-day; its eight stress variants and devices are dependent",
+  "input_artifacts": [
+    {
+      "artifact_id": "en05-cases-v1",
+      "hash_scope": "payload",
+      "locator": "data/main-cases.json.gz",
+      "sha256": "4dc760f4bb10380cc718b13050904b5da59eef4d90c12679f0a22e49b7613dc6"
+    }
+  ],
+  "input_manifests": [
+    {
+      "artifact_id": "en05-cases-v1",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/cases.artifact.json",
+      "sha256": "414b917117d15a589208d4015498a125ea9cba7ac138dc4688dca02b94481585"
+    },
+    {
+      "artifact_id": "en05-synthetic-days-v1",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/dataset.json",
+      "sha256": "6d236b765a10e54611288ee808287e74f11546827174f5d039be0c1c89b09a7d"
+    }
+  ],
+  "limitations": [
+    "Original invented T2 assets, weather and participation; no empirical validation.",
+    "Availability intervals are not physical capacity guarantees. No market or customer-control qualification.",
+    "Charging input power is exclusively owned by this export; reject duplicate physical controls."
+  ],
+  "metrics": [
+    {
+      "aggregation": "Mean only if every selected row is valid and service-complete; paired bootstrap and fractions in analysis payload",
+      "definition": "Fixed counterfactual peak minus delivered event peak; separately retain all service/failure counts",
+      "denominator": "All scheduled whole event-days within declared stress subset",
+      "direction": "maximize",
+      "metric_id": "event-peak-reduction",
+      "unit": "kW"
+    }
+  ],
+  "primary_metric_id": "event-peak-reduction",
+  "project_id": "EN-05",
+  "protocol_id": "en05-main-v1",
+  "protocol_sha256": "43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c",
+  "repetitions_per_scenario": 8,
+  "scenario_ids": [
+    "main-000",
+    "main-001",
+    "main-002",
+    "main-003",
+    "main-004",
+    "main-005",
+    "main-006",
+    "main-007",
+    "main-008",
+    "main-009",
+    "main-010",
+    "main-011",
+    "main-012",
+    "main-013",
+    "main-014",
+    "main-015",
+    "main-016",
+    "main-017",
+    "main-018",
+    "main-019",
+    "main-020",
+    "main-021",
+    "main-022",
+    "main-023",
+    "main-024",
+    "main-025",
+    "main-026",
+    "main-027",
+    "main-028",
+    "main-029",
+    "main-030",
+    "main-031",
+    "main-032",
+    "main-033",
+    "main-034",
+    "main-035",
+    "main-036",
+    "main-037",
+    "main-038",
+    "main-039",
+    "main-040",
+    "main-041",
+    "main-042",
+    "main-043",
+    "main-044",
+    "main-045",
+    "main-046",
+    "main-047",
+    "main-048",
+    "main-049",
+    "main-050",
+    "main-051",
+    "main-052",
+    "main-053",
+    "main-054",
+    "main-055",
+    "main-056",
+    "main-057",
+    "main-058",
+    "main-059"
+  ],
+  "schema_version": "0.1.0",
+  "seed_policy": "Pilot 2030-01-01..09 seed 50100; main dates 2030-04-11..06-09 seed 60200, with all holdout cases materialized only at main freeze. Calibration seed 77000 independent of both event-day generators and disturbance seed 99000. No external data and no main-outcome controller tuning.",
+  "split_policy": "Pilot 2030-01-01..09 seed 50100; main dates 2030-04-11..06-09 seed 60200, with all holdout cases materialized only at main freeze. Calibration seed 77000 independent of both event-day generators and disturbance seed 99000. No external data and no main-outcome controller tuning.",
+  "stopping_rule": "Complete all 1920 scheduled rows; no interim stopping. On resource/process interruption retain partial evidence and record unattempted rows before resuming the identical frozen matrix.",
+  "study_stage": "fixture"
+}

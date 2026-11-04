@@ -1,0 +1,8 @@
+{
+  "FND01_envelopes": 16,
+  "dependency_use": "Existing read-only environment; bytecode writes disabled, no installation",
+  "domain_record_schemas": 6,
+  "linked_bundle": "PASS",
+  "portable_composition": "PASS",
+  "tamper_rejections": 4
+}

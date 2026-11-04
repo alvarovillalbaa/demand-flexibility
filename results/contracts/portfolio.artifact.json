@@ -1,0 +1,33 @@
+{
+  "artifact_id": "en05-portfolio-v1",
+  "artifact_type": "FlexPortfolio",
+  "evidence_class": "simulated",
+  "limitations": [
+    "Original invented T2 assets, weather and participation; no empirical validation.",
+    "Availability intervals are not physical capacity guarantees. No market or customer-control qualification.",
+    "Charging input power is exclusively owned by this export; reject duplicate physical controls."
+  ],
+  "payload_path": "examples/portfolio.json",
+  "payload_schema": "urn:en05:flex:1.0.0",
+  "payload_sha256": "f0d196a6467ae93c1dc865772633bb6b9b279b92730a114843830c4a6129af1a",
+  "producer_version": "1.0.0",
+  "project_id": "EN-05",
+  "provenance": {
+    "created_at": "2026-11-04T10:27:08.722882Z",
+    "parent_artifact_ids": [
+      "en05-cases-v1"
+    ],
+    "producer_revision": "585ab8520540caa95e3904b46745dbaf093232a8",
+    "source_refs": [
+      "EN-05-spec-2026-10-28",
+      "original-discrete-equipment-fixtures-v1"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "kWh",
+    "power": "kW",
+    "thermal_energy": "kWh_th",
+    "time": "s"
+  }
+}

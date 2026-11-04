@@ -1,0 +1,12 @@
+{
+  "spec": "EN-05",
+  "version": "1.0.0",
+  "development_delivery": "verified_locally_publication_pending",
+  "acceptance_map": "docs/references/acceptance.md",
+  "thesis": "reports/thesis.md",
+  "human_research_review": "deferred_by_user",
+  "empirical_validation": false,
+  "fresh_installation": false,
+  "hosted_ci": false,
+  "physical_or_market_qualification": false
+}

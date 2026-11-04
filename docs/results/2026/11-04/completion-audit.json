@@ -1,0 +1,45 @@
+{
+  "spec": "EN-05",
+  "audit_scope": "Single-spec development delivery: envelope SDK, counterfactual benchmark, uncertainty and rebound analysis, thesis, file-only export and publication",
+  "requirements_source": "docs/sources/EN-05-demand-flexibility.md",
+  "acceptance_map": "docs/references/acceptance.md",
+  "tasks": {
+    "T01_service_baseline_ownership": "PASS: fixed reference-v1, documented gross-demand boundary and unique physical controls",
+    "T02_asset_models": "PASS: thermal buffer, interruptible/noninterruptible jobs and charging with conversion losses; analytic/exhaustive checks",
+    "T03_envelope_aggregation": "PASS: exact state snapshots, expiry/invalidation, temporal constraints, duplicate rejection, joint participation samples and independent marginal comparison",
+    "T04_counterfactual_protocol": "PASS: frozen pilot/main code and data; 60 main event-days in 3 regimes with 36 held-out mix days; 24 h recovery and explicit remaining obligations",
+    "T05_scheduler_uncertainty_study": "PASS: 1920 scheduled and attempted rows, zero execution errors, all revealed-state service failures and opt-outs retained; paired block uncertainty and calibration",
+    "T06_downstream_thesis": "PASS: six public record schemas/examples, file-only consumer, 16 FND-01 envelopes and linked bundle, complete thesis/table/figure and exact replay"
+  },
+  "checks": {
+    "unit_tests": 21,
+    "independent_decimal_asset_intervals": 774144,
+    "maximum_normalized_decimal_residual": 2.32e-14,
+    "FND01_envelopes": 16,
+    "linked_bundle": "PASS",
+    "domain_record_schemas": 6,
+    "main_exact_replay": "PASS",
+    "original_archived_pilot_exact_replay": "PASS",
+    "gitless_network_disabled_source_export": "PASS",
+    "CLI_payload_matches": 4,
+    "temporary_export_directories_removed": true,
+    "markdown_links_JSON_and_SVG": "PASS",
+    "diff_check": "PASS"
+  },
+  "research_limits": {
+    "evidence": "invented synthetic model only",
+    "nominal_service": "60 of 60 intertemporal and baseline deliveries meet every service obligation",
+    "changed_departure_service": "40 of 60 intertemporal, 48 of 60 reference; failures retained",
+    "total_energy_saving": "None in service-complete nominal fixture; reduction is shifted to other intervals",
+    "correlation_advantage": "Inconclusive paired Brier interval crosses zero",
+    "human_research_review": "deferred_by_user",
+    "empirical_validation": false,
+    "fresh_installation": false,
+    "hosted_ci": false,
+    "physical_or_market_qualification": false
+  },
+  "storage": "15.3 GiB free; guard failed the 30 GiB reserve. No dependency installs, environments, large worktrees or builds. Source/evidence approximately 1.8 MB without Git.",
+  "publication": "pending",
+  "required_remaining_development_actions": ["Publish checked branch and PR; integrate through standard GitHub merge if gates permit; verify remote tree and synchronize clean main"],
+  "next_scientific_action": "Acquire permitted measured data and independently validated equipment dynamics, then freeze an external validation study."
+}

@@ -1,0 +1,7 @@
+{
+  "arm": "intertemporal",
+  "baseline": "reference-v1",
+  "coordinate_sweeps": 4,
+  "environment": "configs/environment.json",
+  "temporal": true
+}

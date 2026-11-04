@@ -36,7 +36,8 @@ The reference-v1 counterfactual is fixed before treatment: a thermal thermostat
 targets the initial buffer using current heat draw; jobs and charging start at
 arrival and finish as early as possible. It never raises consumption in response
 to event requests. The rule controller defers activity during the event subject
-to a causal local safety guard. The conventional scheduler uses exact finite
+to a causal local safety guard, then resumes each local reference policy from
+its actual state immediately after the event. The conventional scheduler uses exact finite
 state dynamic programming per asset, with four cyclic coordinate-descent sweeps
 for the portfolio objective. It is a feasible conventional heuristic; there is
 no global-optimality claim for the portfolio. The objective is identical for

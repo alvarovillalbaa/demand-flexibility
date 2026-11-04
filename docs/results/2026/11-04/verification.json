@@ -1,0 +1,19 @@
+{
+  "all_failures_retained": true,
+  "duplicate_disturbance_trajectories": 0,
+  "energy_sign_and_rebound_identity": "PASS",
+  "gate": 0.001,
+  "heldout_mix_days": 36,
+  "independent_decimal_asset_intervals": 774144,
+  "independent_event_days": 60,
+  "maximum_normalized_decimal_residual": 2.32e-14,
+  "nominal_service_constraints": "PASS",
+  "paired_baseline_and_exogenous_realizations": "PASS",
+  "scheduled": 1920,
+  "service_failures_by_arm": {
+    "intertemporal": 20,
+    "no_intervention": 12,
+    "pointwise": 12,
+    "rule": 12
+  }
+}
