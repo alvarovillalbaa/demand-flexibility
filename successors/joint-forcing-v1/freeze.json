@@ -1,0 +1,22 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "22d5e54c0c0a1ede722ce55d3866112210264a786de23507bec31297916b5b0c",
+    "joint_kernel.py": "f1e2bf308a8136e14827c407329680fbf77190453048e35cf0377ea042f79c69",
+    "joint_source.py": "2f4f6270c997202af6cc2f2e1ac67489150ae492f72c7010bc52884f90a82445",
+    "protocol.json": "f2c060ebcdab54a0c19157d6fb5775ef9233663a781471e48a5a0d195b6be169",
+    "run.py": "a4922a3b0ef6fed6ae572b4859a215507fbb927871f0401bc64d57385b4e849c",
+    "tests/test_joint.py": "bf1b6ce68cd4114b8c683fabb753de7fba910fa011963fd3db38d901574a2177"
+  },
+  "recorded_at": "2026-11-25T01:50:43.313140+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/forcing-lattice-obstruction-v1/freeze.json": "6f8b1921d44ee9a830ea5cfeffd5516c6bc759f1312f0ec8c122ad28078c9c91",
+    "successors/forcing-lattice-obstruction-v1/results/analysis.json": "df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5",
+    "successors/forcing-threshold-v1/freeze.json": "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+    "successors/forcing-threshold-v1/protocol.json": "303e396933a3d84cab0734c0cb2e7e2438bc9f6eef804c69a71d2ec1b663734d",
+    "successors/forcing-threshold-v1/results/audit.json": "e7fbe2657a3c0bb8bc63d26d931f7c663ab129009afb246d6513e3aa0b7a500c",
+    "successors/forcing-threshold-v1/results/study.json": "b16672ef0f07a2bca7556a04d75276ddac4491786ec4a8ac2255dc64f6e482e5"
+  },
+  "version": "en05/joint-forcing/1.0.0"
+}

@@ -1,0 +1,11 @@
+{
+  "study": "en05/thermal-recovery-missing-reading/1.0.0",
+  "reserve_receipt_sha256": "97738134aa9e1d2153b2f30e2bbe9ae972bb336b2c7b84f12bbd4ec9af7a7d6e",
+  "cap_enclosure_width_kW": "1/1000000",
+  "witness_budgets": [0, 1, 12, 23],
+  "witness_missing_hours": [1, 12, 23],
+  "question": "At each registered feeder restriction budget, find the minimum robust cap when one hourly stock reading is absent, with its position known before the prior command. Test every interior reading and retain the original heat service and terminal band.",
+  "information": "The two commands around the absent reading must be chosen from the prior measured stock and conservative remaining lock budget. Local clipping is hidden until the next exact stock sample. Remaining budgets use the fewest restrictions consistent with that sample.",
+  "controls": "Check the two-hour admission region via independent elimination of both control variables. Recompute the early reserve recursion and every endpoint of the reported cap intervals. Check explicit causal commands and replay representative normal, single-lock and double-lock gap paths with the original plant and late continuation.",
+  "scope": "A single announced missing stock reading in the known synthetic forcing, exact remaining readings, the inherited recovery stock tolerance, and deterministic local clipping. Multiple missing readings, unknown outage timing and noisy field operation are outside the model."
+}

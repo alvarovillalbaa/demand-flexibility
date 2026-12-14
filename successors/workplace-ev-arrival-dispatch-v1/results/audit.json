@@ -1,0 +1,10 @@
+{
+  "arrival_prefix_checks": 18816,
+  "audited_input_rows": 3395,
+  "audited_policy_day_ledgers": 12736,
+  "evaluated_site_days": 398,
+  "independent_oracle_checks": 12736,
+  "revealed_request_cap_checks": 15776,
+  "status": "PASS",
+  "study_sha256": "982f907c1ef68babcca553bd35ea0af821df792009c2c036928c81e6dc55722a"
+}

@@ -1,0 +1,38 @@
+{
+  "version": "en05/ev-rebound-frontier/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/ev-rebound-frontier-v1/freeze.json": "86dccfe747f8888eb7f1865bb9ad4ff9c998f55e7918935f598cf22c36d3b5ef",
+    "successors/ev-rebound-frontier-v1/results/first-attempt.json": "20e578d1588bedb265d38d824bd672aa4ef0bd88c4071ff7ab09bddb73222033",
+    "successors/ev-rebound-frontier-v1/results/study.json": "19f00ae42b594123031dec6cf27d10257cd2c36f9e7b85851063915f842c1579",
+    "successors/metered-ev-shift-v1/freeze.json": "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d",
+    "successors/metered-ev-shift-v1/results/study.json": "a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1"
+  },
+  "source_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+  "checks": {
+    "calendar_days_retained": 366,
+    "analyzed_days": 73,
+    "conserved_ac_charge_kWh_per_availability_case": "26307/125",
+    "exact_regions": 219,
+    "closed_feasible_cells": 375,
+    "vertices_checked_against_service_headroom": 1045,
+    "peak_pairs_reconciled_with_scalar_inversion": 438,
+    "independent_decimal_meter_reconstruction_and_session_witnesses": 438,
+    "independent_two_coordinate_lower_certificates": 438,
+    "native_unit_tests": 21,
+    "native_verifier_synthetic_outcomes": 1920,
+    "native_historical_receipt_bytes_unchanged": true,
+    "focused_unit_tests": 4,
+    "isolated_export_files": 22,
+    "exact_replays": ["Python 3.11", "Python 3.12"],
+    "denied_python_socket_and_dns_probes_per_replay": 2,
+    "refusals": {
+      "wrong_successor_pin": 2,
+      "repeat_exclusive_capture": 2,
+      "changed_parent_result": 1,
+      "changed_successor_result": 1,
+      "changed_hourly_source": 1
+    }
+  },
+  "scope": "Deterministic hindsight on the accepted four-feed household cohort and inferred service windows. Prospective availability, independent households, subhour peaks, vehicle-side service and field response remain unverified."
+}

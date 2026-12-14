@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "version": "en05/workplace-ev-notice/1.0.0",
+  "source": {
+    "doi": "10.7910/DVN/NFPQLW",
+    "version": "1.0",
+    "license": "CC0-1.0",
+    "source_file_id": 3998649,
+    "source_rows": 3395,
+    "analysis_fields_compared_between_representations": 5,
+    "retained_raw_or_session_data": false
+  },
+  "freeze_sha256": "76613db1fe9fe2e19b2c67c1768ddfc94a27ad5ebef178a2c6cd803caa1eba2d",
+  "study_sha256": "58c138120112ec354aa47def3d83652e5a2eda2bd379aa9520732fb61252da31",
+  "artifacts_sha256": {
+    "successors/workplace-ev-notice-v1/source.json": "2b746a05e33e0c6404bc42a96754ae2e674d32aee4ca84583496386077062e49",
+    "successors/workplace-ev-notice-v1/freeze.json": "76613db1fe9fe2e19b2c67c1768ddfc94a27ad5ebef178a2c6cd803caa1eba2d",
+    "successors/workplace-ev-notice-v1/results/first-attempt.json": "62a915999eb470bcb29de38199a52fc946391b69019f76419735dfe30d7432fe",
+    "successors/workplace-ev-notice-v1/results/study.json": "58c138120112ec354aa47def3d83652e5a2eda2bd379aa9520732fb61252da31",
+    "docs/results/2026/11-25/workplace-ev-notice-findings.md": "a0766e473549521bea19d381b05af13833c294732da68cb78df64677ec91d427"
+  },
+  "counts": {
+    "event_overlapping_sessions_on_common_support": 500,
+    "site_days": 414,
+    "certified_nonzero_feasible_and_infeasible_watt_brackets": 762,
+    "certified_exact_zero_caps": 894
+  },
+  "checks": {
+    "independent_exhaustive_subset_audit": {
+      "exhaustive_subset_roles": 1656,
+      "skipped_above_ten_slices": 0,
+      "source_dispositions_reconciled": 3395,
+      "aggregate_energy_and_zero_peaks_reconciled": true
+    },
+    "focused_unit_tests_per_python": 4,
+    "owner_unit_tests": 21,
+    "owner_synthetic_cases_verified": 1920,
+    "owner_synthetic_decimal_intervals": 774144,
+    "owner_verifier_used_read_only": true,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS",
+    "isolated_replay": {
+      "source_files": 9,
+      "source_bytes_excluding_external_inputs": 23354,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical_result": true
+    },
+    "rejected": [
+      "wrong external freeze pin",
+      "repeat exclusive capture",
+      "altered original CSV"
+    ]
+  },
+  "scope": "Exact conditional EV event envelopes on admitted observed workplace session windows and energy. Ideal independent caps, printed local clock per site, unknown meter shape, no active dispatch, field response, feeder adequacy or treatment effect."
+}

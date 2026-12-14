@@ -1,0 +1,16 @@
+{
+  "version": "en05/metered-ev-shift/1.0.0",
+  "question": "How much can recorded EV charging reduce evening and whole-day gross demand peaks under fixed energy and increasingly late modeled charging windows?",
+  "registration": "The original hourly release has been used for grid-only studies. Select the only residential feeder with the four required channels from metadata and freeze this analysis before opening charging values or calculating outcomes.",
+  "dataset_version": "2020-04-15",
+  "site": "DE_KN_residential4",
+  "source_feeds": ["grid_import", "grid_export", "pv", "ev"],
+  "first_day_utc": "2016-01-01",
+  "last_day_exclusive_utc": "2017-01-01",
+  "event_hours_utc": [16, 17, 18, 19],
+  "extensions_hours": [0, 2, 6],
+  "admission": "Select all UTC days in 2016. Difference consecutive nominal-hour cumulative registers, assigning the increment to the later bucket. Require all four values, no interpolation markers for these feeds at either endpoint, contiguous labels and nonnegative increments. Reconstruct gross use as grid import minus grid export plus PV generation. Background is gross use minus EV input. Refuse a day with any missing, marked, decreasing or negative-background hour. Days with EV input in their first or last hour are refused for shifting because charging runs may cross the day boundary. Preserve no-charge days.",
+  "windows": "Each session is a maximal run of positive EV hourly increments. Release is its first active hour. The base deadline is the end of the last active hour. Extensions add 0, 2 or 6 available hours, capped by the next observed session release and by the end of the same UTC day. Additional availability is an authored counterfactual. The per-session input limit is its largest observed hourly increment. All sessions deliver their same metered AC input kWh within their window.",
+  "objectives": "For each extension compute the exact minimum full-day peak and the exact minimum evening peak with full-day peak as secondary objective. Use the same background and solar counter convention in both. At the selected peak caps, maximize retained baseline charging and place any remaining energy at the earliest eligible hours. Report signed post-event energy change through midnight, post-event peak and the number of full-day peak increases.",
+  "interpretation": "The baseline is the metered day under a gross-load reconstruction. Treatment is an offline divisibility and availability model. Counterfactual AC input equality does not certify battery-side state, vehicle connection, consent, charger limit, energy savings or field response."
+}

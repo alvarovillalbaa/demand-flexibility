@@ -1,0 +1,22 @@
+{
+  "roles": ["capped", "baseline_13kw"],
+  "baseline_cap_kw": "13",
+  "event_indices": [72, 80],
+  "target_temperature_c": "20",
+  "normal_form_trials": [
+    {"id":"hold-uniform","durations_h":["1/4","1/4"],"equilibrium_offsets_K":["0","0"]},
+    {"id":"single-positive","durations_h":["1/4"],"equilibrium_offsets_K":["1"]},
+    {"id":"opposite-uniform","durations_h":["1/4","1/4"],"equilibrium_offsets_K":["1","-1"]},
+    {"id":"surrogate-99","durations_h":["1/4","1/4"],"equilibrium_offsets_K":["1","-99/100"]},
+    {"id":"surrogate-999","durations_h":["1/4","1/4"],"equilibrium_offsets_K":["1","-999/1000"]},
+    {"id":"hold-nonuniform","durations_h":["1/10","3/10","1/2"],"equilibrium_offsets_K":["0","0","0"]},
+    {"id":"opposite-nonuniform","durations_h":["1/10","3/10"],"equilibrium_offsets_K":["1","-1"]},
+    {"id":"equal-offsets","durations_h":["1/4","1/2","3/4"],"equilibrium_offsets_K":["1","1","1"]},
+    {"id":"zero-tail","durations_h":["1/4","1/4","1/4"],"equilibrium_offsets_K":["1","0","0"]},
+    {"id":"three-signs","durations_h":["1/6","1/3","1/2"],"equilibrium_offsets_K":["1","-2","1"]},
+    {"id":"tiny-excursion","durations_h":["1/100","99/100"],"equilibrium_offsets_K":["1/100000000000000000000000000000000000000000000000000","0"]},
+    {"id":"hold-checkpoints","durations_h":["44","4"],"equilibrium_offsets_K":["0","0"]}
+  ],
+  "surrogate_decay_controls": ["99/100", "999/1000"],
+  "interpretation": "A separate structural controller-class study over rational forcing realizations inside the published rectangles. Arbitrary finite rational useful-heat commands are allowed;this is broader than the unexecuted finite Decimal100policy. No registered policy capture,tapes,energy savings or physical control is performed."
+}

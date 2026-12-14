@@ -1,0 +1,10 @@
+{
+  "study": "en05/ev-hourly-peak-floor/1.0.0",
+  "predecessor_freeze_sha256": "d4331ad1f8e14f0a69a9d7a76d18053f682ee191495099d8a9aa4a21691e3a6f",
+  "predecessor_study_sha256": "7f3248a163b39e9e77d14f8e337e4635a88015f554a3c11aa5c53141e7aa697b",
+  "target": {"day": "2016-08-13", "boundary": "grid_net", "hour_from_day_start": 14},
+  "primary": "Close the single hour left open by the fixed-comparator proof. Keep both paths, the complete original common opening domain and the shared hourly retention band. Compare the alternative state at this hour jointly with a lower envelope on the maximum recorded state from this hour through day end. Keep the earlier fixed-comparator ceilings for all other hours.",
+  "certificate": "Propagate the exact two-coordinate convex hull of reachable endpoint states to the target hour. For a given recorded state at this hour, propagate the least possible recorded continuation. The maximum over the current and future minima lower-bounds every feasible recorded peak. Split the recorded coordinate into exact affine pieces, and bound alternative minus this floor over the polygon. Separately audit every polygon halfspace by a scalar support recurrence and every floor chord by concavity of its single recorded hour's minimum state.",
+  "lineage": "The previous unresolved result remains frozen. A sampled edge diagnostic guided the choice to use the future recorded hours. This version verifies a full continuous-domain bound, preserves every other hour's certificate and uses a previously attained whole-day lower witness.",
+  "limits": "Measured CoSSMic power series with simulated charging and squared-load proxy. No measured case temperature or transfer beyond the inherited sensitivity model."
+}

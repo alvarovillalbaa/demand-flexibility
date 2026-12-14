@@ -1,0 +1,157 @@
+{
+  "study": "en05/workplace-ev-deadline-reserve/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "b5042c01870f292200c958f98d2307d39b424bfe0afef1f62c24b4a6e7d4f06a",
+  "source": {
+    "dataset": "https://doi.org/10.7910/DVN/NFPQLW",
+    "original_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+    "original_csv_bytes": 455103,
+    "public_mirror_url": "https://github.com/awais345/Ev_Charging_Stations/blob/master/station_data_dataverse.csv",
+    "public_mirror_blob": "e982a32f18fa5767b087d36eb60183ade51cf252",
+    "verified_transformation": "Restored CRLF line endings; exact publisher CSV SHA-256 and MD5",
+    "temporary_source_copies_removed": true,
+    "audited_source_rows": 3395,
+    "site_days": 414,
+    "admitted_obligations": 1021,
+    "parent_receipt": "docs/results/2026/11-25/workplace-ev-asymmetric-cap-verification.json",
+    "parent_receipt_sha256": "209d4c5a63819e7ba63af6d13ec7750c7ab262e2bb1419ebcca420b1c38e5297"
+  },
+  "primary": {
+    "zero_event_site_days_by_rate_and_advance_s": {
+      "3300": {
+        "after_only": {
+          "0": 144,
+          "1800": 35,
+          "3600": 5,
+          "900": 81
+        },
+        "before_only": {
+          "0": 32,
+          "1800": 0,
+          "3600": 0,
+          "900": 0
+        },
+        "both_sides": {
+          "0": 144,
+          "1800": 35,
+          "3600": 5,
+          "900": 81
+        },
+        "symmetric_reference": {
+          "0": 32,
+          "1800": 0,
+          "3600": 0,
+          "900": 0
+        }
+      },
+      "6600": {
+        "after_only": {
+          "0": 157,
+          "1800": 49,
+          "3600": 6,
+          "900": 113
+        },
+        "before_only": {
+          "0": 34,
+          "1800": 0,
+          "3600": 0,
+          "900": 0
+        },
+        "both_sides": {
+          "0": 157,
+          "1800": 49,
+          "3600": 6,
+          "900": 113
+        },
+        "symmetric_reference": {
+          "0": 34,
+          "1800": 0,
+          "3600": 0,
+          "900": 0
+        }
+      }
+    },
+    "post_event_headroom_original_cohort_reserve_s": {
+      "3300": {
+        "days": 144,
+        "quantiles_s": {
+          "1/2": 1013,
+          "9/10": 2544
+        },
+        "right_censored_at_one_hour": 5
+      },
+      "6600": {
+        "days": 157,
+        "quantiles_s": {
+          "1/2": 1260,
+          "9/10": 2890
+        },
+        "right_censored_at_one_hour": 6
+      }
+    },
+    "status_totals_over_all_arms_and_rates": {
+      "individual_rate_infeasible": 3536,
+      "positive_event": 6008,
+      "shared_cap_infeasible": 2392,
+      "zero_event": 1312
+    }
+  },
+  "checks": {
+    "exact_event_minimum_checks": 9712,
+    "reserve_flow_certificates": 10222,
+    "whole_second_reserve_threshold_checks": 734,
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "external_csv_bytes": 455103,
+      "external_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+      "file_count": 40,
+      "gitless": true,
+      "identifying_rows_in_output": false,
+      "independent_audit": true,
+      "logical_bytes": 121283,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false zero-event count",
+        "false reserve quantile",
+        "changed external CSV"
+      ]
+    },
+    "native_unit_tests": 21,
+    "native_main_cases": 1920,
+    "native_independent_decimal_intervals": 774144,
+    "native_fnd01_envelopes": 16,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 4,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/workplace-ev-deadline-reserve-v1/freeze.json": "b5042c01870f292200c958f98d2307d39b424bfe0afef1f62c24b4a6e7d4f06a",
+    "successors/workplace-ev-deadline-reserve-v1/results/first-attempt.json": "ee011a2da1e0936ce733920fdd543ed65abf21ec43648e0a8f73be45a9484fcf",
+    "successors/workplace-ev-deadline-reserve-v1/results/study.json": "dfd0d0a7297d32a0ad29508e568b2c2314fab5d2caec865fee37220d80f93a9d",
+    "successors/workplace-ev-deadline-reserve-v1/results/audit.json": "813b6142f5c0540f00566baac53e0ffc430e3c09c8f860d2fc8438ef02c5964b",
+    "successors/workplace-ev-deadline-reserve-v1/results/export-manifest.json": "fdba2d7ac9074ccf3d1c208e9cf82437c9854566b7e4a39badb44547b0951a7b",
+    "docs/results/2026/11-27/workplace-ev-deadline-reserve-findings.md": "52ac561bc31a32082e9c933882d6266d44ed80179d33cc6822b7219b25e14dd3"
+  },
+  "evidence_boundary": "Retrospective ideal modulation of recorded charging windows under modeled shared EV-only caps. Infeasible cases are retained in the full denominator. Driver departures, measured feeder headroom and causal dispatch remain unverified."
+}

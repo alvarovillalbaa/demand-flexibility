@@ -1,0 +1,59 @@
+{
+  "schema_version": "en05/workplace-ev-feeder-verification/v1",
+  "study": "en05/workplace-ev-feeder/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.7910/DVN/NFPQLW",
+    "license": "CC0-1.0",
+    "version": "1.0",
+    "rows_verified": 3395,
+    "publisher_analysis_fields_reconciled": 5,
+    "parent_receipt_sha256": "31d5db9602ebfd397ee62fa0e516805bec13fcab1f7bc57890cc38eb17efd683",
+    "retained_data": "Aggregate counts and cap distributions only."
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "19f6e912cceb64313baa89ac5537b7bdd9f64adcc79db46e84a493100e42bc30",
+    "pinned_files": 5
+  },
+  "computed_certificates": {
+    "verified_witnesses": 3759,
+    "verified_strict_cuts": 3326,
+    "exhaustive_job_subset_certificates": 7085,
+    "above_job_subset_audit_limit": 0
+  },
+  "independent_exact_cut_audit": {
+    "status": "PASS",
+    "archival_source_rows": 3395,
+    "programs": 828,
+    "independent_whole_watt_optima": 4140,
+    "session_subsets": 6556
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files_excluding_external_inputs": 19,
+    "bytes_excluding_external_inputs": 52100,
+    "socket_and_dns_probes_denied": 2,
+    "study_and_first_attempt_byte_identical": true,
+    "focused_unit_tests_per_python": 4
+  },
+  "native": {
+    "unit_tests": 21,
+    "main_cases": 1920,
+    "decimal_intervals": 774144,
+    "fnd_envelopes": 16,
+    "fnd_linked_bundle": "PASS",
+    "fnd_tamper_rejections": 4
+  },
+  "integrity": {
+    "negative_controls": 3,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Optimal EV-only charging schedules under the pinned site-day windows and modeled caps. Actual feeder constraints, other site demand, delivered intervention and behavioral response remain unmeasured.",
+  "sha256": {
+    "successors/workplace-ev-feeder-v1/freeze.json": "19f6e912cceb64313baa89ac5537b7bdd9f64adcc79db46e84a493100e42bc30",
+    "successors/workplace-ev-feeder-v1/results/first-attempt.json": "6bd4a18faa7846c3dc4ba90b6c6ec09731b40c5bb918ebc07e09ce0f476270b3",
+    "successors/workplace-ev-feeder-v1/results/study.json": "57ac3ac4ca03add9ca4be49951d5b0e5ad1a53086f37618c8e1c021d29cbb277",
+    "docs/results/2026/11-25/workplace-ev-feeder-findings.md": "cfa2ac3f64df4243db4ec75320556b06dcc2eba4112ee20fc715b44c69449079"
+  }
+}

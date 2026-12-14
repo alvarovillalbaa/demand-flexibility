@@ -1,0 +1,64 @@
+{
+  "study": "en05/ev-hourly-peak-floor/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+    "producer": "energy-orchestration",
+    "producer_hourly_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "meter_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+    "hourly_retention_receipt_sha256": "6eafa644e2979c1933ee784fbdf98441095470bdd1bdf73d69a8e3ab6f5a4008"
+  },
+  "primary": {
+    "shared_hourly_retention_bounds": ["5/8", "7/8"],
+    "complete_daily_closing_certificates": 95,
+    "complete_daily_peak_certificates": 95,
+    "inherited_same_hour_certificates": 93,
+    "fixed_comparator_new_boundary_certificates": 3,
+    "joint_floor_new_boundary_certificates": 1,
+    "worst_peak_gap_kW2_outward_enclosures": {
+      "2016-08-13": {"gross": [-0.257308, -0.071635], "grid_net": [-0.005365, -0.005364]},
+      "2016-08-30": {"gross": [-0.000150, -0.000149], "grid_net": [-0.000646, -0.000403]}
+    },
+    "exact_gap_boundaries": ["2016-08-13/grid_net", "2016-08-30/gross"],
+    "reference_event_reduction_retained_percent_rounded": 4.348
+  },
+  "checks": {
+    "first_attempts_preserved": 2,
+    "first_method_unresolved_boundaries_preserved": 1,
+    "capture_python": "3.12.14",
+    "new_focused_tests_per_runtime": 5,
+    "focused_test_runtimes": ["3.11.16", "3.12.14"],
+    "independent_paired_state_supports": 275,
+    "independent_opening_cells": 11,
+    "joint_floor_polygon_supports": 14,
+    "joint_floor_chords": 4,
+    "parent_daily_boundary_rechecks": 2280,
+    "gitless_replay_python": "3.11.16",
+    "gitless_audit_python": "3.12.14",
+    "gitless_paths": 119,
+    "gitless_producer_paths": 4,
+    "gitless_logical_bytes": 20060372,
+    "gitless_byte_identical_replays_and_audits": 4,
+    "gitless_denial_probes": 5,
+    "gitless_tamper_refusals": 4,
+    "native_operator_tests": 21,
+    "native_synthetic_scheduled_outcomes": 1920,
+    "native_decimal_asset_intervals": 774144,
+    "native_preserved_receipt": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71",
+    "workspace_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/ev-hourly-peak-v1/freeze.json": "d4331ad1f8e14f0a69a9d7a76d18053f682ee191495099d8a9aa4a21691e3a6f",
+    "successors/ev-hourly-peak-v1/results/first-attempt.json": "d0c7129a127feeee02bf6dfc037e4511aa0e2b6318f550529aa326b1dd343eea",
+    "successors/ev-hourly-peak-v1/results/study.json": "7f3248a163b39e9e77d14f8e337e4635a88015f554a3c11aa5c53141e7aa697b",
+    "successors/ev-hourly-peak-v1/results/audit.json": "dc20fc0e58e74c8b5fff91141967191a9d9515147a93596073553d0ac34a3d89",
+    "successors/ev-hourly-peak-floor-v1/freeze.json": "f4f4d9294349bc3eb9bc834fec350b3467c7c7e1333fc9893f6ba7eb1f5c0199",
+    "successors/ev-hourly-peak-floor-v1/results/first-attempt.json": "e943a42fc34add0f10f9bd07f0578acf4be4de3c7d799917b3560af4d7b78244",
+    "successors/ev-hourly-peak-floor-v1/results/study.json": "06335212252d87304f714f73bca47d1bd50cb8c692558eac3e70cfd218e400e5",
+    "successors/ev-hourly-peak-floor-v1/results/audit.json": "478d8681458018cc17abeac109109e1d4d2129aae45dd4db79f155dca8ce0538",
+    "successors/ev-hourly-peak-floor-v1/results/export-manifest.json": "a4b24d636a2a539d09e75cf04dcac4732eba8b4c658eb7561cf77a6b3cfca8cc",
+    "docs/results/2026/11-27/ev-hourly-peak-findings.md": "56512e075aa7c2620ae227cd0286463e398b8452fd96942ae35514f1733b52f7"
+  },
+  "scope": "Continuous mathematical comparison of one square-load thermal proxy under the inherited hourly band, dates, schedule and shared run openings. No calibrated temperature, actual operating authority or transfer beyond the registered measured cohort."
+}

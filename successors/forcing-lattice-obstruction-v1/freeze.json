@@ -1,0 +1,9 @@
+{
+  "before_first_complete_analysis": true,
+  "files_sha256": {
+    "README.md": "6668ec633de4056c00f3a4224218d2cf897048938cee2d676d764f6b63d50091",
+    "analyze.py": "cbd274a0e6c6f67782d46e9ac4770bd30edd794fd124a518a759f10753ff28eb",
+    "tests/test_obstruction.py": "e00002f04f75d5bc6682930e636d77c04c2da620f3e6c1664678d8689db2975e"
+  },
+  "threshold_freeze_sha256": "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b"
+}

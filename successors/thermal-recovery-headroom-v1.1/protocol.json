@@ -1,0 +1,7 @@
+{
+  "study": "en05/thermal-recovery-headroom/1.1.0",
+  "exact_target_receipt_sha256": "447f8fe67372cd5d8b2876e48f13deb8d4c1fed54e87d97076e3e4b0ecddf1f8",
+  "deviation": "The exact-target first outcome remains frozen. Its mild and warm two-hour exclusions arise from rounding the stored baseline inventory upward by less than 1e-9 kWh. This successor admits the original plant verification tolerance around the unrounded archived stock at the recovery deadline. All restriction definitions, exact no-withdrawal headroom anchors, event commands, recovery hours, and hourly useful heat remain fixed.",
+  "terminal_tolerance_field": "terminal_kwh",
+  "plant_witness_budgets_hours": [0, 1, 4, 8, 12, 24]
+}

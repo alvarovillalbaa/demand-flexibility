@@ -1,0 +1,106 @@
+{
+  "study": "en05/workplace-ev-arrival-dispatch/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "cdd52ffcd63d8b8440ce4ae85d7047313468b8c4508f67a88d2cab3999cb34ab",
+  "source": {
+    "dataset": "https://doi.org/10.7910/DVN/NFPQLW",
+    "original_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+    "original_csv_bytes": 455103,
+    "public_mirror_blob": "e982a32f18fa5767b087d36eb60183ade51cf252",
+    "public_mirror_url": "https://github.com/awais345/Ev_Charging_Stations/blob/master/station_data_dataverse.csv",
+    "verified_transformation": "CRLF restoration matches the publisher SHA-256 and MD5",
+    "temporary_source_copies_removed": true,
+    "parent_receipt": "docs/results/2026/11-27/workplace-ev-deadline-reserve-verification.json",
+    "parent_receipt_sha256": "c4d309c94c66ddec8bfae1a7b3903b0c3ad7df66511c40210cd7adb96fa14d00"
+  },
+  "primary": {
+    "eligible_site_days": 414,
+    "history_only_first_site_days": 16,
+    "scored_days_per_arm": 398,
+    "after_only_900_s_counts": {
+      "3300": {
+        "eager_earliest_deadline_avoidable_service_failure": 8,
+        "eager_earliest_deadline_complete": 235,
+        "eager_earliest_deadline_zero_event_and_complete": 0,
+        "evaluated_days": 398,
+        "event_aware_replan_avoidable_service_failure": 3,
+        "event_aware_replan_complete": 240,
+        "event_aware_replan_zero_event_and_complete": 100,
+        "intrinsic_rate_failure": 139,
+        "oracle_complete": 243,
+        "oracle_zero_event_and_complete": 101
+      },
+      "6600": {
+        "eager_earliest_deadline_avoidable_service_failure": 0,
+        "eager_earliest_deadline_complete": 374,
+        "eager_earliest_deadline_zero_event_and_complete": 1,
+        "evaluated_days": 398,
+        "event_aware_replan_avoidable_service_failure": 11,
+        "event_aware_replan_complete": 363,
+        "event_aware_replan_zero_event_and_complete": 196,
+        "intrinsic_rate_failure": 6,
+        "oracle_complete": 374,
+        "oracle_zero_event_and_complete": 199
+      }
+    }
+  },
+  "checks": {
+    "audited_source_rows": 3395,
+    "exact_policy_day_ledgers": 12736,
+    "independent_oracle_checks": 12736,
+    "arrival_prefix_checks": 18816,
+    "revealed_request_cap_checks": 15776,
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "external_csv_bytes": 455103,
+      "external_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+      "file_count": 53,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 178114,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "raw_session_data_retained": false,
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented complete-service count",
+        "changed external CSV"
+      ]
+    },
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "native_unit_tests": 21,
+    "native_main_cases": 1920,
+    "native_independent_decimal_intervals": 774144,
+    "native_fnd01_envelopes": 16,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 4,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/workplace-ev-arrival-dispatch-v1/freeze.json": "cdd52ffcd63d8b8440ce4ae85d7047313468b8c4508f67a88d2cab3999cb34ab",
+    "successors/workplace-ev-arrival-dispatch-v1/results/first-attempt.json": "f0ec59c06e63d1ca1c6ada32f91b4a9d4c3ae60e436763a554a70ca212f44570",
+    "successors/workplace-ev-arrival-dispatch-v1/results/study.json": "982f907c1ef68babcca553bd35ea0af821df792009c2c036928c81e6dc55722a",
+    "successors/workplace-ev-arrival-dispatch-v1/results/audit.json": "a9655ae3bb928ac7a1fce8e2aef38fd10a0952f047b4ee14e813d23d0c1b7f0f",
+    "successors/workplace-ev-arrival-dispatch-v1/results/export-manifest.json": "94bc81c6cefac9ab94ef7d80e84b1e8eb3fb56e1ec3d069c8cc70b5b7823468c",
+    "docs/results/2026/11-27/workplace-ev-arrival-dispatch-findings.md": "800a844f90588120937a1aef1da58b4e89af5deed3304cbfcad0b6df5330f250"
+  },
+  "evidence_boundary": "Retrospective chronology. Historical caps are modeled and original energy and window closure are treated as known at arrival. Live inputs, equipment and observed delivery remain unverified."
+}

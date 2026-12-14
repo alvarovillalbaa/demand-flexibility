@@ -1,0 +1,17 @@
+{
+  "schema": "en05-finite-thermal-authored-development-error/1.0.0",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 -B demand-flexibility/docs/results/2026/11-17/check_finite_thermal_independent_authored_v1.py",
+  "working_directory": "RESEARCH",
+  "exit_code": 1,
+  "harness_sha256": "31be9d67900bb7918ee64125790f12040da3e4e8061dbec6465d7474887dd8e4",
+  "failure": {
+    "class": "FileNotFoundError",
+    "reason": "ROOT parents[6] resolved SOFTWARE instead of RESEARCH; execution.py was sought at SOFTWARE/demand-flexibility/successors/finite-thermal-policy-v1/execution.py",
+    "first_failing_line": 41
+  },
+  "reached_core_import": false,
+  "reached_authored_execution": false,
+  "registered_matrix_loaded": false,
+  "registered_execution_calls": 0,
+  "correction": "Use parents[5] for the outside-freeze authored harness. Scientific source and checker unchanged by this path correction."
+}

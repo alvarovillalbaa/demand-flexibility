@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "bounds": 100,
+    "probes": 1032,
+    "refusal_precedes_spread_upper": 100,
+    "roles_by_cap": {
+      "baseline_13kw": 15,
+      "capped": 10
+    },
+    "source_roles": {
+      "CERTIFIED_FINITE_LATTICE_POLICY": 280,
+      "CERTIFIED_IDEAL_LATTICE_OBSTRUCTION": 247,
+      "PARENT_ROLE_UNAVAILABLE": 24,
+      "added": 25
+    },
+    "wider_than_one_cell": 44
+  },
+  "output_bytes": 421436,
+  "parallel_runner_sha256": "2e2ee31f255f527891781b0906fd12b551eb00c195fb2596d29fe363b3c2b82e",
+  "python": "/opt/homebrew/bin/python3.11",
+  "scientific_sha256": {
+    "audit": "e7fbe2657a3c0bb8bc63d26d931f7c663ab129009afb246d6513e3aa0b7a500c",
+    "study": "b16672ef0f07a2bca7556a04d75276ddac4491786ec4a8ac2255dc64f6e482e5"
+  },
+  "status": "PASS"
+}

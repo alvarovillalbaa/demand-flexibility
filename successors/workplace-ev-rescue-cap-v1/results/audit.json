@@ -1,0 +1,10 @@
+{
+  "archival_rows_independently_checked": 3395,
+  "attaining_rescue_flows": 20,
+  "flow_solves": 57,
+  "prefix_restore_arms_checked": 34,
+  "status": "PASS",
+  "strict_cap_lower_cuts": 23,
+  "study_sha256": "896d8621dd1b52720c4568211c072be18cc1e6ecfef397f1a95ada01694cb65e",
+  "unlimited_feeder_exclusions": 14
+}

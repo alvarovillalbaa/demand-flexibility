@@ -1,0 +1,25 @@
+{
+  "dataset": "Replication Data for: A Field Experiment on Workplace Norms and Electric Vehicle Charging Etiquette",
+  "doi": "10.7910/DVN/NFPQLW",
+  "version": "1.0",
+  "license": "CC0-1.0",
+  "file_id": 3998649,
+  "source_rows": 3395,
+  "version_metadata": {
+    "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.0?persistentId=doi%3A10.7910%2FDVN%2FNFPQLW",
+    "sha256": "8c9ff76839def084d7c6469f81aeaf77da974beb0da21a862cb231c73403d02c"
+  },
+  "original_csv": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/3998649?format=original",
+    "bytes": 455103,
+    "md5": "4dd55954d86ea25f21367d9e8d4f379c",
+    "sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b"
+  },
+  "archival_tsv": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/3998649",
+    "bytes": 463157,
+    "etag_md5": "7469baff53472e365610aee61e18d1fe",
+    "sha256": "f5a5d4cbce295f3b093e77b608d237e41d3bb509832e088cab64072d9d1f9d3e"
+  },
+  "integrity": "The version metadata MD5 matches the original CSV's MD5 and HTTP ETag. The displayed byte count is the tabular export's length. That TSV has its own matching ETag and is independently compared field-for-field on the admitted geometry."
+}

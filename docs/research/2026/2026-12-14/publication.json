@@ -1,0 +1,312 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "c4433b997230930ec4ac8506e0a14efbe6d9b4a3",
+  "local_parent": "1055c50ceedf2396b5554068cf7b9a9626bafc55",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-17/causal-offer-selected-cap-review.json": {
+      "sha256": "567009f605a75dec187562cfb01365aece63f606e839d638f156d683f0f446a0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-thermal-independent-authored-checks-first-command.json": {
+      "sha256": "711e376b5f017fdda4b5e990b3141c2e20a3b5fcb16686fab8441682b63f9369",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-thermal-independent-development-v1.0.2.json": {
+      "sha256": "e564be44ee49e51475f0ccc800e2d600bc51defaf5a5b250239114db0a44f3f7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-thermal-independent-execution.json": {
+      "sha256": "bb4cc0b10090bc4f316475b2f9bfa272a76cc950634465bf5e9e68e10156e2d8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-thermal-independent-first-command.json": {
+      "sha256": "63d9a8e71cf35bf1974fad3c5ecd37e51872977ab6506d4a4aa26ea714b2a1ee",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-thermal-independent-metadata-v1.0.1-first-command.json": {
+      "sha256": "c48a9e607a410e5fb5191aeef199360cb6420619ca2ec96ce30e87c7fc310f27",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/causal-thermal-prefreeze-peer-review.json": {
+      "sha256": "a2d131ce2ad1f56933d033718c3a5bc71d048ed21598af229149dc48e2c84b53",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-core-authored-checks-v1.0.1.json": {
+      "sha256": "a9aae30400dc9fd50203f6ef3ea081276c1f2513fd01a6377954524d20bf1b58",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-core-authored-checks.json": {
+      "sha256": "b36561a20a4c7f276d7359d3d8653cc3b85d10b14c696c15c7b18ab20bab4dc1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-independent-development-checks-v1.0.1.json": {
+      "sha256": "29b528ab6b026038af0df942e5345c508dd3f751535edb6733c166104b295e49",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-independent-development-checks.json": {
+      "sha256": "3a979cb2b2bd99e4ecf6dec6674c0bae97ebc56d3b6e16ff8a5a90d381bb13c1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-independent-peer-review-closure-v1.0.1.json": {
+      "sha256": "127f1db5fa8d7db45f8536dfc0d2768acf5697fc190c05bda5abe88cb2e02856",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-independent-peer-review-closure.json": {
+      "sha256": "5845c95745c0df0db328603eb5c9f327f998f57df9c6faacfc8164dba7c04b6e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/finite-thermal-independent-peer-review.json": {
+      "sha256": "66a7c198c698e2813407e603d9fff7bd5aad760f8ddbd3a0d1efb546d5230da0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-development-controls.json": {
+      "sha256": "1cc3982d5bb95390d89c905e1b0f8d8d59c7b1ceb4b2ce396e66f0198f4b0f01",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-first-phases.json": {
+      "sha256": "7f0d6ad4fd922050bbe247534340bdb536639d28c550ac07b6a14c0910583e70",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-native.json": {
+      "sha256": "aed6284f43ba9644aff35bdcf511f8fb5936398020ff4864f4ff2a9811b851cf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-replay-python311.json": {
+      "sha256": "c43e6e769bc065949ebcce7b5482456c4ba077fe93f883b097f766c2197fe316",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-replay-python312.json": {
+      "sha256": "bbfc774507e34849a017ab03e4b59fc31bcdc60e0f9554cbaafd2c2298bed3c5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-runtime-readbacks.json": {
+      "sha256": "3b1c81815405f8ed7e84e6ba4a11b1264e99d9e009899c1e48b39fea6b9b6c4e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/rational-recovery-verification.json": {
+      "sha256": "e259158231763f8bb0be51dc969cb32c1a493610012aa719d625dc719cd78619",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-development-01.json": {
+      "sha256": "1d7790e78a76c89a9379fabe12263cefd639dcb1dbbae7845fcef227203abf97",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-development-02.json": {
+      "sha256": "fd05667d8de5c6a495471156bab29db464338c3ec43578b4a59b8f75074ad344",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-development-final.json": {
+      "sha256": "23f9a10a1e9c1ab62c3d2bb5257bbc210cc834564306fab435757c22080230d5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-exact-readback.json": {
+      "sha256": "0d5e492abe7f4f8ecaa2fcf72c5f69fdba273c389dc771362205bc1b3e815b05",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-first.json": {
+      "sha256": "1f51a37caefd17d843db6e20c3c51fbedc450d3348eb29a7b9712436bd14f540",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-native.json": {
+      "sha256": "44ce69958629c1b35376593a32b900500a1399c9aadc23d09bd27ff41cfd8461",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-python311.json": {
+      "sha256": "0be43e5138c3cf4306c49124aa1d7351f4de6fd00383c46e9e0185f9f87a7cbd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-python312.json": {
+      "sha256": "e0cb06d5d02cd1f9731b6d6f3dcaff0c74bbe6b4b914010292cdc62e2c7f883f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-readbacks.json": {
+      "sha256": "b1345c079ead7bf258ea2a9317509e68f9fb6f442339182217e29783e5e3ef8e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-supporting.json": {
+      "sha256": "ec53d25461e5a062b3360bf01393e956ea0c0ccdb90dfab40ac9d21a97798e48",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-feedback-verification.json": {
+      "sha256": "1837776d471ede2419247c0ef0ea76fa4712d8b828687a8439b7c0f79f4526dd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-development.json": {
+      "sha256": "4b0cf4c27a99122576a39311d90f6abd06e0b4a92dbfbdc6e57cb63fe1995e4e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-first.json": {
+      "sha256": "6b0b1f3003993e622a1a4b1becb9c335b3ec01efcdde22e4c7195ac2b28d4c49",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-native.json": {
+      "sha256": "93c4d431c56c551df8eb42ee65d3e4006cfbd59140db1388580ab2ddc426529c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-python311.json": {
+      "sha256": "19110f080b769d92e3734c834b478cbfdd9febb3830f85428536c1a4ad68cbbf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-python312.json": {
+      "sha256": "9980bc4a78f8880047712cb95102061c4a576d66db4d55f6dd4619f16def3a38",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-supporting.json": {
+      "sha256": "8f9b08f84f8273dffc0c331119d22033c31795f98a94540aa729505aae2b5027",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/lattice-hold-verification.json": {
+      "sha256": "dbc8dd53006776086a68e1cdd8e5849dee7b6e06cc56874e167dbb1bba8c5578",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-development-02.json": {
+      "sha256": "645efe3ee11997c1a65e5172f93d83439f4f41b9ee496e1d88bdae4c70c957b7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-development.json": {
+      "sha256": "500b4ab04ba1a200c0406f107dab6fda6d6a0447bc9759ed477fce3c976c88b1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-first.json": {
+      "sha256": "796b5bab358d2578e331ba87c68ea98547dae18826936cefadd0bcc96e8c40d4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-native.json": {
+      "sha256": "6e335189a1c5393b63a1cd09d3ab207b226ce5bdb6fc61e66fd07c2304b0c0bf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-python311.json": {
+      "sha256": "6a49d3e8fdb50b01ebbc09dc28f088ec7424b674c8d910b96b9037822303f508",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-python312.json": {
+      "sha256": "7ed536cccee9b8aeaed15eb7dc2e3687b84fab53a040e73278e350303b94650d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/noisy-forcing-verification.json": {
+      "sha256": "44840b779935269f6ce0eefeeb0784850fcf124468f921109c8c454bf1d32b0b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/partial-forcing-development-01.json": {
+      "sha256": "50e6dedb04306286a92f2fcfc476decf439d4ad653e59c6f87774b8d8c269a9b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/partial-forcing-first.json": {
+      "sha256": "a059cdb0a89a047b85e1198383f27eaf9db374874257601c366d1fe167583166",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/partial-forcing-native.json": {
+      "sha256": "209b6569abcf4d544aef7ca5a35e28a6aec3aff23081d66e127afb215b5465ef",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/partial-forcing-python311.json": {
+      "sha256": "51b96cb80ab9f47ae70d57bb59019df2ed9a7294102b47021186849a2f6fea05",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/partial-forcing-python312.json": {
+      "sha256": "db4aa103c631f5147137eee5ffa4bc24cdb65656b1ac99d27efe2b1a4fa2e41b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/partial-forcing-verification.json": {
+      "sha256": "d6dff061ba6be7ff60b37090b48242b6bc660a18111a24e62555ff98abae0919",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/causal-ev-shift-development.json": {
+      "sha256": "2458734e946488112b405f60c0aefdbd99192daab1a09e1aacf3a7abfc82805a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/causal-ev-shift-first.json": {
+      "sha256": "112b65b59c5c887f42b5e62bc7387c2ae30371144278a5d2e0590463ccf1e5d5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/causal-ev-shift-native.json": {
+      "sha256": "f8f50e7f2b178d899b0fc2d0c98c89e8fdb7b75b7b6a2b5efea7b14d4e71d60d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/causal-ev-shift-python311.json": {
+      "sha256": "673f5837200bac9834d7b2417352e4e55241b6c41934a8479a20905fe24cdd56",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/causal-ev-shift-python312.json": {
+      "sha256": "6f7c7c21c48846aacc6f6e7442d35a9a7b71c0936fbe063241964eddcd213b10",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/causal-ev-shift-workspace.json": {
+      "sha256": "a6c72a6a8d3218c30a3a18ecc4329df46f6c86a852be1818fce99331a560e34f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/forcing-threshold-analytic.json": {
+      "sha256": "f97f7dde1782abd0074561a74e67b6ead18dc7223e2a1c40c4ec06555767ea79",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/forcing-threshold-development.json": {
+      "sha256": "16e94abe55e04d43545886a738b92c509a02025e71d1c7f8dac755da1388c000",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/forcing-threshold-native.json": {
+      "sha256": "a46eb6cfb79acebf4a548e627d27d25fac33b949931f7baf771cc3c1978367d3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-development-retry.json": {
+      "sha256": "b523c47d745c23a39b41b964b16fee5446c904d143b5b2d456b381fa48cc8ae8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-development.json": {
+      "sha256": "6b7b4a4c7d8e62d2820c253bb6bf55125e26b19b69e009f742c86de6ebe1b744",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-first.json": {
+      "sha256": "0dc723701730a16ccc5a1abac8b2717ab9c0277635f90bc68f3c8fe10139f884",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-native.json": {
+      "sha256": "1c32d50ec2e434eeaf7af3c2e44ef74594469bd191cd0618e64dfb259c535a66",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-python311.json": {
+      "sha256": "0d6ee51a5f235304c9fb04815a8dee4b8669281547160c6aeb6b30de0fcab448",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-python312.json": {
+      "sha256": "725140eef920325f622b9177648b694348001337259100e29e25a418bbfcf3e2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/joint-forcing-workspace.json": {
+      "sha256": "e95cea0657b51d3d444deff5d886542117d439f81b988869a149bf63f4326d9c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-ev-shift-development.json": {
+      "sha256": "d72ca9b321ac262759503eeb56bb8532c7467071014ac89fae4999c7544ca12e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-ev-shift-first.json": {
+      "sha256": "eb8fbbdcc7b60c79341468a7aca37ed889f170b30b54df7281086d4e532df062",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-ev-shift-native.json": {
+      "sha256": "739c74b3fb9ef24a31fff0992fcf87ce68fb767391681858027c99a0588c5d33",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-ev-shift-python311.json": {
+      "sha256": "b12b21894a9d32e84bf8a3b785a45b58e706192b6002f89d3c06f89da7df51f5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-ev-shift-python312.json": {
+      "sha256": "d34dcbb2d0b8921a7a8330e29fc4f13e63d293feb7a8e35ea80b8b0075ac0200",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/metered-ev-shift-workspace.json": {
+      "sha256": "36ef6d0b907b41aa09a1f4a7a317bb10a9709320f46e2b50c5071c768b66b2b3",
+      "reason": "host or secret pattern"
+    },
+    "successors/complete-analysis-v1/history/1.0.0/source-evidence.tar.gz": {
+      "sha256": "e82b0ce83b156589ba0b899cf8823595bb89a5705745bdc72cb51d99f12287de",
+      "reason": "source material"
+    },
+    "successors/thermal-transition-admission-v1/results/replay-format-verification.json": {
+      "sha256": "d74cd56f36773d51cb213261ed8b0f5f2b7701870643fdad17503df442bdf451",
+      "reason": "host or secret pattern"
+    }
+  }
+}

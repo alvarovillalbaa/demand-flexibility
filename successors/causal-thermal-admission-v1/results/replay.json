@@ -1,0 +1,52 @@
+{
+  "schema": "en05-causal-thermal-primary-replay/1.0.0",
+  "status": "PASS_EXACT_PRIMARY_REPLAY_WITH_CERTIFIED_NEGATIVES",
+  "first_registered_capture_attempts": 1,
+  "freeze_sha256": "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+  "study_gzip_sha256": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432",
+  "compressed_bytes": 915629,
+  "decoded_bytes": 15016033,
+  "decoded_raw_sha256": "14afff4ca9977f5feb96a0d8b0c533e30883cdcb5b9548f51449ba3e822e3e3c",
+  "first_capture": {
+    "command_template": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B successors/causal-thermal-admission-v1/study.py --capture --source-root ../thermal-efficiency --freeze-sha256 TRUSTED_RAW_FREEZE_SHA256",
+    "confirmed_session_id": "77453",
+    "chunk_id": "506933",
+    "wall_time_seconds": 0.000010167,
+    "exit_code": 0,
+    "original_token_count": 94,
+    "output": "{\"bytes\": 915629, \"case_status_counts\": {\"certified_bracket\": 32, \"full_cap_infeasible\": 6, \"standby_feasible\": 34}, \"compressed_bytes_match\": null, \"mode\": \"capture\", \"parent_parity_status_counts\": {\"matched\": 6}, \"sha256\": \"e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432\", \"status\": \"complete_with_certified_infeasible_cases\", \"zlib_runtime\": \"1.2.12\"}\n"
+  },
+  "replays": [
+    {
+      "runtime": "Python3.12.14",
+      "decoded_and_gzip_bytes_match": true,
+      "chunk_id": "18740c",
+      "wall_time_seconds": 0.000019292,
+      "exit_code": 0,
+      "original_token_count": 93,
+      "output": "{\"bytes\": 915629, \"case_status_counts\": {\"certified_bracket\": 32, \"full_cap_infeasible\": 6, \"standby_feasible\": 34}, \"compressed_bytes_match\": true, \"mode\": \"check\", \"parent_parity_status_counts\": {\"matched\": 6}, \"sha256\": \"e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432\", \"status\": \"complete_with_certified_infeasible_cases\", \"zlib_runtime\": \"1.2.12\"}\n"
+    },
+    {
+      "runtime": "Python3.11.16",
+      "decoded_and_gzip_bytes_match": true,
+      "chunk_id": "381f4f",
+      "wall_time_seconds": 0.000007375,
+      "exit_code": 0,
+      "original_token_count": 93,
+      "output": "{\"bytes\": 915629, \"case_status_counts\": {\"certified_bracket\": 32, \"full_cap_infeasible\": 6, \"standby_feasible\": 34}, \"compressed_bytes_match\": true, \"mode\": \"check\", \"parent_parity_status_counts\": {\"matched\": 6}, \"sha256\": \"e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432\", \"status\": \"complete_with_certified_infeasible_cases\", \"zlib_runtime\": \"1.2.12\"}\n"
+    }
+  ],
+  "cases": 72,
+  "case_status_counts": {
+    "certified_bracket": 32,
+    "full_cap_infeasible": 6,
+    "standby_feasible": 34
+  },
+  "parent_parities_matched": 6,
+  "limits": [
+    "Exact primary numerical replay only; independent reconstruction and FND integrity are separate.",
+    "No new finite controller execution, energy saving, physical-device or statistical claim."
+  ],
+  "source_export": "pending_storage_reserve",
+  "fresh_installation": false
+}

@@ -1,0 +1,63 @@
+{
+  "study": "en05/ev-thermal-carry/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+    "producer": "energy-orchestration",
+    "producer_version": "en03/metered-peak-shaving/1.0.0",
+    "hourly_body_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "source_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+    "squared_load_receipt_sha256": "2747c4a395b41b640aa9fbcc17b962bb7a10e53eb9e85eeff5e07d346643339a",
+    "calendar_days": 366,
+    "unavailable_days": 271,
+    "complete_days": 95,
+    "complete_runs": 20,
+    "longest_run_days": 44,
+    "analyzed_charging_days": 73,
+    "periodic_certificate_policy_active_days": 72,
+    "availability_extension_h": 2
+  },
+  "primary": {
+    "retention_per_hour": "3/4",
+    "power_boundary": "gross",
+    "schedule": "periodic_certified",
+    "chronological_increases_for_all_admitted_openings": 19,
+    "increases_on_analyzed_charging_days": 12,
+    "increases_on_days_with_unchanged_local_schedule": 18,
+    "worst_day": "2016-01-21",
+    "worst_increase_kW2_bound_scaled_1e18": 369069252197820967,
+    "opening_sensitive_example": {"day": "2016-08-11", "retention_per_hour": "9/10", "boundary": "grid_net",
+      "cold_change_kW2_rounded": -0.198892, "max_change_kW2_rounded": 0.077741, "maximizing_run_opening_kW2_rounded": 13.435887}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "owner_unit_tests": 21,
+    "focused_tests_per_interpreter": 4,
+    "git_diff_check": "PASS",
+    "owner_native_verification": {"scheduled_synthetic_outcomes": 1920, "independent_decimal_asset_intervals": 774144,
+      "maximum_normalized_decimal_residual": 2.32e-14,
+      "preserved_historical_receipt_sha256": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71"},
+    "independent_audit": {"interior_breakpoints_checked": 1411, "policy_day_comparisons": 2660,
+      "independently_checked_schedules": 145, "complete_runs": 20},
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_files": 64,
+      "logical_source_bytes": 19183445,
+      "source_manifest_sha256": "6f73d8758e19eb0eb78e2d15521ae181cf6e1108346a2438aeb9416daa2250e2",
+      "source_hash_readback": "PASS",
+      "byte_exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_controls_rejected": ["wrong pin", "changed carry method", "changed parent schedule", "changed EN-03 hourly data",
+        "changed exclusive-capture declaration", "false saved peak class"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/ev-thermal-carry-v1/freeze.json": "f5407f7ed12eebfefab9583c88b02bc7518627174b05f0e98c89d547b0c81ecd",
+    "successors/ev-thermal-carry-v1/results/first-attempt.json": "ff9813d7c61797d39b3f76b2ebb2a625e84e3f0cb68839e616ac4bb88818419d",
+    "successors/ev-thermal-carry-v1/results/study.json": "a0b427ba4d0ebcdd27481e7cf639383a0ece3ac4ace0835e863c6c74d82f6a1c",
+    "docs/results/2026/11-26/ev-thermal-carry-findings.md": "e42a1684e0994653844bb12661ae5fd4661bc844157a093ce9c1b5da37cd297c"
+  },
+  "scope": "Sampled hourly retention with exact shared opening-state intervals for a model of squared household power. No coverage between retention anchors, across data gaps or for an actual transformer."
+}

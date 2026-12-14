@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "study": "en05/ev-squared-load/1.0.0",
+  "scope": "Periodic squared hourly gross and signed net power proxies on the full retention range. Thermal results are in kW squared and have no measured temperature interpretation.",
+  "source": {
+    "thermal_rebound_receipt_sha256": "781ea77495d1bb8b674d7534d12bacd49b970f0384117303e2ee72c474a5d4be",
+    "calendar_days": 366,
+    "charging_days": 73,
+    "boundaries": ["gross", "grid_net"],
+    "extensions_h": [0, 2, 6],
+    "preserved_constraints": ["session AC energy", "session charging rate and availability", "inherited gross daily, event and post-event peak ceilings"]
+  },
+  "coverage_by_extension_h": {
+    "0": {"inherited_joint": 67, "fixed_candidates_joint": 71, "combined_joint": 71, "incompatible": 1, "unresolved": 1},
+    "2": {"inherited_joint": 62, "fixed_candidates_joint": 71, "combined_joint": 72, "incompatible": 1, "unresolved": 0},
+    "6": {"inherited_joint": 62, "fixed_candidates_joint": 70, "combined_joint": 71, "incompatible": 1, "unresolved": 1}
+  },
+  "primary": {
+    "extension_h": 2,
+    "gross_optimum_joint_certificates": 24,
+    "grid_net_optimum_joint_certificates": 40,
+    "matched_inherited_reallocated_kWh_rounded": 9.531,
+    "matched_final_reallocated_kWh_rounded": 67.472,
+    "incompatible_day": "2016-01-01",
+    "necessary_constraint_boundary": "grid_net",
+    "necessary_constraint_hour": 19,
+    "necessary_constraint_retention": "1/2",
+    "positive_lower_bound_kW2": "109/1864135000000"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "exact_quadratic_optima_verified": 438,
+    "feasible_blends_verified": 1095,
+    "thermal_comparisons_verified": 2190,
+    "distinct_thermal_comparisons": 1574,
+    "independent_intervals": 10798,
+    "refinements": 101,
+    "base_gitless_replay": {
+      "python": "3.11.16",
+      "files": 48,
+      "bytes": 18651634,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "residual": {
+      "study": "en05/ev-squared-load/1.0.1-residual",
+      "frozen_files": 2,
+      "uncovered_roles_checked": 7,
+      "positive_lower_bounds_checked_by_recurrence_and_marginal_ordering": 3,
+      "additional_schedules_independently_certified": 2,
+      "unresolved": 2,
+      "gitless_replay_python": "3.11.16",
+      "gitless_export_files": 53,
+      "gitless_export_bytes": 18672164,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 21,
+    "owner_native_verification": {
+      "scheduled_synthetic_outcomes": 1920,
+      "independent_decimal_asset_intervals": 774144,
+      "historical_receipt_sha256_preserved": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71"
+    },
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/ev-squared-load-v1/freeze.json": "12a9528df1bb446ac6ad96a8b7a45c0bcb7a646e47fd5d335bf7ff39ca64a1f0",
+    "successors/ev-squared-load-v1/results/first-attempt.json": "818fd58258b3f0919c44b6a343466ac9bc8f4926aceced3a54813a646d1a1c2e",
+    "successors/ev-squared-load-v1/results/study.json": "36a9fc304f72078bcb624a630855494cf7f88abc0e8f010b64add3e92139507c",
+    "successors/ev-squared-load-v1/residual-freeze.json": "348e4344c36a5582e32e56935e8ef9bea6b343e53d305d6320af48055e2a9d50",
+    "successors/ev-squared-load-v1/results/residual-first-attempt.json": "b01dc9465fbe6888fb01ae77082e85dfd7b787c4fa966b7c8e0de0ba07bd1443",
+    "successors/ev-squared-load-v1/results/residual.json": "ad6464c7eabd68da19d6f3efe303c54e40fdbd000b2f34eb195ff3ec62172f35",
+    "docs/results/2026/11-26/ev-squared-load-findings.md": "105214fe4e49243b53543bf10c1f0fee07e98a8fad865b2f8b2723825c383e4e"
+  }
+}

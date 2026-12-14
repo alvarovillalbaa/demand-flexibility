@@ -1,0 +1,172 @@
+{
+  "study": "en05/workplace-ev-rescue-cap/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "ca86b9d8cb637ab8894b62c738f35f983c981967961b89648fd099e0d867b539",
+  "source": {
+    "dataset": "https://doi.org/10.7910/DVN/NFPQLW",
+    "license": "CC0-1.0",
+    "publisher_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+    "publisher_csv_md5": "4dd55954d86ea25f21367d9e8d4f379c",
+    "publisher_csv_bytes": 455103,
+    "public_mirror_blob": "e982a32f18fa5767b087d36eb60183ade51cf252",
+    "verified_transformation": "CRLF restoration of the GitHub blob matches the publisher file size, MD5 and SHA-256",
+    "parent_receipt": "docs/results/2026/11-27/workplace-ev-prefix-loss-verification.json",
+    "parent_receipt_sha256": "0dd9721714345a404ac79d4963e128144128e22e83c02f3fd5c55d8d63e904d2",
+    "parent_study_sha256": "5bf3e151b4390d3a6b53c9faae73a9536198dbaade82b57e5a768fe7fe898d11",
+    "temporary_source_removed": true
+  },
+  "primary": {
+    "scored_days": 398,
+    "policies": {
+      "event_aware": {
+        "cohort_days": 11,
+        "cuts": {
+          "event_end": {
+            "cohort_days": 11,
+            "expired_unmet_session_days": 0,
+            "individual_rate_blocks_without_expiry_days": 4,
+            "recoverable_at_extra_cap_fraction": {
+              "0": 4,
+              "1/2": 7,
+              "1/4": 7
+            },
+            "recoverable_with_unlimited_feeder": 7,
+            "required_positive_extra_power_W": {
+              "count": 3,
+              "max": "190691053/1293468",
+              "median": "514938/6311",
+              "min": "120957/3004"
+            },
+            "unrecoverable_even_with_unlimited_feeder": 4
+          },
+          "event_end_or_first_visible_deficit": {
+            "cohort_days": 11,
+            "expired_unmet_session_days": 0,
+            "individual_rate_blocks_without_expiry_days": 4,
+            "recoverable_at_extra_cap_fraction": {
+              "0": 0,
+              "1/2": 7,
+              "1/4": 6
+            },
+            "recoverable_with_unlimited_feeder": 7,
+            "required_positive_extra_power_W": {
+              "count": 7,
+              "max": "1865544916918/1117835663",
+              "median": "62074272/272429",
+              "min": "120957/3004"
+            },
+            "unrecoverable_even_with_unlimited_feeder": 4
+          }
+        },
+        "warning_after_event_days": 4
+      },
+      "selected_reserve": {
+        "cohort_days": 6,
+        "cuts": {
+          "event_end": {
+            "cohort_days": 6,
+            "expired_unmet_session_days": 0,
+            "individual_rate_blocks_without_expiry_days": 3,
+            "recoverable_at_extra_cap_fraction": {
+              "0": 3,
+              "1/2": 3,
+              "1/4": 3
+            },
+            "recoverable_with_unlimited_feeder": 3,
+            "required_positive_extra_power_W": null,
+            "unrecoverable_even_with_unlimited_feeder": 3
+          },
+          "event_end_or_first_visible_deficit": {
+            "cohort_days": 6,
+            "expired_unmet_session_days": 0,
+            "individual_rate_blocks_without_expiry_days": 3,
+            "recoverable_at_extra_cap_fraction": {
+              "0": 0,
+              "1/2": 3,
+              "1/4": 2
+            },
+            "recoverable_with_unlimited_feeder": 3,
+            "required_positive_extra_power_W": {
+              "count": 3,
+              "max": "1865544916918/1117835663",
+              "median": "20040355155794678062/16813915501275289",
+              "min": "180373670/373791"
+            },
+            "unrecoverable_even_with_unlimited_feeder": 3
+          }
+        },
+        "warning_after_event_days": 3
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "independent_audit": {
+      "archival_rows_independently_checked": 3395,
+      "attaining_rescue_flows": 20,
+      "flow_solves": 57,
+      "prefix_restore_arms_checked": 34,
+      "status": "PASS",
+      "strict_cap_lower_cuts": 23,
+      "study_sha256": "896d8621dd1b52720c4568211c072be18cc1e6ecfef397f1a95ada01694cb65e",
+      "unlimited_feeder_exclusions": 14
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "external_csv_bytes": 455103,
+      "external_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+      "file_count": 98,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 370170,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "raw_session_data_retained": false,
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false aggregate recovery count",
+        "changed external CSV"
+      ]
+    },
+    "native_unit_tests": 21,
+    "native_verification": {
+      "scheduled": 1920,
+      "independent_decimal_asset_intervals": 774144,
+      "maximum_normalized_decimal_residual": 2.32e-14,
+      "read_only": true
+    },
+    "native_fnd01": {
+      "envelopes": 16,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 4,
+      "read_only": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "prefreeze_test_correction": "Use the Network implementation returned by pinned lineage rather than an import that assumes the capacity module is already on the Python path.",
+  "evidence_boundary": "Retrospective full-roster recovery after an immutable charging prefix at each cut. Results apply to the modeled rate, deadlines, historical cohort and ideal interruptible feeder service. Request visibility and field recovery remain unresolved.",
+  "files_sha256": {
+    "successors/workplace-ev-rescue-cap-v1/results/study.json": "896d8621dd1b52720c4568211c072be18cc1e6ecfef397f1a95ada01694cb65e",
+    "successors/workplace-ev-rescue-cap-v1/freeze.json": "ca86b9d8cb637ab8894b62c738f35f983c981967961b89648fd099e0d867b539",
+    "successors/workplace-ev-rescue-cap-v1/results/audit.json": "010a8b4534c09b31bad74eae67e0cf6db5b9f19c0b9bc562b0b60767ff4754a5",
+    "successors/workplace-ev-rescue-cap-v1/results/export-manifest.json": "a36780d4153b45f77f069eb77ef7d68e992c89a043efcbce9a45637bbf3ac929",
+    "successors/workplace-ev-rescue-cap-v1/results/first-attempt.json": "297b2c586ba3a232ac3bcc37a8cebaf33d1d44a0c8574bd6347b29534da04bf4",
+    "docs/results/2026/11-27/workplace-ev-rescue-cap-findings.md": "e5a7b598b2a6b913dd9f2c11b033e446a6e0dc65a5fb9cf395fab4166bb9dc0c"
+  }
+}

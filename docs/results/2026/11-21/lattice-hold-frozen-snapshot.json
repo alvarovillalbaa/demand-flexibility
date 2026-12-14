@@ -1,0 +1,65 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1493,
+      "mtime_ns": "1795229388029544449",
+      "sha256": "201308c61710d0501b75a9b84d06a1a87172549700d7c980a2149e8031a5998b"
+    },
+    "audit.py": {
+      "bytes": 8917,
+      "mtime_ns": "1795229495967111342",
+      "sha256": "b733b98e22d87bdf39be89fa44f1cd3318e8f743617385fa2d0b5950e2ce8b22"
+    },
+    "freeze.json": {
+      "bytes": 1117,
+      "mtime_ns": "1795229532508326589",
+      "sha256": "06334673160a2bd33ed4f898b8b3edfbf9d9b64c2a1054b595cea5719cce1f88"
+    },
+    "model.py": {
+      "bytes": 4749,
+      "mtime_ns": "1795229388107680946",
+      "sha256": "772482d7927bdb6742f54d00d97215c680b1ad8d4715920162f6c4fb1af10fc0"
+    },
+    "protocol.json": {
+      "bytes": 4393,
+      "mtime_ns": "1795229388010657697",
+      "sha256": "53bc50c1f359933c60c8459e502b376ea8cdd066f85d0bb4e02dacf622ff72ba"
+    },
+    "record.py": {
+      "bytes": 1982,
+      "mtime_ns": "1795229388088885820",
+      "sha256": "64fb28f2ea6a094ae1ed6235003e97f6af523c8e7d8ffde5ee0c579e592f1ff2"
+    },
+    "reference.md": {
+      "bytes": 4182,
+      "mtime_ns": "1795229388048549657",
+      "sha256": "b4dcf218acca17f6ee80ca80f9e88327e32cf01a67978331de9bb3e39af6588f"
+    },
+    "source-binding.json": {
+      "bytes": 32483,
+      "mtime_ns": "1795229532506705301",
+      "sha256": "e018b452282818f33c8e597da916bcc968982d08f2d6b4fa30218484335d9680"
+    },
+    "source-review.json": {
+      "bytes": 1027,
+      "mtime_ns": "1795229388068057782",
+      "sha256": "a4b4b0a4e184c1b5e6528f44eebc6b6257aaf167cd850eb1b234c39457974bdb"
+    },
+    "study.py": {
+      "bytes": 2173,
+      "mtime_ns": "1795229388126340364",
+      "sha256": "5bedf7016548b521fa1d890201bb3135fb697cf24add4f6168eb9185262f5c99"
+    },
+    "tests/test_lattice.py": {
+      "bytes": 3595,
+      "mtime_ns": "1795229496024688469",
+      "sha256": "3d3a5290babf87f44e1e53b9599b14eacd16a242f6f957e35471cf6c78b56e43"
+    }
+  },
+  "freeze_sha256": "06334673160a2bd33ed4f898b8b3edfbf9d9b64c2a1054b595cea5719cce1f88",
+  "pending_capture_absent": {
+    "capture-claim.json": true,
+    "capture-failure.json": true,
+    "study.json.gz": true
+  }
+}

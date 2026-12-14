@@ -1,0 +1,11 @@
+{
+  "study": "en05/thermal-recovery-two-readings/1.0.0",
+  "single_receipt_sha256": "8dd7c5c3e136712e52cf1984312fe4b781953dd70af3350a6f645d7c8a1a9c5b",
+  "headroom_kW": ["1/40", "1/10", "1/4"],
+  "question": "How many baseline-power restrictions remain tolerable when one unannounced burst of up to two stock readings can be lost, or any two interior readings can be lost?",
+  "scope": "The three inherited EN-04 synthetic recovery tapes, the same opening stock, 24-hour service deadline, plant limits, baseline clip bounds and final stock band. The opening and terminal readings are present. All other available readings are exact.",
+  "cases": "Compare the two dropout families at the three fixed headroom levels and full plant power. Evaluate every possible restriction budget through the verified one-loss limit at each cap. A cap cannot admit a budget excluded with only one allowed loss.",
+  "causality": "An action at a known stock must secure every prefix at which readings could resume. A command in a blind block cannot depend on hidden feeder clips or whether the gap will extend. When a reading returns, use the largest remaining restriction count consistent with that observed stock.",
+  "audit": "Reconstruct all branches with explicit local-minimum pieces and eliminate the controls in a different order. Check every opening-band classification and replay retained blind commands against the original plant.",
+  "limits": "Modeled deterministic thermal storage, known forcing, local feeder clipping and at most two interior missed readings. No measured latency, noisy sensor, equipment change, empirical guarantee or field operation."
+}

@@ -1,0 +1,13 @@
+{
+  "study": "en05/thermal-recovery-unannounced-reading/1.0.0",
+  "announced_receipt_sha256": "c1ec47ecf730fa441f93042d72e3965047af3d2183d393882695228913f2442e",
+  "cap_enclosure_width_kW": "1/1000000",
+  "headroom_kW": ["1/40", "1/10", "1/4"],
+  "witness_budgets": [0, 1, 12, 22],
+  "witness_missing_hours": [1, 12, 23],
+  "question": "What additional electrical cap is required to maintain the same hourly heat service and terminal stock when at most one interior stock reading can be missing without advance notice?",
+  "information": "The controller receives exact sampled stock until the first absent reading. Before observing the next sample it chooses the same current command in both observation branches, with a second command reserved in case of absence. Clipping is hidden except through observed stock. Lock counts and blackout positions are never revealed. After a blackout, retain the most conservative remaining lock count compatible with the restored sample.",
+  "comparisons": "Retain all 75 inherited cases. Compare to the fresh exact minima and the certified announced-outage brackets at fixed lock count. Locate new finite thresholds to one milliwatt in electrical cap. At 25, 100 and 250 watts above the fresh no-lock minima, find the largest budget admitted in all three plants.",
+  "checks": "Independently eliminate the two commands at each hour, verify both threshold endpoints and replay all registered witness schedules including no dropout. Check both potential observation branches at every command prior to dropout.",
+  "scope": "Fixed synthetic EN-04 forcing imported by EN-05. One absent interior reading at most, exact readings otherwise, deterministic local clipping, inherited initial stock, hourly physical limits and terminal tolerance. No field assumptions or component changes."
+}

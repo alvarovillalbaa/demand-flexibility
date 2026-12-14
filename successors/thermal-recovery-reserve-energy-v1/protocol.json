@@ -1,0 +1,10 @@
+{
+  "study": "en05/thermal-recovery-reserve-energy/1.0.0",
+  "local_cap_receipt_sha256": "2b6e33ab447b63832b7ce7caacb7360faf06a648808c6a5ebf90e9ba45e946e8",
+  "primary": "Keep all verified recovery power thresholds and compare electricity from two reserve-floor controllers with the archived stock-maximizing controller. Evaluate the 30 original matched tapes and every possible placement of one locked hour plus the empty tape in each of the three cases at its one-hour minimum cap.",
+  "information": "The controller knows the planning budget and nominal modeled heat and COP trajectory. It receives exact stock at hourly boundaries, no cap announcements, and no restriction count realized so far. Only a strictly clipped stock response spends one unit of the planning budget.",
+  "policies": ["minimum_safe_stock", "guarded_nominal_energy"],
+  "benchmark": "Exact convex lower bound on electricity when the entire cap tape is known, with the same opening stock, thermal constraints, auxiliaries and terminal band. Report policy cost minus this lower bound as an upper bound on the possible advantage of full preview.",
+  "controls": "Check the reserve band independently from all weighted suffix cuts. Verify both transitions on each viable stock band and check nominal energy decisions against a separate forward convex construction. Verify literal electricity and terminal stock, then replay each applied recovery inside the producer's original plant model and late continuation.",
+  "scope": "Three frozen synthetic heat cases with constant caps within each hour, exact stock and nominal heat forcing, and local coordination of clipping and stock. Energy outcomes on tested tapes remain descriptive. The reserve invariant covers every placement within the planning budget."
+}

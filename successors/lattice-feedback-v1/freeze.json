@@ -1,0 +1,24 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "4d4913b3f0206576bae088b9d58a79854070af88163be7f0732a9bfba430dc46",
+    "exact_recovery.py": "49bb893417a0dd97d0876bd6f878af340fbb2d5aa4134a18b2ad03b59c1925c7",
+    "independent.py": "c6ac6d27c1f9798449ad177c0d618dd3b4de7369c25c81d0fc4d055687713e76",
+    "kernel.py": "8814c820227f9b1a9bd028f4245b1d779ec74c40de8ec7724d7bb35e4995114c",
+    "protocol.json": "03f7e5c7cd6fc0561b74f94d14dbd4e1eece63adc744f29b713abd6b72babe48",
+    "record.py": "fd461ba19e3cfe35cf475ad09369089d9b8597b9cc194cb96c6e2c1773fc25d5",
+    "reference.md": "f8d2a54dd1be55f5797c2851b12775b83ffdd31f0588c8b014ee632967d98aac",
+    "source-binding.json": "b4b797706f5e5f54b688502a43100f90e6c92835502a210f589251506f5bc182",
+    "study.py": "645f714a4418c6e7c0d55ecef4a2c730880100626286656c0d6c7c1ca88e22c6",
+    "tests/unit/test_capture_contract.py": "0aeeffc5d1a586b30f803ba0923d00534830053912fb1e99b9a2531496a4e251",
+    "tests/unit/test_exact_recovery.py": "3488eae4eb202bf1bd13112540090e52b9e22d5772f94816c519573cb70783aa",
+    "tests/unit/test_footprint.py": "7dfebd006650881a91948316617c65b72d27c6de03887b6ca31b49a50624f19c",
+    "tests/unit/test_independent.py": "a209aa732b5cdd77131440432a78c032c7485b2b06c45a3eabbe1fa96f4fbf42",
+    "tests/unit/test_kernel.py": "30d9ec0c116185d11f4204de759d317721990b59606ebb351c5715961bd0a6af"
+  },
+  "navigation_README_outside_scientific_freeze": true,
+  "old_source_and_outcomes_exposed": true,
+  "recorded_at": "2026-11-21T20:42:44.387834+00:00",
+  "version": "en05/lattice-feedback/1.0.0"
+}

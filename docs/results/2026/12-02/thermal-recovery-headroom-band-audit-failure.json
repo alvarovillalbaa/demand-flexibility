@@ -1,0 +1,17 @@
+{
+  "status": "FAILED",
+  "study": "en05/thermal-recovery-headroom/1.1.0",
+  "freeze_sha256": "2b47384b89c8777efac970263542d932672588a4cff58e69ae606f7bd21d2ecc",
+  "study_sha256": "813ddacb69e777e5c1e0f810210d9eff91cd0331cac4b579a18165a9ece1c598",
+  "first_failed_case": "heating-mild",
+  "first_failed_allowed_restricted_hours": 0,
+  "computed_intervals": 44,
+  "scheduled_intervals": 48,
+  "first_violation": {
+    "step": 44,
+    "reason": "physical_command_or_input",
+    "detail": "storage state"
+  },
+  "audit_error": "full independent thermal service and terminal checks",
+  "cause": "The original late baseline command empties the store from its baseline starting level. The v1.1 witness enters the late phase below that level, within the accepted recovery-deadline band."
+}

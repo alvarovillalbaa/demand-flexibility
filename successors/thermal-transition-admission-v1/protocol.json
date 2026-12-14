@@ -1,0 +1,16 @@
+{
+  "protocol_id": "en05-thermal-transition-admission-v1",
+  "schema": "en05-thermal-transition-admission/1.0.0",
+  "question": "Does each retained EN04 finite thermal transition independently reconstruct from the unchanged RC/store/equipment model, including all refused attempts?",
+  "classification": "Exploratory reuse of three invented forcing schedules; zero new measured observations or independent confirmatory units",
+  "matrix": {"cases": ["heating-mild", "heating-cold", "heating-warm"], "hours_per_case": 48, "integer_thermal_states_kwh": [0, 1, 2, 3, 4, 5, 6], "edges_per_hour": 49, "scheduled_edges": 7056},
+  "information": "All invented48h forcing and tariffs are known at t0 to both downstream arms. Canonical UTC seconds only; no online forecast or operating authority.",
+  "numerical_comparison_absolute_tolerance": 0.00000001,
+  "tolerance_meaning": "Arithmetic comparison of independently evaluated floating-point formulas, not measurement uncertainty, model discrepancy, or permission to alter source data. Refusal signs and registered validity codes remain checked.",
+  "checks": ["fixed source-contract plus separately trusted exclusive raw/canonical input seal", "all3x48x49 attempted slots in exact registered order including invalid edges", "independently reproduce source RC float-operation sequence for branch semantics, check algebraic heat requirement and exponential endpoint/environmental integral", "store standing/conversion losses and exact source/target state mapping", "bilinear COP without extrapolation", "compressor/backup/pump/fan/control electricity and flow", "physical limits and original first-error/refusal consistency", "units, identity, causal availability and contiguous duration", "whole-path initial/terminal states and complete-delivery obligations preserved"],
+  "scope": "Admission validates graph representation and local physics. It does not select paths, infer probabilities, authorize hardware, or establish site-bus delivery.",
+  "path": "Any selected path must use48 contiguous admitted valid edges, start and finish at thermal state0, and preserve fixed20C zone service under full electrical supply. No resets, pointwise union, interpolation or hidden edge filtering.",
+  "downstream_question": "Both jointly optimized and decoupled arms share the same complete feasible seed and physical domain. Common attainability/infeasibility is separate from the primary contrast in total grid-import energy; no coupling-arm feasibility gain is assumed.",
+  "stopping": "After review freeze source, protocol, source contract and analytic tests before EN04 fullgraph capture. Register exact input bytes exclusively after EN04 capture and before first EN05 admission. Retain complete payload and any denial; no retries, outcome-driven tuning, filtering or replacement. Replay must reproduce exact canonical admission output.",
+  "prior_evidence": "Original EN05 study, complete-analysis successor, prior thermal-offer exchange, failed EN04 surrogate and negative fixed-offer site results remain unchanged and retain their separate questions/limits."
+}

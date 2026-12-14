@@ -1,0 +1,7 @@
+{
+  "study": "en05/thermal-recovery-calendar-loss/1.0.0",
+  "calendar_receipt_sha256": "054b66415bb29cd7b252fea9dd393dc160844bc0e35490fc4284e10c1989386e",
+  "outage_budget": 1,
+  "notice_models": ["before_recovery", "before_command", "after_command"],
+  "preserved_target": "Keep the previous no-outage guarantee in each case and maximize the guarantee with one outage detected before the affected command. Minimize the number of common reserved slots that matches the every-hour guarantee."
+}

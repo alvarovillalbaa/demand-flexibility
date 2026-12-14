@@ -1,0 +1,894 @@
+{
+  "bracket_indices_by_cap": {
+    "baseline_13kw": {
+      "6142..6144": 3,
+      "6225..6227": 3,
+      "7986..7987": 3,
+      "8068..8070": 3,
+      "8170..8172": 3
+    },
+    "capped": {
+      "6225..6227": 1,
+      "6601..6609": 2,
+      "7406..7415": 2,
+      "8018..8026": 2,
+      "8066..8074": 2,
+      "8068..8070": 1
+    }
+  },
+  "counts": {
+    "bounds": 100,
+    "probes": 1032,
+    "refusal_precedes_spread_upper": 100,
+    "roles_by_cap": {
+      "baseline_13kw": 15,
+      "capped": 10
+    },
+    "source_roles": {
+      "CERTIFIED_FINITE_LATTICE_POLICY": 280,
+      "CERTIFIED_IDEAL_LATTICE_OBSTRUCTION": 247,
+      "PARENT_ROLE_UNAVAILABLE": 24,
+      "added": 25
+    },
+    "wider_than_one_cell": 44
+  },
+  "denominator": 8192,
+  "lattice_ceiling_comparisons": {
+    "active_brackets": 36
+  },
+  "rows": [
+    {
+      "brackets": [
+        [
+          8171,
+          8172
+        ],
+        [
+          8170,
+          8172
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          7986,
+          7987
+        ],
+        [
+          7986,
+          7987
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6143,
+          6144
+        ],
+        [
+          6142,
+          6144
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8073,
+          8074
+        ],
+        [
+          8066,
+          8074
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6608,
+          6609
+        ],
+        [
+          6601,
+          6609
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8069,
+          8070
+        ],
+        [
+          8068,
+          8070
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6226,
+          6227
+        ],
+        [
+          6225,
+          6227
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8073,
+          8074
+        ],
+        [
+          8066,
+          8074
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ],
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ]
+      ],
+      "epsilon_c": "0.05",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6608,
+          6609
+        ],
+        [
+          6601,
+          6609
+        ]
+      ],
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ],
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ]
+      ],
+      "epsilon_c": "0.05",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8171,
+          8172
+        ],
+        [
+          8170,
+          8172
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          7986,
+          7987
+        ],
+        [
+          7986,
+          7987
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6143,
+          6144
+        ],
+        [
+          6142,
+          6144
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8025,
+          8026
+        ],
+        [
+          8018,
+          8026
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          7414,
+          7415
+        ],
+        [
+          7406,
+          7415
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8069,
+          8070
+        ],
+        [
+          8068,
+          8070
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6226,
+          6227
+        ],
+        [
+          6225,
+          6227
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8025,
+          8026
+        ],
+        [
+          8018,
+          8026
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ],
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ]
+      ],
+      "epsilon_c": "0.05",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          7414,
+          7415
+        ],
+        [
+          7406,
+          7415
+        ]
+      ],
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ],
+        [
+          "68141261114784940783329562773239019319/16929330615449675082514089084703033545",
+          "17035315278696235195832390693309754831/4232332653862418770628522271175758385"
+        ]
+      ],
+      "epsilon_c": "0.05",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8171,
+          8172
+        ],
+        [
+          8170,
+          8172
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/1000",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          7986,
+          7987
+        ],
+        [
+          7986,
+          7987
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6143,
+          6144
+        ],
+        [
+          6142,
+          6144
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ],
+        [
+          "2116095611647962754011460544344737936859/2116166326931209385314261135587879193125",
+          "529023902911990688502865136086184484371/529041581732802346328565283896969798125"
+        ]
+      ],
+      "epsilon_c": "0.0199",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8069,
+          8070
+        ],
+        [
+          8068,
+          8070
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6226,
+          6227
+        ],
+        [
+          6225,
+          6227
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "capped",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          8069,
+          8070
+        ],
+        [
+          8068,
+          8070
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/100",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    },
+    {
+      "brackets": [
+        [
+          6226,
+          6227
+        ],
+        [
+          6225,
+          6227
+        ]
+      ],
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "checkpoint_spread_ratio_ranges": [
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ],
+        [
+          "85494530383220856319116858292368938003/84646653077248375412570445423515167725",
+          "21373632595805214079779214573092234507/21161663269312093853142611355878791925"
+        ]
+      ],
+      "epsilon_c": "0.02",
+      "heat_quantum_kw": "1/10",
+      "mode": "commit_all_heat",
+      "refusal_precedes_checkpoint_spread": true,
+      "role": "baseline_13kw",
+      "same_channel_brackets": true,
+      "same_channel_series": true
+    }
+  ],
+  "same_channel_brackets": 25,
+  "same_channel_series": 25,
+  "same_decoder_brackets_outdoor": 3,
+  "source_study_sha256": "b16672ef0f07a2bca7556a04d75276ddac4491786ec4a8ac2255dc64f6e482e5",
+  "status": "PASS",
+  "summary_by_cap_channel_decoder": {
+    "baseline_13kw/gain_only/0": {
+      "best": [
+        "8171/8192",
+        "2043/2048"
+      ],
+      "roles": 15,
+      "widest": "1/8192",
+      "worst": [
+        "6143/8192",
+        "3/4"
+      ]
+    },
+    "baseline_13kw/gain_only/1/1048576": {
+      "best": [
+        "4085/4096",
+        "2043/2048"
+      ],
+      "roles": 15,
+      "widest": "1/4096",
+      "worst": [
+        "3071/4096",
+        "3/4"
+      ]
+    },
+    "baseline_13kw/outdoor_only/0": {
+      "best": [
+        "8171/8192",
+        "2043/2048"
+      ],
+      "roles": 15,
+      "widest": "1/8192",
+      "worst": [
+        "6143/8192",
+        "3/4"
+      ]
+    },
+    "baseline_13kw/outdoor_only/1/1048576": {
+      "best": [
+        "4085/4096",
+        "2043/2048"
+      ],
+      "roles": 15,
+      "widest": "1/4096",
+      "worst": [
+        "3071/4096",
+        "3/4"
+      ]
+    },
+    "capped/gain_only/0": {
+      "best": [
+        "8073/8192",
+        "4037/4096"
+      ],
+      "roles": 10,
+      "widest": "1/8192",
+      "worst": [
+        "3113/4096",
+        "6227/8192"
+      ]
+    },
+    "capped/gain_only/1/1048576": {
+      "best": [
+        "2017/2048",
+        "4037/4096"
+      ],
+      "roles": 10,
+      "widest": "9/8192",
+      "worst": [
+        "6225/8192",
+        "6227/8192"
+      ]
+    },
+    "capped/outdoor_only/0": {
+      "best": [
+        "8073/8192",
+        "4037/4096"
+      ],
+      "roles": 10,
+      "widest": "1/8192",
+      "worst": [
+        "3113/4096",
+        "6227/8192"
+      ]
+    },
+    "capped/outdoor_only/1/1048576": {
+      "best": [
+        "2017/2048",
+        "4037/4096"
+      ],
+      "roles": 10,
+      "widest": "9/8192",
+      "worst": [
+        "6225/8192",
+        "6227/8192"
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "authenticated_vehicle_availability": false,
+  "counts": {
+    "analyzed": 73,
+    "boundary_censored": 8,
+    "charging_in_event_days": 24,
+    "exact_optimization_roles": 438,
+    "hour_dispositions": {
+      "available": 5985,
+      "marked_interpolation": 2798,
+      "negative_background": 1
+    },
+    "no_charge": 14,
+    "scheduled_days": 366,
+    "sessions": 103,
+    "unavailable": 271
+  },
+  "files_sha256": {
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-development.json": "d72ca9b321ac262759503eeb56bb8532c7467071014ac89fae4999c7544ca12e",
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-findings.md": "f56d8a4a535c4aa4f5b803b2d21c491ff59e1ac439be59479ca7b45d3fbbd6c4",
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-first.json": "eb8fbbdcc7b60c79341468a7aca37ed889f170b30b54df7281086d4e532df062",
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-native.json": "739c74b3fb9ef24a31fff0992fcf87ce68fb767391681858027c99a0588c5d33",
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-python311.json": "b12b21894a9d32e84bf8a3b785a45b58e706192b6002f89d3c06f89da7df51f5",
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-python312.json": "d34dcbb2d0b8921a7a8330e29fc4f13e63d293feb7a8e35ea80b8b0075ac0200",
+    "demand-flexibility/docs/results/2026/11-25/metered-ev-shift-workspace.json": "36ef6d0b907b41aa09a1f4a7a317bb10a9709320f46e2b50c5071c768b66b2b3",
+    "demand-flexibility/successors/metered-ev-shift-v1/README.md": "2b2140a2a64f01b1299e599f38bd59737eba113b7ce2665d3dbaaf6423ac333e",
+    "demand-flexibility/successors/metered-ev-shift-v1/freeze.json": "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d",
+    "demand-flexibility/successors/metered-ev-shift-v1/protocol.json": "bb6fc55c3dd34aa5eb4c07f6b7fcdd360183ba3871ae8614e3a4bfbaee0b36ca",
+    "demand-flexibility/successors/metered-ev-shift-v1/results/audit.json": "2bc61ab88731608fed76bfb79f30aeecc77d0bd8dc110a5f1753ebfa9fbce08a",
+    "demand-flexibility/successors/metered-ev-shift-v1/results/first-attempt.json": "dee3aba37f68f9267d2847e85c7b36acfc62859f527666f3a2544028c8672520",
+    "demand-flexibility/successors/metered-ev-shift-v1/results/study.json": "a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1",
+    "demand-flexibility/successors/metered-ev-shift-v1/run.py": "8fb9e515c02b915ee0849bf39e5cfe680e96808ecfe2c2e560609f024ca791bd",
+    "demand-flexibility/successors/metered-ev-shift-v1/scheduling.py": "10a800a2d867db3a752182bfdb3961110ff5b85cb69e463775241e0e0664b30e",
+    "demand-flexibility/successors/metered-ev-shift-v1/source-binding.json": "50be7ed7fafd26cb494276b5c8791cd023f4645376d12551b7b346d6e89bca1e",
+    "demand-flexibility/successors/metered-ev-shift-v1/source.py": "10449751aabcecfe674561ef472fa93e6124e908e94e9d253b96409c76b5aa00",
+    "demand-flexibility/successors/metered-ev-shift-v1/tests/test_shifting.py": "c60dd9bdcea618c930ebffd93c56d2020e2b5ebf00941d03e06b4291f4340b64",
+    "demand-flexibility/successors/metered-ev-shift-v1/verify_ev.py": "c190866f9cf936c9c119a378e3aa7bef6004dd721d0abd79f15c708940d876ce"
+  },
+  "freeze_sha256": "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d",
+  "fresh_installation": false,
+  "metered_profiles": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 422,
+  "scientific_sha256": {
+    "audit": "2bc61ab88731608fed76bfb79f30aeecc77d0bd8dc110a5f1753ebfa9fbce08a",
+    "study": "a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1"
+  },
+  "status": "PASS"
+}
