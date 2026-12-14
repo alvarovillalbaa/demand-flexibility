@@ -1,0 +1,251 @@
+{
+  "cases": {
+    "baseline_service_failed": {
+      "H1": {
+        "all_service_obligations_met": false,
+        "baseline_service_completed_days": 59,
+        "event_days": 60,
+        "intervention_service_completed_days": 60,
+        "mean_peak_reduction_fraction": null,
+        "metric_eligible_days": 60,
+        "paired_event_day_ci95": null,
+        "status": "not_estimated",
+        "target_fraction": 0.1,
+        "target_met": false
+      },
+      "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+      "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+      "input_sha256": {
+        "cases": "379d2b231c9a1c03464294de4621aee3ffa42b60c86d02a98c083d301f780481",
+        "protocol": "e3488b844fc65e5e05a5f6ec4d3b6957e80f919cd3c008d4d78574a4a26aa011",
+        "rows": "4d4e2861168b45b7b8de37e88bd6fa78928c8f26e0230787c1e482d61aed91fa"
+      },
+      "issue_counts": {
+        "unpaired_counterfactual": 1
+      },
+      "issue_examples": [
+        {
+          "code": "unpaired_counterfactual",
+          "slot": [
+            "main-000",
+            "nominal",
+            "*"
+          ]
+        }
+      ],
+      "matrix": {
+        "complete_and_valid": false,
+        "duplicate_slots": 0,
+        "erroneous_rows": 0,
+        "expected_slots": 1920,
+        "missing_slots": 0,
+        "observed_rows": 1920,
+        "registered_event_units": 60,
+        "unique_slots": 1920
+      },
+      "schema_version": "en05-complete-analysis/1.0.0",
+      "scope": "H1 complete registered matrix and paired-service analysis; synthetic only"
+    },
+    "duplicated_nominal_day": {
+      "H1": {
+        "all_service_obligations_met": false,
+        "baseline_service_completed_days": 59,
+        "event_days": 60,
+        "intervention_service_completed_days": 59,
+        "mean_peak_reduction_fraction": null,
+        "metric_eligible_days": 59,
+        "paired_event_day_ci95": null,
+        "status": "not_estimated",
+        "target_fraction": 0.1,
+        "target_met": false
+      },
+      "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+      "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+      "input_sha256": {
+        "cases": "379d2b231c9a1c03464294de4621aee3ffa42b60c86d02a98c083d301f780481",
+        "protocol": "e3488b844fc65e5e05a5f6ec4d3b6957e80f919cd3c008d4d78574a4a26aa011",
+        "rows": "1a32b4ddf976a23f22e00acc759a0f7d3ad2c4401f1222fc829bb7f828d1f334"
+      },
+      "issue_counts": {
+        "duplicate_slot": 1
+      },
+      "issue_examples": [
+        {
+          "code": "duplicate_slot",
+          "slot": [
+            "main-000",
+            "nominal",
+            "intertemporal"
+          ]
+        }
+      ],
+      "matrix": {
+        "complete_and_valid": false,
+        "duplicate_slots": 1,
+        "erroneous_rows": 0,
+        "expected_slots": 1920,
+        "missing_slots": 0,
+        "observed_rows": 1921,
+        "registered_event_units": 60,
+        "unique_slots": 1920
+      },
+      "schema_version": "en05-complete-analysis/1.0.0",
+      "scope": "H1 complete registered matrix and paired-service analysis; synthetic only"
+    },
+    "erroneous_stress_row": {
+      "H1": {
+        "all_service_obligations_met": false,
+        "baseline_service_completed_days": 60,
+        "event_days": 60,
+        "intervention_service_completed_days": 60,
+        "mean_peak_reduction_fraction": null,
+        "metric_eligible_days": 60,
+        "paired_event_day_ci95": null,
+        "status": "not_estimated",
+        "target_fraction": 0.1,
+        "target_met": false
+      },
+      "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+      "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+      "input_sha256": {
+        "cases": "379d2b231c9a1c03464294de4621aee3ffa42b60c86d02a98c083d301f780481",
+        "protocol": "e3488b844fc65e5e05a5f6ec4d3b6957e80f919cd3c008d4d78574a4a26aa011",
+        "rows": "f556f5fe6d942754202f481fe6907f0a805ee31efe529294e1b114f65ae67e00"
+      },
+      "issue_counts": {
+        "erroneous_scheduled_row": 1
+      },
+      "issue_examples": [
+        {
+          "code": "erroneous_scheduled_row",
+          "slot": [
+            "main-000",
+            "correlated_optout",
+            "no_intervention"
+          ]
+        }
+      ],
+      "matrix": {
+        "complete_and_valid": false,
+        "duplicate_slots": 0,
+        "erroneous_rows": 1,
+        "expected_slots": 1920,
+        "missing_slots": 0,
+        "observed_rows": 1920,
+        "registered_event_units": 60,
+        "unique_slots": 1920
+      },
+      "schema_version": "en05-complete-analysis/1.0.0",
+      "scope": "H1 complete registered matrix and paired-service analysis; synthetic only"
+    },
+    "missing_nominal_day": {
+      "H1": {
+        "all_service_obligations_met": false,
+        "baseline_service_completed_days": 59,
+        "event_days": 60,
+        "intervention_service_completed_days": 59,
+        "mean_peak_reduction_fraction": null,
+        "metric_eligible_days": 59,
+        "paired_event_day_ci95": null,
+        "status": "not_estimated",
+        "target_fraction": 0.1,
+        "target_met": false
+      },
+      "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+      "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+      "input_sha256": {
+        "cases": "379d2b231c9a1c03464294de4621aee3ffa42b60c86d02a98c083d301f780481",
+        "protocol": "e3488b844fc65e5e05a5f6ec4d3b6957e80f919cd3c008d4d78574a4a26aa011",
+        "rows": "12c5aa37cac123226374ac8e4a2af063c78397f49ec69c20841eb931ef2203e0"
+      },
+      "issue_counts": {
+        "missing_slot": 1
+      },
+      "issue_examples": [
+        {
+          "code": "missing_slot",
+          "slot": [
+            "main-000",
+            "nominal",
+            "intertemporal"
+          ]
+        }
+      ],
+      "matrix": {
+        "complete_and_valid": false,
+        "duplicate_slots": 0,
+        "erroneous_rows": 0,
+        "expected_slots": 1920,
+        "missing_slots": 1,
+        "observed_rows": 1919,
+        "registered_event_units": 60,
+        "unique_slots": 1919
+      },
+      "schema_version": "en05-complete-analysis/1.0.0",
+      "scope": "H1 complete registered matrix and paired-service analysis; synthetic only"
+    },
+    "nonfinite_primary_effect": {
+      "H1": {
+        "all_service_obligations_met": false,
+        "baseline_service_completed_days": 60,
+        "event_days": 60,
+        "intervention_service_completed_days": 60,
+        "mean_peak_reduction_fraction": null,
+        "metric_eligible_days": 60,
+        "paired_event_day_ci95": null,
+        "status": "not_estimated",
+        "target_fraction": 0.1,
+        "target_met": false
+      },
+      "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+      "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+      "input_sha256": {
+        "cases": "379d2b231c9a1c03464294de4621aee3ffa42b60c86d02a98c083d301f780481",
+        "protocol": "e3488b844fc65e5e05a5f6ec4d3b6957e80f919cd3c008d4d78574a4a26aa011",
+        "rows": null
+      },
+      "issue_counts": {
+        "nonfinite_or_unserializable_input": 1,
+        "nonfinite_scheduled_outcome": 1,
+        "primary_metric_inconsistent": 1
+      },
+      "issue_examples": [
+        {
+          "code": "nonfinite_or_unserializable_input",
+          "slot": null
+        },
+        {
+          "code": "nonfinite_scheduled_outcome",
+          "slot": [
+            "main-000",
+            "nominal",
+            "intertemporal"
+          ]
+        },
+        {
+          "code": "primary_metric_inconsistent",
+          "slot": [
+            "main-000",
+            "nominal",
+            "intertemporal"
+          ]
+        }
+      ],
+      "matrix": {
+        "complete_and_valid": false,
+        "duplicate_slots": 0,
+        "erroneous_rows": 0,
+        "expected_slots": 1920,
+        "missing_slots": 0,
+        "observed_rows": 1920,
+        "registered_event_units": 60,
+        "unique_slots": 1920
+      },
+      "schema_version": "en05-complete-analysis/1.0.0",
+      "scope": "H1 complete registered matrix and paired-service analysis; synthetic only"
+    }
+  },
+  "schema_version": "en05-complete-analysis/1.0.0",
+  "scope": "Diagnostic mutations of the same retained ledger, not independent observations",
+  "successor_freeze_sha256": "39cbab4f6865924ed8541a9cfef2bcb066536cebdfd30389a068b21b304784dd"
+}

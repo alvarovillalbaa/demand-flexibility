@@ -1,0 +1,12 @@
+{
+  "archival_rows_independently_checked": 3395,
+  "attaining_flow_limits": 228,
+  "closed_root_limits": 228,
+  "deadline_flow_solves": 500,
+  "freeze_sha256": "6f1e0a42d229fde6adacb309347ccb510ad5da53fea3df52dd4d8257025b7e66",
+  "initial_exclusions": 44,
+  "resource_clocks_checked": 272,
+  "status": "PASS",
+  "strict_affine_cuts": 228,
+  "study_sha256": "4e5a865e1a4d3d954942ba8c91dbc8d27448db40b8c86f9c6abba56166252737"
+}

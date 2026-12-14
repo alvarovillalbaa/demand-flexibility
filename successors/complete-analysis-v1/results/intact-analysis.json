@@ -1,0 +1,60 @@
+{
+  "H1": {
+    "all_service_obligations_met": true,
+    "baseline_service_completed_days": 60,
+    "event_days": 60,
+    "intervention_service_completed_days": 60,
+    "mean_peak_reduction_fraction": 0.5114819575582334,
+    "metric_eligible_days": 60,
+    "paired_event_day_ci95": [
+      0.46496832718009395,
+      0.5512692778241247
+    ],
+    "status": "reported",
+    "target_fraction": 0.1,
+    "target_met": true
+  },
+  "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+  "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+  "input_sha256": {
+    "cases": "379d2b231c9a1c03464294de4621aee3ffa42b60c86d02a98c083d301f780481",
+    "protocol": "e3488b844fc65e5e05a5f6ec4d3b6957e80f919cd3c008d4d78574a4a26aa011",
+    "rows": "1df4196f592d6ed841779f59d67965a5b0da839796711945a12937529b67c77b"
+  },
+  "issue_counts": {},
+  "issue_examples": [],
+  "matrix": {
+    "complete_and_valid": true,
+    "duplicate_slots": 0,
+    "erroneous_rows": 0,
+    "expected_slots": 1920,
+    "missing_slots": 0,
+    "observed_rows": 1920,
+    "registered_event_units": 60,
+    "unique_slots": 1920
+  },
+  "owner_binding": {
+    "input_files_sha256": {
+      "cases": "4dc760f4bb10380cc718b13050904b5da59eef4d90c12679f0a22e49b7613dc6",
+      "protocol": "43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c",
+      "rows": "454714e34c31ca3aa5336d7712327e7ac58fc6045d07b38db9dc6ccfc1d539d9"
+    },
+    "main_freeze_sha256": "94e893cdc38bb3655f19dd89160f1a2da1535eca8a3b3d2e6bbfc5c4e5d5f495",
+    "original_code_files": {
+      "scripts/analyze.py": "20b3081a56e7a4d0ea5b4db979bf6758add114fcb51dfe8e1442e99015752de0",
+      "scripts/study.py": "6276e0be1c730a99293d4faf8059022045fc44da3fd8defd139b6fbc0edddb5f",
+      "src/demand_flexibility/__init__.py": "b9e2f6bfc3a670281becd53db64bbb0653b3411e98ea55bff3f8275a95663305",
+      "src/demand_flexibility/__main__.py": "0938675674221e16e72935bd794058b077d095c0811a78a7490f9a630b373a38",
+      "src/demand_flexibility/aggregation.py": "f4845ed50748c06b11613525923e4bb2faf1d6a4f0eb40719b13926e7c271e24",
+      "src/demand_flexibility/assets.py": "8f0701048b0e3807db04419ce4c3dbf297a06cbb6061e3fb3f4e902b45a6bb09",
+      "src/demand_flexibility/counterfactuals.py": "009ecd920b0642efe896b3c1fb30c2854fab0c586447a4900db9fc48780f532f",
+      "src/demand_flexibility/envelopes.py": "6c5cf1ffa0a486c68534084e15192e0134452b6b1d8881fde3437ac243d50ae8",
+      "src/demand_flexibility/fixtures.py": "3590609a7757e5f077357bb4198cc4bace939393872fa02ad37d756c833daedc",
+      "src/demand_flexibility/scheduling.py": "0d0bd6da2da9ce3fc012d9e84be737ac001f54b1f40a415ccd5624fe4eac9330",
+      "src/demand_flexibility/verification.py": "aa3d30264d91b88c290a2641edbf83fd78a0f521da46cb207d960631f14e2ba4"
+    }
+  },
+  "schema_version": "en05-complete-analysis/1.0.0",
+  "scope": "H1 complete registered matrix and paired-service analysis; synthetic only",
+  "successor_freeze_sha256": "39cbab4f6865924ed8541a9cfef2bcb066536cebdfd30389a068b21b304784dd"
+}

@@ -1,0 +1,43 @@
+{
+  "finding": "Whole-matrix validity incorrectly accepted a non-nominal reference contradiction; consistency checks were placed only in nominal primary loop.",
+  "mutation": "On authored day0/stress/no_intervention, setservice_completefalse while baseline_service_completetrue and identical powers.",
+  "observed_result": {
+    "H1": {
+      "all_service_obligations_met": true,
+      "baseline_service_completed_days": 2,
+      "event_days": 2,
+      "intervention_service_completed_days": 2,
+      "mean_peak_reduction_fraction": 0.30000000000000004,
+      "metric_eligible_days": 2,
+      "paired_event_day_ci95": [
+        0.2,
+        0.4
+      ],
+      "status": "reported",
+      "target_fraction": 0.1,
+      "target_met": true
+    },
+    "claim_limit": "Declared outcome/trace consistency and unit mapping do not prove empirical independence, true counterfactuals or equipment physics. No new independent event-days.",
+    "input_hash_limit": "A null digest means the submitted object cannot be encoded as finite canonical JSON; the corresponding invalid outcome is not estimated.",
+    "input_sha256": {
+      "cases": "a0c1dc875724fba12691cd9df6563368a38384f4083b9a018146ed4cabf1b068",
+      "protocol": "428cab679c45e7fb1fc11f5ab8caa44cf3c819cf112d1703e714181c37b74e51",
+      "rows": "b92fd3be58501593f047d9c704c67b9901f2633b53c9d56d4efb185db895982d"
+    },
+    "issue_counts": {},
+    "issue_examples": [],
+    "matrix": {
+      "complete_and_valid": true,
+      "duplicate_slots": 0,
+      "erroneous_rows": 0,
+      "expected_slots": 16,
+      "missing_slots": 0,
+      "observed_rows": 16,
+      "registered_event_units": 2,
+      "unique_slots": 16
+    },
+    "schema_version": "en05-complete-analysis/1.0.0",
+    "scope": "H1 complete registered matrix and paired-service analysis; synthetic only"
+  },
+  "schema_version": "en05-complete-analysis/1.0.0"
+}
