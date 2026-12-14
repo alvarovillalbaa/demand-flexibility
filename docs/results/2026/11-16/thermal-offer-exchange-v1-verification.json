@@ -1,0 +1,285 @@
+{
+  "artifacts": {
+    "EN-03": {
+      "artifact_sidecar_sha256": "dcf73257367acf07f991062af43c640dc4b63e566a07f5cae39721108ec4cd86",
+      "payload": "energy-orchestration/successors/thermal-dispatch-exchange-v1/results/comparison.json",
+      "sha256": "6f87fc0bdc58a8a73b560567b64d83bfd7a38c72b2d158a6d8135895918a1941"
+    },
+    "EN-04": {
+      "artifact_sidecar_sha256": "dd717601e207543e13a0086817daf4248ac85bac9e1eafa2f33fa7dc09541e28",
+      "payload": "thermal-efficiency/successors/thermal-response-exchange-v1/results/producer.json",
+      "sha256": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0"
+    },
+    "EN-05": {
+      "artifact_sidecar_sha256": "1a36a1e11141008e77092ff4934f9715753a35ab04dbe85aa73f4b25629cd643",
+      "payload": "demand-flexibility/successors/thermal-offer-exchange-v1/results/offers.json",
+      "sha256": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29"
+    }
+  },
+  "checks": {
+    "fnd01_artifacts": 3,
+    "git_diff_check": "PASS",
+    "network_and_dns_denied": true,
+    "new_focused_methods": 13,
+    "new_method_total_across3owners": 27,
+    "original_focused_methods": 21,
+    "read_only_cross_chain_replay": "PASS",
+    "result": "PASS"
+  },
+  "commands": {
+    "focused": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/thermal-offer-exchange-v1 EXISTING_PYTHON -m unittest discover -s successors/thermal-offer-exchange-v1/tests -q",
+    "original": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -m unittest discover -s tests/unit -q"
+  },
+  "eligible_4kW_pairs": [
+    {
+      "eligible_matched_service": true,
+      "event_grid_peak_reduction_kw": 0.1846960471443806,
+      "full_horizon_grid_import_reduction_kwh": -0.3126266987930748,
+      "grid_limit_kw": 4.0,
+      "scenario_id": "heating-mild",
+      "signed_grid_recovery_difference_kwh": 1.2903763286766434,
+      "signed_thermal_rebound_kwh": 1.8559943640505523
+    },
+    {
+      "eligible_matched_service": true,
+      "event_grid_peak_reduction_kw": 0.0,
+      "full_horizon_grid_import_reduction_kwh": -0.07407349462674517,
+      "grid_limit_kw": 4.0,
+      "scenario_id": "heating-cold",
+      "signed_grid_recovery_difference_kwh": 2.6369395994052383,
+      "signed_thermal_rebound_kwh": 2.2831291070961965
+    },
+    {
+      "eligible_matched_service": true,
+      "event_grid_peak_reduction_kw": 0.5196867645634563,
+      "full_horizon_grid_import_reduction_kwh": -0.5048858907232514,
+      "grid_limit_kw": 4.0,
+      "scenario_id": "heating-warm",
+      "signed_grid_recovery_difference_kwh": 0.6762284348077756,
+      "signed_thermal_rebound_kwh": 0.9150712755910433
+    }
+  ],
+  "independent_numerics": {
+    "dispatch_replay_exact": true,
+    "independent_decimal_bus_slots": 2304,
+    "maximum_battery_horizon_residual_kwh": 5.8e-16,
+    "maximum_battery_step_residual_kwh": 2e-17,
+    "maximum_bus_residual_kwh": 2.55e-16
+  },
+  "information_set": "All invented weather, internal gains, tariffs and base/PV/wind schedules are known at start to both arms; scheduled-input/oracle condition, not forecast accuracy or uncertain-weather deployment",
+  "integrated_gate": {
+    "2kW_rows": "0/6 full service; unserved electricity retained, thermal service not established",
+    "4kW_rows": "6/6 full service",
+    "battery_terminal_all_rows_kwh": 1.0,
+    "completed_rows": 12,
+    "full_service_pairs": 3,
+    "full_service_rows": 6,
+    "matched_terminal_zone_energy_error_bound_kwh": 1.25e-13,
+    "matched_thermal_terminal_store_kwh": 0.0,
+    "scheduled_bus_slots": 2304,
+    "scheduled_rows": 12,
+    "total_pairs": 6
+  },
+  "limits": [
+    "All inputs/maps are invented; three alternative forcings forone physicalasset are deterministic cases, not independent specimens or calibrated uncertainty.",
+    "All future forcing is available at start: scheduled-input/oracle condition, not empirical forecast accuracy or uncertain-weather deployment.",
+    "Thermal profiles are fixed before battery dispatch; finite-lattice optimality applies only to that fixed electrical demand and declared objective.",
+    "Any unmet electricity withholds thermal-service applicability; no actual partial-power temperature is fabricated.",
+    "Original failed surrogate is unused; empirical plant/map/storage validation and unknown weather/control dynamics remain unresolved.",
+    "Current source-file hashes and import-time drift checks assume a trusted Python interpreter/import environment; they do not authenticate bytecode, storage owners or data origin.",
+    "No source-export copies, fresh environment, hosted CI, physical operation, provider calls or remote publication."
+  ],
+  "new_empirical_observations": 0,
+  "new_independent_confirmatory_units": 0,
+  "original_read_only_verification": {
+    "call": "verify.check() with write_json hook asserting exact existing receipt equality; no original evidence write",
+    "decimal_intervals": 774144,
+    "max_normalized_decimal_residual": 2.32e-14,
+    "scheduled_rows": 1920
+  },
+  "owner": "EN-05",
+  "paths_relative_to": "RESEARCH workspace root",
+  "physical_asset_id": "t2-heating-plant-001",
+  "pre_freeze_development_failures": [
+    "EN03 original raw main-study source hashes differ from current release only by documented terminal-newline normalization; exact current source and historicalarchive are separately pinned.",
+    "A midpoint-state test initially lacked gridheadroom to charge its .25kWh battery lattice; developmentfixture changed3kW->4kW without changing the main matrix."
+  ],
+  "pre_freeze_review_corrections": [
+    "Private fully specified Decimalcontext, hostilecaller regression",
+    "Import-cached implementationSHA + drift refusal, original thermalfreeze SHA pin",
+    "Explicit logical CLIselectiontime + late-CLI refusal",
+    "Registered controller, forcing, threshold, ownership and completehorizon/setpoint bindings"
+  ],
+  "publication": {
+    "branches": false,
+    "commits": false,
+    "remote_publication": false
+  },
+  "recorded_at": "2026-11-16T21:57:18.439560Z",
+  "registered_cases": 3,
+  "registered_thermal_programs": 9,
+  "runtime": {
+    "artifact_verifier_dependencies": {
+      "jsonschema": "4.24.0",
+      "referencing": "0.30.2"
+    },
+    "dependency_installs": false,
+    "environment_mutation": false,
+    "new_runtime_dependencies": "standard library only",
+    "python": "3.12.14"
+  },
+  "scientific_findings": [
+    "Thermal event relief is positive inall3forcings, with positive signed24hrebound.",
+    "Only mild/warm show event gridpeak relief at4kW; cold contrast iszero.",
+    "All3eligible sitepairs import MORE electricity over48h; no whole-system energy-efficiency gain is supported.",
+    "All3pointwise-off diagnostics fail with11uncomputed tailintervals explicitlyretained."
+  ],
+  "scope": "Registered exact-original-plant -> independently replayed full thermal offers -> fixed-profile site-bus comparison; broader portfolio goal remains open",
+  "source": {
+    "first_source_and_results_retained": true,
+    "freeze_path": "demand-flexibility/successors/thermal-offer-exchange-v1/freeze.json",
+    "freeze_sha256": "8d17f6b3aad348beda9e5fbaa4e4f2217b7ecc02dfc9f9a1cf2c61c95a3412f8",
+    "frozen_computational_files": {
+      "tests/test_thermal_offer.py": "89fdfb2c1dd471c68a8d1e84c7f04d25595e1b663c19f0b1265252254d0d26ce",
+      "thermal_offer.py": "cf1988d1528c043bbb5ad542436b17678df06c67554996003e7a00a91c77d0ae"
+    },
+    "original_tracked_source_protocols_inputs_and_outcomes_unchanged": true,
+    "owner_head": "1055c50ceedf2396b5554068cf7b9a9626bafc55",
+    "registered_producer_protocol_canonical_sha256": "85281c1e36f9b42d22776be94ffae9abee9396781345ed53a3c2e3dfd05d2b7b"
+  },
+  "study": "coupled-thermal-exchange/1.0.0",
+  "thermal_offers": [
+    {
+      "admissible": true,
+      "event_mean_reduction_kw": 0.1561664615049097,
+      "full48h_net_reduction_kwh": -0.25785227028985247,
+      "scenario_id": "heating-mild",
+      "signed_24h_rebound_kwh": 1.8559943640505523
+    },
+    {
+      "admissible": true,
+      "event_mean_reduction_kw": 0.1778023219958581,
+      "full48h_net_reduction_kwh": 0.06837760440505747,
+      "scenario_id": "heating-cold",
+      "signed_24h_rebound_kwh": 2.2831291070961965
+    },
+    {
+      "admissible": true,
+      "event_mean_reduction_kw": 0.1390034103627759,
+      "full48h_net_reduction_kwh": -0.8621086692890394,
+      "scenario_id": "heating-warm",
+      "signed_24h_rebound_kwh": 0.9150712755910433
+    }
+  ],
+  "thermal_program_dispositions": [
+    {
+      "arm_id": "baseline",
+      "complete": true,
+      "computed_intervals": 48,
+      "maximum_reference_disagreement": 1.270095140171179e-13,
+      "scenario_id": "heating-mild",
+      "terminal_store_error_kwh": 0.0,
+      "terminal_zone_error_kwh": -1.2434497875801753e-13,
+      "uncomputed_intervals": 0,
+      "valid": true
+    },
+    {
+      "arm_id": "treatment",
+      "complete": true,
+      "computed_intervals": 48,
+      "maximum_reference_disagreement": 1.270095140171179e-13,
+      "scenario_id": "heating-mild",
+      "terminal_store_error_kwh": 0.0,
+      "terminal_zone_error_kwh": -1.2434497875801753e-13,
+      "uncomputed_intervals": 0,
+      "valid": true
+    },
+    {
+      "arm_id": "pointwise-off",
+      "complete": false,
+      "computed_intervals": 44,
+      "maximum_reference_disagreement": null,
+      "scenario_id": "heating-mild",
+      "terminal_store_error_kwh": null,
+      "terminal_zone_error_kwh": null,
+      "uncomputed_intervals": 4,
+      "valid": false
+    },
+    {
+      "arm_id": "baseline",
+      "complete": true,
+      "computed_intervals": 48,
+      "maximum_reference_disagreement": 7.283063041541027e-14,
+      "scenario_id": "heating-cold",
+      "terminal_store_error_kwh": 0.0,
+      "terminal_zone_error_kwh": -3.552713678800501e-14,
+      "uncomputed_intervals": 0,
+      "valid": true
+    },
+    {
+      "arm_id": "treatment",
+      "complete": true,
+      "computed_intervals": 48,
+      "maximum_reference_disagreement": 7.283063041541027e-14,
+      "scenario_id": "heating-cold",
+      "terminal_store_error_kwh": 0.0,
+      "terminal_zone_error_kwh": -3.552713678800501e-14,
+      "uncomputed_intervals": 0,
+      "valid": true
+    },
+    {
+      "arm_id": "pointwise-off",
+      "complete": false,
+      "computed_intervals": 43,
+      "maximum_reference_disagreement": null,
+      "scenario_id": "heating-cold",
+      "terminal_store_error_kwh": null,
+      "terminal_zone_error_kwh": null,
+      "uncomputed_intervals": 5,
+      "valid": false
+    },
+    {
+      "arm_id": "baseline",
+      "complete": true,
+      "computed_intervals": 48,
+      "maximum_reference_disagreement": 1.4499512701604544e-13,
+      "scenario_id": "heating-warm",
+      "terminal_store_error_kwh": 0.0,
+      "terminal_zone_error_kwh": -1.2434497875801753e-13,
+      "uncomputed_intervals": 0,
+      "valid": true
+    },
+    {
+      "arm_id": "treatment",
+      "complete": true,
+      "computed_intervals": 48,
+      "maximum_reference_disagreement": 1.4499512701604544e-13,
+      "scenario_id": "heating-warm",
+      "terminal_store_error_kwh": 0.0,
+      "terminal_zone_error_kwh": -1.2434497875801753e-13,
+      "uncomputed_intervals": 0,
+      "valid": true
+    },
+    {
+      "arm_id": "pointwise-off",
+      "complete": false,
+      "computed_intervals": 46,
+      "maximum_reference_disagreement": null,
+      "scenario_id": "heating-warm",
+      "terminal_store_error_kwh": null,
+      "terminal_zone_error_kwh": null,
+      "uncomputed_intervals": 2,
+      "valid": false
+    }
+  ],
+  "verification_files": {
+    "network_denied": {
+      "path": "energy-orchestration/successors/thermal-dispatch-exchange-v1/results/network-denied-verification.json",
+      "sha256": "0b25e301b9875eefc6729a6fe48dbdba1b474e2b42195fd63b75fb9f04987bbb"
+    },
+    "standard": {
+      "path": "energy-orchestration/successors/thermal-dispatch-exchange-v1/results/verification.json",
+      "sha256": "d4c403661f76e5f2f627ceb2a9034415c54427cbccee8384b0d9e962953c9f7f"
+    }
+  }
+}

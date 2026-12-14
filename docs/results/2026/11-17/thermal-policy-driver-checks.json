@@ -1,0 +1,55 @@
+{
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B demand-flexibility/successors/finite-thermal-policy-v1/study.py --self-test",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:20:17.521254+00:00",
+      "logs_truncated": false,
+      "name": "authored_driver_selftest_3_12",
+      "started_at": "2026-11-17T06:20:14.623294+00:00",
+      "stderr": "",
+      "stdin_python": null,
+      "stdout": "{\"authored_checks\": 15, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"Mock 576-slot retention, exact pair deltas, trace codec and bounded serialization only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON_3_11 -B demand-flexibility/successors/finite-thermal-policy-v1/study.py --self-test",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:20:17.876156+00:00",
+      "logs_truncated": false,
+      "name": "authored_driver_selftest_3_11",
+      "started_at": "2026-11-17T06:20:14.623444+00:00",
+      "stderr": "",
+      "stdin_python": null,
+      "stdout": "{\"authored_checks\": 15, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"Mock 576-slot retention, exact pair deltas, trace codec and bounded serialization only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B -",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:20:14.913987+00:00",
+      "logs_truncated": false,
+      "name": "read_only_parent_intake_and_prospective_protocol",
+      "started_at": "2026-11-17T06:20:14.625968+00:00",
+      "stderr": "",
+      "stdin_python": "from pathlib import Path\nimport importlib.util,json,hashlib\np=Path('demand-flexibility/successors/finite-thermal-policy-v1/study.py');s=importlib.util.spec_from_file_location('finite_driver_readonly_intake',p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m)\nraw=(p.parent/'source-contract.json').read_bytes();contract=m.strict_json(raw);parents=m.source_inputs(Path('.'),contract)\nprotocol=m.strict_json((p.parent/'protocol.json').read_bytes())\nslots=[{'case_id':parent+':'+path+':'+arm,'parent_case_id':parent,'path':path,'arm':arm} for parent in parents for path in m.PATHS for arm in m.ARMS]\nmatrix={'schema':'en05-finite-thermal-policy-matrix/1.0.0','study_id':m.STUDY_ID,'source_contract_sha256':m.sha(raw),'cases':slots}\nm.matrix_shape(raw,matrix,protocol,parents)\nprint(json.dumps({'status':'PASS','parent_raw_pins':len(contract['workspace_files_sha256']),'parent_wrapper_digests':len(parents),'source_negatives':sum(r['status']=='full_cap_infeasible' for r in parents.values()),'authored_prospective_slot_shape':len(slots),'new_matrix_file_read':False,'new_core_imported':False,'model_calls':0,'source_contract_sha256':m.sha(raw),'protocol_sha256':m.sha((p.parent/'protocol.json').read_bytes())},sort_keys=True))\n",
+      "stdout": "{\"authored_prospective_slot_shape\": 576, \"model_calls\": 0, \"new_core_imported\": false, \"new_matrix_file_read\": false, \"parent_raw_pins\": 25, \"parent_wrapper_digests\": 72, \"protocol_sha256\": \"8e9b0afb9f9c9e014adf42d4e66170246121ac59e7d6c5d3848c3e247d515eff\", \"source_contract_sha256\": \"0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c\", \"source_negatives\": 6, \"status\": \"PASS\"}\n"
+    }
+  ],
+  "driver": {
+    "bytes": 36930,
+    "path": "demand-flexibility/successors/finite-thermal-policy-v1/study.py",
+    "sha256": "8a612d7c64850c14ef0611e79ea46610a57628114181e9fd6cccf84eb80820b6"
+  },
+  "limits": [
+    "Actual physical performance and future576slot outcomes remain unverified.",
+    "The separate authored192step footprint diagnostic is not a registered parent-world execution.",
+    "Targets32MiBcompressed/512MiBdecoded and1GiBabsolute are prospective bounds; a full capture remains explicitlystorage-gated."
+  ],
+  "recorded_at": "2026-11-17T06:20:17.876359+00:00",
+  "registered_capture_status": "PENDING_STORAGE_RESERVE",
+  "registered_matrix_read": false,
+  "registered_source_model_executed": false,
+  "schema": "en05-finite-thermal-driver-checks/1.0.0",
+  "scope": "Authored mock576slot/288pair/codec/atomicclaim tests and read-only25pin/72wrapper parent intake; the real prospective matrix is not loaded and no registered execution occurs.",
+  "started_at": "2026-11-17T06:20:14.623128+00:00",
+  "status": "PASS"
+}

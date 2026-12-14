@@ -1,0 +1,20 @@
+{
+  "complete_CSV_cells_reopened": 34107,
+  "first_refutation_inequalities_rechecked": 463,
+  "physical_validation": false,
+  "reader_sha256": "12db8cbe8ba39a7d9abb0a8b9f86a5686e3abe0dd9ed9ff58b9d19cad87cd9ef",
+  "scientific_counts": {
+    "CSV_cells": 34107,
+    "CSV_rows": 2239,
+    "available_queries": 552,
+    "certified_positive_band_roles": 89,
+    "finer_extrema_scalar_comparisons": 423936,
+    "pending_finite_policy_capture_executed": false,
+    "quarter_certificates": 105984,
+    "refuted_policy_roles": 463,
+    "role_queries": 576,
+    "source_contracts": 72,
+    "unavailable_roles": 24
+  },
+  "status": "PASS"
+}

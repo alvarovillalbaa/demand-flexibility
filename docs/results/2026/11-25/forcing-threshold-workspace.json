@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.11/bin/python3.11",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit",
+        "-p",
+        "test_workspace.py"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 5.036s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "cwd": "demand-flexibility",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "status": "PASS"
+}

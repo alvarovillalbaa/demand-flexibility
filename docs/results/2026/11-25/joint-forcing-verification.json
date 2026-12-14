@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "equal_quarter_error_certificates": 0,
+    "exact_both_certificates": 8,
+    "exact_both_obstructions": 4,
+    "joint_numeric_probes": 402,
+    "method_counts": {
+      "EXACT_GAIN_CERTIFICATE_TRANSFERS": 85,
+      "FULL_INFORMATION_REFUSAL_TRANSFERS": 41,
+      "JOINT_NUMERIC": 6,
+      "REUSED_EXACT_RECOVERY": 132,
+      "REUSED_IDENTICAL_INFORMATION": 288,
+      "UNAVAILABLE_PARENT_CAP": 24
+    },
+    "source_roles": 576,
+    "transferred_checkpoint_ceilings": 18,
+    "transferred_thresholds": 50
+  },
+  "field_sensor_calibrated": false,
+  "files_sha256": {
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-development-retry.json": "b523c47d745c23a39b41b964b16fee5446c904d143b5b2d456b381fa48cc8ae8",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-development.json": "6b7b4a4c7d8e62d2820c253bb6bf55125e26b19b69e009f742c86de6ebe1b744",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-findings.md": "4ef9e507003075479578774802d215ac8cc7dacf161d971552580dfdb911020b",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-first.json": "0dc723701730a16ccc5a1abac8b2717ab9c0277635f90bc68f3c8fe10139f884",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-native.json": "1c32d50ec2e434eeaf7af3c2e44ef74594469bd191cd0618e64dfb259c535a66",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-python311.json": "0d6ee51a5f235304c9fb04815a8dee4b8669281547160c6aeb6b30de0fcab448",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-python312.json": "725140eef920325f622b9177648b694348001337259100e29e25a418bbfcf3e2",
+    "demand-flexibility/docs/results/2026/11-25/joint-forcing-workspace.json": "e95cea0657b51d3d444deff5d886542117d439f81b988869a149bf63f4326d9c",
+    "demand-flexibility/successors/joint-forcing-v1/README.md": "22d5e54c0c0a1ede722ce55d3866112210264a786de23507bec31297916b5b0c",
+    "demand-flexibility/successors/joint-forcing-v1/freeze.json": "4fb8285f15c4167579ed277cda3c613c4c83d63cfa6e4e06f995361a2594a7ed",
+    "demand-flexibility/successors/joint-forcing-v1/joint_kernel.py": "f1e2bf308a8136e14827c407329680fbf77190453048e35cf0377ea042f79c69",
+    "demand-flexibility/successors/joint-forcing-v1/joint_source.py": "2f4f6270c997202af6cc2f2e1ac67489150ae492f72c7010bc52884f90a82445",
+    "demand-flexibility/successors/joint-forcing-v1/protocol.json": "f2c060ebcdab54a0c19157d6fb5775ef9233663a781471e48a5a0d195b6be169",
+    "demand-flexibility/successors/joint-forcing-v1/results/audit.json": "ea4e2879fd9e713d3c5e9e3cb4a6899a3d0f9ba35e6582c791f4964674084dae",
+    "demand-flexibility/successors/joint-forcing-v1/results/first-attempt.json": "05533f5072d2e19537845c7c35a87121057dc2ab75c7dc5f349777d87dba59d0",
+    "demand-flexibility/successors/joint-forcing-v1/results/study.json": "1eec2b938db0efa407c8a11c68f5d37c18af2cdd6e8da6e544a4f08ad64c6590",
+    "demand-flexibility/successors/joint-forcing-v1/run.py": "a4922a3b0ef6fed6ae572b4859a215507fbb927871f0401bc64d57385b4e849c",
+    "demand-flexibility/successors/joint-forcing-v1/tests/test_joint.py": "bf1b6ce68cd4114b8c683fabb753de7fba910fa011963fd3db38d901574a2177"
+  },
+  "freeze_sha256": "4fb8285f15c4167579ed277cda3c613c4c83d63cfa6e4e06f995361a2594a7ed",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 403,
+  "scientific_sha256": {
+    "audit": "ea4e2879fd9e713d3c5e9e3cb4a6899a3d0f9ba35e6582c791f4964674084dae",
+    "study": "1eec2b938db0efa407c8a11c68f5d37c18af2cdd6e8da6e544a4f08ad64c6590"
+  },
+  "status": "PASS"
+}

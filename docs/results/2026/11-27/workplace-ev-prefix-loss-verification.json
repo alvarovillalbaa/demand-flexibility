@@ -1,0 +1,190 @@
+{
+  "study": "en05/workplace-ev-prefix-loss/1.0.0",
+  "audit_revision": "en05/workplace-ev-prefix-loss/1.0.1",
+  "status": "PASS",
+  "freeze_sha256": "b274bb7247b43f7b48e44407517c2a8c9764add7019e7f1c8068cecb21f356d7",
+  "audit_freeze_sha256": "00bcc291f5453653987dbeb86248a35d17b3731e3e38449f0bd209c03ff3e0dc",
+  "study_sha256": "5bf3e151b4390d3a6b53c9faae73a9536198dbaade82b57e5a768fe7fe898d11",
+  "source": {
+    "dataset": "https://doi.org/10.7910/DVN/NFPQLW",
+    "license": "CC0-1.0",
+    "original_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+    "original_csv_bytes": 455103,
+    "original_csv_md5": "4dd55954d86ea25f21367d9e8d4f379c",
+    "verified_public_mirror_blob": "e982a32f18fa5767b087d36eb60183ade51cf252",
+    "verified_transformation": "CRLF restoration of the GitHub blob matches the publisher file size, MD5 and SHA-256",
+    "raw_session_data_retained": false,
+    "parent_receipt": "docs/results/2026/11-27/workplace-ev-recovery-guard-verification.json",
+    "parent_receipt_sha256": "b9a33f034be4bc91e38266dd7fed0a1e52398bcea423c4038edb35aa6744488a"
+  },
+  "primary": {
+    "rate_W": 6600,
+    "deadline_advance_s": 900,
+    "caps": "after_only",
+    "scored_days": 398,
+    "policies": {
+      "eager": {
+        "counts": {
+          "complete": 374,
+          "days": 398,
+          "initially_infeasible": 24,
+          "prefix_increased_initial_shortfall": 0,
+          "zero_event_complete": 1
+        },
+        "energy_ws": {
+          "event_end_ws": "125061553",
+          "event_start_ws": "125061553",
+          "initial_ws": "125061553",
+          "terminal_ws": "125061553"
+        },
+        "first_avoidable_loss_by_phase": {},
+        "lead_to_last_arrival_s": null,
+        "visibility_delay_s": null
+      },
+      "event_aware": {
+        "counts": {
+          "avoidable_incomplete": 11,
+          "avoidables_onset_before_last_arrival": 11,
+          "avoidables_positive_by_event_end": 7,
+          "avoidables_with_visibility_delay": 11,
+          "complete": 363,
+          "days": 398,
+          "initially_infeasible": 24,
+          "prefix_increased_initial_shortfall": 26,
+          "zero_event_complete": 196
+        },
+        "energy_ws": {
+          "avoidable_at_event_end_ws": "170912811948041152386617/15259461491993040",
+          "avoidable_at_horizon_ws": "139891937763585246400529326681745353002639769453/3809932449800213853561198562165069266960",
+          "event_end_ws": "76631152534815219375788977905621051569/484082897909540512531231105200",
+          "event_start_ws": "125061553",
+          "initial_ws": 125061553,
+          "terminal_ws": "11336276089391107970906497268485739611421598569230159738585206810448469025635484871793/57319628130805979835693384206977337023854097514661858015570283923097985204400"
+        },
+        "first_avoidable_loss_by_phase": {
+          "after_event": 4,
+          "during_event": 7
+        },
+        "lead_to_last_arrival_s": {
+          "maximum": "167139369410/5285411",
+          "median": "737296922869/36797100",
+          "minimum": "80638/1611"
+        },
+        "visibility_delay_s": {
+          "maximum": "234280565869/36797100",
+          "median": "5363509522/5285411",
+          "minimum": "80638/1611"
+        }
+      },
+      "selected_reserve": {
+        "counts": {
+          "avoidable_incomplete": 6,
+          "avoidables_onset_before_last_arrival": 6,
+          "avoidables_positive_by_event_end": 3,
+          "avoidables_with_visibility_delay": 6,
+          "complete": 368,
+          "days": 398,
+          "initially_infeasible": 24,
+          "prefix_increased_initial_shortfall": 21,
+          "zero_event_complete": 159
+        },
+        "energy_ws": {
+          "avoidable_at_event_end_ws": "420500817878263711/90319874400",
+          "avoidable_at_horizon_ws": "216909418097340948301707751849936605599/7367125420279964259977552949600",
+          "event_end_ws": "17307839570138896084590099524311/114610352564065866590880",
+          "event_start_ws": "125061553",
+          "initial_ws": 125061553,
+          "terminal_ws": "841277749708432147499386820610877054477565603464697964459239196798147725467/4433473769390309609300014877311339037986664660918913697383074249760"
+        },
+        "first_avoidable_loss_by_phase": {
+          "after_event": 3,
+          "during_event": 3
+        },
+        "lead_to_last_arrival_s": {
+          "maximum": "1195201830890/38609663",
+          "median": "13093335218636312279/617410519132200",
+          "minimum": "1747218945/550717"
+        },
+        "visibility_delay_s": {
+          "maximum": "234280565869/36797100",
+          "median": "20026235342789355/9240360486694",
+          "minimum": "13437265786/38609663"
+        }
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": {
+      "original": 4,
+      "audit_correction": 4
+    },
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "independent_audit": {
+      "audit_freeze_sha256": "00bcc291f5453653987dbeb86248a35d17b3731e3e38449f0bd209c03ff3e0dc",
+      "independent_archival_rows": 3395,
+      "initial_event_terminal_bounds": 4776,
+      "original_study_sha256": "5bf3e151b4390d3a6b53c9faae73a9536198dbaade82b57e5a768fe7fe898d11",
+      "positive_growth_roots": 94,
+      "status": "PASS",
+      "trace_ledgers": 1194
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "external_csv_bytes": 455103,
+      "external_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+      "file_count": 85,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 323130,
+      "method": "Same-volume hard links under a write-denying audit hook",
+      "raw_session_data_retained": false,
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "wrong audit correction pin",
+        "changed external CSV",
+        "false visibility count"
+      ]
+    },
+    "original_audit_refusal": "successors/workplace-ev-prefix-loss-v1/results/first-audit-refusal.json",
+    "native_sdk": {
+      "unit_tests": 21,
+      "native_main_cases": 1920,
+      "native_independent_decimal_intervals": 774144,
+      "maximum_normalized_residual": 2.32e-14,
+      "native_fnd01_envelopes": 16,
+      "native_fnd01_tamper_refusals": 4,
+      "linked_bundle": "PASS",
+      "gitless_HEAD_tar_sha256": "2f771446c03fa422df73a6ee8028d71637ccc5fda391fae36cdc5d86364d038e",
+      "first_partial_export_contract_check": "Failed because configs was omitted. Full tracked HEAD export passed."
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/workplace-ev-prefix-loss-v1/freeze.json": "b274bb7247b43f7b48e44407517c2a8c9764add7019e7f1c8068cecb21f356d7",
+    "successors/workplace-ev-prefix-loss-v1/results/first-attempt.json": "9a096b5e966e1e857538828c9540f3df67c1dde71dd4c9e81f469e2f2a0f96aa",
+    "successors/workplace-ev-prefix-loss-v1/results/study.json": "5bf3e151b4390d3a6b53c9faae73a9536198dbaade82b57e5a768fe7fe898d11",
+    "successors/workplace-ev-prefix-loss-v1/results/first-audit-refusal.json": "2d517591cf50ef682eda1b72e4ac041d46e32b88db8f26ebafe9ef242cecddea",
+    "successors/workplace-ev-prefix-loss-v1.0.1/freeze.json": "00bcc291f5453653987dbeb86248a35d17b3731e3e38449f0bd209c03ff3e0dc",
+    "successors/workplace-ev-prefix-loss-v1.0.1/results/audit.json": "a4188132a18d7ae455a68dd498d357f714a9df3e37c65f3e5d5b57fdfdc73a27",
+    "successors/workplace-ev-prefix-loss-v1.0.1/results/export-manifest.json": "0513f8ca90f3910bc59f5ae59e081cbca2a0c61ffb9f02233054eed3778741da",
+    "docs/results/2026/11-27/workplace-ev-prefix-loss-findings.md": "a461f7e7e55e3562937e348fb68dad9b32d70acdab3659a8a23ddc5b3f416e5e"
+  },
+  "evidence_boundary": "Hindsight recovery from a fixed executed prefix on an archived 398-day comparison. Known energy and modeled closure at arrival, modeled individual rates and feeder caps, and retrospective full roster for diagnostics. Actual feeder limits, field delivery and future cohort transfer remain unverified."
+}
