@@ -1,0 +1,6 @@
+{
+  "study": "en05/thermal-recovery-fixed-calendar/1.0.0",
+  "backup_receipt_sha256": "b944a8df34ca655835e21af0a8d1e3034bd8ccb48c1d3dcc7f25607d542b353a",
+  "groups": ["individual_case", "shared_by_cap_and_meter", "shared_across_all_cases"],
+  "scope": "Choose fixed backup availability slots before recovery. Retain the prior exact-reconstruction restriction target per modeled case through terminal readback. The command policy can use the case parameters and the hourly reports."
+}

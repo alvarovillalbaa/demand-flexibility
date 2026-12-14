@@ -1,0 +1,23 @@
+{
+  "control_authority": "none",
+  "created_at": "2026-11-17T06:32:09.456463+00:00",
+  "files": {
+    "README.md": "c46c5d03764b84f801dff35ca1366cc4bfe8786142b3c60b5bc4420ec39ed294",
+    "execution.py": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+    "independent_check.py": "191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66",
+    "matrix.json": "43c5a9d23b0f3fa2e9c0bf241e640deed48d7d0e2a87fa608443efd97b0acb69",
+    "protocol.json": "8e9b0afb9f9c9e014adf42d4e66170246121ac59e7d6c5d3848c3e247d515eff",
+    "reference.md": "d04ea7301f70b61dbe49a93db4206e8f70ca216804feeab75f37f4a06838548a",
+    "source-contract.json": "0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c",
+    "study.py": "faaa3859e7a46160ec4a2fbb1cbcce54fc4c1b8eff5e92e025564fc787adadaf",
+    "tests/test_execution.py": "6d0fd89f073e85c8894d21f7117c0a3b298f8a2d9092f43bd0ba58be51462f7e"
+  },
+  "first_capture_claim_absent": true,
+  "first_registered_study_absent": true,
+  "physical_observations": 0,
+  "registered_capture_status": "PENDING_STORAGE_RESERVE",
+  "registered_execution_calls_before_seal": 0,
+  "registration": "Exploratory finite implementation on reused invented source contracts. Source cap classifications, analytic endpoint reasoning and separately authored unit/probe outcomes were known before this seal. Not blind empirical confirmation.",
+  "schema": "en05-finite-thermal-freeze/1.0.0",
+  "study_id": "EN05-finite-thermal-policy-v1"
+}

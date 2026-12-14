@@ -1,0 +1,9 @@
+{
+  "study": "en05/workplace-ev-power-steps/1.0.0",
+  "parent_receipt_sha256": "eb4965c1c397e3edbf695e982f923baa6d2b5d0849c27a04ea7d48ef997f27d7",
+  "port_rating_W": 6600,
+  "steps_W": [0, 100, 200, 500, 1000, 6600],
+  "primary": "At each inherited intervention cut, restoration and feeder limit, count the originally feasible misses recovered with each common power step. Step zero is the continuous control. Count paired losses and identify whether each can be induced by the rounded feeder alone, by the rounded port alone, by either, or only by both.",
+  "controls": "Reproduce 96 archived continuous counts across the two policy cohorts of 11 and 6. Keep the 398 scored site-days and all 816 policy-day resource cases. Independently reconstruct the prefixes and audit feasibility by exact flow and representative instantaneous dispatch sets.",
+  "limits": "Common discrete powers from zero, 6.6 kW nominal maximum, instantaneous feeder limit and arbitrary switching within unchanged connection intervals. Retain the parent model's restored availability and full residual roster at intervention. External archive remains temporary. Retain only aggregate counts."
+}

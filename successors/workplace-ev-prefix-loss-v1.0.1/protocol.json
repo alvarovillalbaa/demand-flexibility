@@ -1,0 +1,6 @@
+{
+  "study": "en05/workplace-ev-prefix-loss/1.0.1",
+  "original_freeze_sha256": "b274bb7247b43f7b48e44407517c2a8c9764add7019e7f1c8068cecb21f356d7",
+  "original_study_sha256": "5bf3e151b4390d3a6b53c9faae73a9536198dbaade82b57e5a768fe7fe898d11",
+  "correction": "Compare energy_ws map values using exact rational arithmetic. Preserve complete comparison of remaining JSON fields and reconstruct all cuts independently."
+}

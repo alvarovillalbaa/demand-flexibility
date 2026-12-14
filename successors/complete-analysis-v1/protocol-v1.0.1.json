@@ -1,0 +1,11 @@
+{
+  "protocol_id": "en05-complete-analysis-v1.0.1-all-stress-reference-consistency",
+  "schema_version": "en05-complete-analysis/1.0.1",
+  "stage": "Exploratory implementation correction after independent review and first successor outcomes",
+  "predecessor_protocol": "protocol.json",
+  "predecessor_history": "history/1.0.0/manifest.json",
+  "correction": "Move existing no-intervention/reference power and service consistency checks from the nominal primary loop to every registered case/stress peer group. Any contradictory scheduled outcome denies whole-matrix inference.",
+  "unchanged": "Original owner source, physical outcomes, cases, protocols and freezes; baseline0.01kW denominator support;0.10 effect target; bootstrap2000/seed61800/index49,1949; paired-service acceptance and all slot/arm identity rules.",
+  "checks": "13 focused tests, intact original H1 exact equivalence, seven diagnostic mutations including nonnominal reference power/service contradictions; preserve first successor source/freeze/results/initial receipt and review-gap reproduction.",
+  "limits": "No new physical simulation, independent event-day, measured counterfactual validation or empirical performance claim."
+}

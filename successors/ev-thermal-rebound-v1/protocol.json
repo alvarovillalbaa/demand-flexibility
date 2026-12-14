@@ -1,0 +1,18 @@
+{
+  "study": "en05/ev-thermal-rebound/1.0.0",
+  "question": "Does preserving the daily and post-event electrical peaks guarantee that the periodic thermal peak cannot increase after rescheduling EV charging?",
+  "registration": "Meter feeds, inferred sessions and retained post-guarded schedules are already exposed. Freeze proxy, retention domain, signs, dyadic budget and audit before computing thermal outcomes.",
+  "frontier_receipt_sha256": "329c54a6716254e5fc4aeb474b518857cef5c863928839bd5b8fe1995af6984c",
+  "extensions_h": [0, 2, 6],
+  "primary_extension_h": 2,
+  "power_boundaries": ["gross", "grid_net"],
+  "primary_power_boundary": "gross",
+  "anchor_retention_per_hour": ["0", "1/4", "1/2", "3/4", "9/10", "1"],
+  "maximum_dyadic_depth": 10,
+  "cohort": "Keep all 366 UTC days of the pinned single-household four-feed study. Reconstruct its exact admission tape, score the 73 retained charging days, and copy the parent's fixed post_guarded witness at each extension. Enforce exact charging energy, rate and windows, gross energy, event nonincrease, daily cap, and post-event cap.",
+  "proxy": "Gross power P is a nominal hourly mean in kW. A secondary boundary uses signed net grid power with measured PV unchanged and the same EV shift. Held heating input is P^2 in squared proxy units. State after each one-hour interval is a*state+(1-a)*P^2. Use periodic matching end/start state of the same day; this models infinite repetition of an isolated profile, not chronology across different days. The state at each endpoint is sum(a^j * P^2_{t-j}) / sum(a^j) over all 24 hours. At a=1 use its finite limiting mean. Maximum state occurs at an interval endpoint. Separately count reversals among cases whose absolute electrical peak at the selected boundary does not increase.",
+  "primary": "For each retained day at a two-hour extension and the gross boundary, find if any possible hourly retention in the full [0,1] raises the peak, or certify that none does. Report strict raises, certified nonincrease and unresolved counts and exact anchor signs for each extension and boundary. Retain the largest positive change at a=3/4 and its electrical daily and post-event peak counterparts.",
+  "interval_proof": "The two maxima share a positive denominator. On any dyadic interval, use the exact Bernstein coordinates of each endpoint numerator. A single baseline endpoint strictly dominating all candidate endpoints certifies lower peak in the open interval; the reverse certifies higher. Require weak coordinate sign and at least one strict coordinate for every difference. A common endpoint or identical endpoint sets can certify equality. Subdivide undecided intervals up to depth ten and report remaining uncertainty. Exact anchor points supply constructive counterexamples if raised.",
+  "audit": "Reconstruct the four meter increments with the parent's independent parser. Check retained session allocations on every day. Verify all day-periodic anchors by recurrence and closure, with the mean-squared limiting case separately. Translate the polynomial powers to each dyadic interval directly and recompute all stored Bernstein certificate inequalities and summaries. Retain unresolved leaves within the frozen depth limit.",
+  "limits": "Authored one-state loss proxy with constant ambient and fixed conversion from gross kW to current. No transformer model identification, temperature prediction in degrees, measured charging connection, actual feeder load, physical operating guidance or ageing inference."
+}

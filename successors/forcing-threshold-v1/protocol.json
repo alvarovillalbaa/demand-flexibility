@@ -1,0 +1,21 @@
+{
+  "version": "en05/forcing-threshold/1.0.0",
+  "source_roles": 576,
+  "added_roles": 25,
+  "source_files_sha256": {
+    "successors/noisy-forcing-v1/freeze.json": "58c76d791e5e44dfba62b09a0172892009fa44b5d2e78aecc9f6cf90a6f34c6a",
+    "successors/noisy-forcing-v1/protocol.json": "e46b53080038924c70c70ad897891d638cbc560e8c91e566c05fd4eb50bfc96b",
+    "successors/noisy-forcing-v1/results/study.json": "574aed3409f0036e0b5af31fe37e2bb5186f3a21e6a8f4cd8e6dd3201ed10ccc",
+    "successors/noisy-forcing-v1/results/audit.json": "516530fce011f75f3307b64d30f29f8c04ca129f7bd11a5c1204c89923fe2a8b"
+  },
+  "signal_orders": ["outdoor_only", "gain_only"],
+  "decoder_errors_K": ["0", "1/1048576"],
+  "state_bits": 128,
+  "fraction_denominator": 8192,
+  "start_index": 4096,
+  "end_index": 8192,
+  "sampling": "Recompute half-information and no-information endpoints for the roles newly certified at halfwidth ratio 1/2. Bisect the certified lower and ideal-refusal upper endpoints separately. Preserve every indeterminate verdict. No continuous endpoint equality classification.",
+  "analytic_comparison": "Compare the ideal-obstruction endpoint with the successor-temperature spread floor at all uncertain, report-then-commit recovery checkpoints.",
+  "physical_validation": false,
+  "operating_authority": "none"
+}

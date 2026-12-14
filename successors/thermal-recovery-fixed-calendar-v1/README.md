@@ -1,0 +1,12 @@
+# Fixed calendars for exact thermal stock backup
+
+This retrospective sensitivity analysis reuses the 24 registered plant, feeder-cap and meter-error combinations from the [adaptive backup study](../thermal-recovery-meter-backup-v1/README.md). Each case retains its own exact-stock restriction-hour target. The study minimizes reserved backup slots for each case, for the three plants at each cap and meter error, and for all cases together. Hour indices are zero-based. A reserved backup at hour `i` is available at that hour's end, including terminal readback if reserved for the last hour. Commands remain causal and may use the known plant, cap and error bound. A shared calendar imposes the same observation times on separate plants with separate stock readings.
+
+For a fixed suffix calendar, compute a vector of exact opening-stock unions over the possible remaining restriction counts. Backward propagation uses the booked or unbooked command sets at each hour. Booking enlarges the viable union weakly. A suffix can be discarded if another suffix uses at most as many reads and contains its viable unions at every reachable restriction count in every group member. The same prefix preserves that inclusion. This keeps the calendar shared across all physical branches and cases. Unioning continuations from different calendars would allow the observation schedule to respond to outcomes. A slot is mandatory for a group if some member fails when all other hours are booked.
+
+The audit independently eliminates the command variable. It checks each attained calendar against every relevant case and uses the sealed adaptive minimum and independently recomputed mandatory slots as lower bounds. Where these leave a gap, it enumerates all smaller contenders of cardinality one below the proposed optimum containing the mandatory slots. Any feasible smaller plan could be extended to that cardinality. A technical preflight exercised the solver on the inherited cases before capture.
+
+The guarantees apply to modeled plants with known heat draw, exact opening stock and exact backup reads available at their reserved times. Field validation, hardware availability, read failures and a controller that carries unresolved stock are outside scope.
+
+[Findings](../../docs/results/2026/12-04/thermal-recovery-fixed-calendar-findings.md) ·
+[Verification](../../docs/results/2026/12-04/thermal-recovery-fixed-calendar-verification.json)

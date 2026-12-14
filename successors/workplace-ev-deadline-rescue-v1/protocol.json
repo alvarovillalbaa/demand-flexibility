@@ -1,0 +1,13 @@
+{
+  "study": "en05/workplace-ev-deadline-rescue/1.0.0",
+  "parent_receipt_sha256": "37e4bb4df71f1851dd07da2782ea36add700b958dbed67b4fd43f6647206dbc7",
+  "source_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+  "policies": ["event_aware", "selected_reserve"],
+  "cuts": ["event_end", "event_end_or_first_visible_deficit"],
+  "deadline_restoration_s": [0, 300, 600, 900],
+  "extra_feeder_cap": ["0", "1/4", "1/2", "unlimited"],
+  "cohort": "Reconstruct all 398 site-days and both prior policies. Keep the same originally feasible incomplete days, prefix charge delivered and two cut times. Never reopen an expired unmet job at the cut. Restore the same time to each unfinished connected window, up to 900 seconds. No deadline exceeds its recorded departure. Keep known release time, residual energy and 6.6 kW session limit. Full-roster information is granted only to the hypothetical recovery.",
+  "primary": "For each policy and cut, report the number of missed days recoverable and the range of minimum restored seconds at the inherited feeder, its 25 and 50 percent increases and unlimited feeder. Verify exact feasibility or a lower exclusion at the returned time. Score every one of 0, 5, 10 and 15 minutes of deadline restoration with the inverse result of required extra feeder power, including parity with the earlier zero-restoration answer.",
+  "limits": "Archive-derived plugged-in windows and observed delivered energy enter a retrospective interruptible charging model. The 15-minute reduction and feeder schedules are modeled. Restoring a deadline is a sensitivity within the recorded window. Request visibility, unattended attendance, field recovery and causal charging effects remain unverified.",
+  "privacy": "Retain aggregate statistics and auditable counts. Do not persist per-session rows or site-day identifiers. Read published source in temporary storage and remove the task copy after verification."
+}

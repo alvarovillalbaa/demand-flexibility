@@ -1,0 +1,93 @@
+{
+  "admission_owner": "EN-05-causal-thermal-admission",
+  "card_path": "successors/causal-zone-envelope-v1/card.json",
+  "control_authority": "none",
+  "control_owner": "EN-04-thermal-exchange",
+  "control_variable": "heat-pump-and-thermal-store",
+  "freeze_path": "successors/causal-zone-envelope-v1/freeze.json",
+  "identity_source_path": "successors/thermal-response-exchange-v1/results/producer.json",
+  "independent_path": "successors/causal-zone-envelope-v1/results/independent.json",
+  "matrix_path": "successors/causal-zone-envelope-v1/matrix.json",
+  "new_contract_dimensions": [
+    "Current forcing observed before useful-heat selection, or one-quarter useful heat selected before current forcing on the event/all quarters",
+    "Checkpoint band20C\u00b1epsilon atboth44h/48h, explicitly varying the exact parentservice whenepsilon>0"
+  ],
+  "not_claimed": [
+    "Predetermined whole-horizon action sequence",
+    "Fixed electrical-power setpoint with post-observation HP/backup allocation recourse",
+    "Genericdispatchability of everypower below an electricalcap",
+    "Physical validation, measuredflexibility, statisticalconfirmation or energyoptimality"
+  ],
+  "ownership_semantics": "Ancestry identity is retained to prevent duplicate thermal-control allocation. It grants no actuator permission. All regimes, uncertainty cases, modes and recovery tolerances are alternatives for this same hypothetical asset/control key, never additive capacity.",
+  "parent_card_canonical_sha256": "6d03285554bd922cec1e9da1e56276b0ee49cf80c721473315d5043cafdde6bd",
+  "parent_files_sha256": {
+    "successors/causal-zone-envelope-v1/README.md": "431a963ee407d54b7503827b4950ae0e4c24ba06853aba2fdaa14bc8bc2b5ce5",
+    "successors/causal-zone-envelope-v1/card.json": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "successors/causal-zone-envelope-v1/causal_zone.py": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16",
+    "successors/causal-zone-envelope-v1/freeze.json": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "successors/causal-zone-envelope-v1/independent_check.py": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+    "successors/causal-zone-envelope-v1/matrix.json": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "successors/causal-zone-envelope-v1/protocol.json": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "successors/causal-zone-envelope-v1/reference.md": "03475e1bcf984c779b12bf9f435d4eace85d03ce09597d5b6ba930a6952f4ea2",
+    "successors/causal-zone-envelope-v1/results/independent.json": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+    "successors/causal-zone-envelope-v1/results/study.json.gz": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+    "successors/causal-zone-envelope-v1/study.py": "e8084a4fee282a5d97674f5b770d192e118e285e78d6bade6fcacfe9bbfaa7fd",
+    "successors/causal-zone-envelope-v1/tests/test_causal_zone.py": "e5842ba9094287481f5cf652858b82603cfbd93830d80f98f5bc2941a7dad17f",
+    "successors/thermal-response-exchange-v1/results/producer.json": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0"
+  },
+  "parent_forcing_sha256": {
+    "heating-cold-box": "98276acb63de5c0684cbdb343b5ad33248b9ed8f9174356d8d4662027e218f8d",
+    "heating-cold-nominal": "5a360d419e76c822839d0747fe36b2bf2815c4b35f46d4df45644bf87fdc6138",
+    "heating-mild-box": "cdf06976926e9160234b461040fd9eaa2e79ba690fb5a961d1892852b8b4ecda",
+    "heating-mild-nominal": "30f6721d6b1229a0c3ad1d68a1537f58083f647363901cc540faf34427b8fb75",
+    "heating-warm-box": "058a5e5f3f58efb539a256e871bdc0231cfc2f9693726d03c8a872384382ffd6",
+    "heating-warm-nominal": "e621e5523226f991a5badad24c99cdef6ed77d517f90358f13cc139185adb942"
+  },
+  "physical_asset_id": "t2-heating-plant-001",
+  "physical_card_deviation": "None relative to the causal-zone parent: dedicated store remains disabled at0kWh; nativeC/H/COP/HP/backup/flow/auxiliary values unchanged.",
+  "protocol_path": "successors/causal-zone-envelope-v1/protocol.json",
+  "registered_parent_cases": [
+    {
+      "case_id": "heating-mild-nominal",
+      "origin_start_utc": "2026-01-01T00:00:00Z",
+      "source_scenario_id": "heating-mild",
+      "uncertainty_id": "nominal"
+    },
+    {
+      "case_id": "heating-mild-box",
+      "origin_start_utc": "2026-01-01T00:00:00Z",
+      "source_scenario_id": "heating-mild",
+      "uncertainty_id": "box"
+    },
+    {
+      "case_id": "heating-cold-nominal",
+      "origin_start_utc": "2026-01-01T00:00:00Z",
+      "source_scenario_id": "heating-cold",
+      "uncertainty_id": "nominal"
+    },
+    {
+      "case_id": "heating-cold-box",
+      "origin_start_utc": "2026-01-01T00:00:00Z",
+      "source_scenario_id": "heating-cold",
+      "uncertainty_id": "box"
+    },
+    {
+      "case_id": "heating-warm-nominal",
+      "origin_start_utc": "2026-01-01T00:00:00Z",
+      "source_scenario_id": "heating-warm",
+      "uncertainty_id": "nominal"
+    },
+    {
+      "case_id": "heating-warm-box",
+      "origin_start_utc": "2026-01-01T00:00:00Z",
+      "source_scenario_id": "heating-warm",
+      "uncertainty_id": "box"
+    }
+  ],
+  "schema": "en05-causal-thermal-source-contract/1.0.0",
+  "source_project_id": "EN-04",
+  "source_stage": "successors/causal-zone-envelope-v1",
+  "source_study_id": "EN04-causal-zone-envelope-v1",
+  "study_id": "EN05-causal-thermal-admission-v1",
+  "study_path": "successors/causal-zone-envelope-v1/results/study.json.gz"
+}

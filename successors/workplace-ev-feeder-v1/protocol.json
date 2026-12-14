@@ -1,0 +1,17 @@
+{
+  "version": "en05/workplace-ev-feeder/1.0.0",
+  "question": "How much ideal event flexibility survives a shared charging peak limit before and after the event, including the site's other recorded charging sessions?",
+  "registration": "The original event-only results are known. Freeze the uniform-cap reference, exterior comparison levels and same-day inclusion rule before solving the coupled schedules.",
+  "parent_receipt_sha256": "31d5db9602ebfd397ee62fa0e516805bec13fcab1f7bc57890cc38eb17efd683",
+  "event_seconds": [32400, 39600],
+  "rates_W": [3300, 6600],
+  "outside_headroom": "5/4",
+  "audit_max_jobs": 8,
+  "cohort": "Use the two exact parent representations. Carry forward the 414 event-overlapping site-days and common individual 3300 W session screen. On those site-days include every other same-date session that passes the screen, even if it occurs entirely outside the event. Do not change the 414-day denominator. Nothing is synchronized across sites.",
+  "reference": "For each day and common per-session rate, find the least whole-watt shared EV charging cap that can serve every admitted obligation throughout its recorded window. This is an optimized charging-only reference. It is not a measured baseline or feeder rating.",
+  "primary": "Find the minimum event cap with a shared before-and-after cap equal to the uniform reference, then equal to 125 percent of the reference rounded up to a watt. Compare both to the minimum event cap without external competition. Count zero events, strictly higher event caps, and the distribution of excess over the uncoupled result separately for each rate.",
+  "secondary": "For days permitting zero event charge in the uncoupled model, find the smallest shared outside cap sufficient for zero event charge. Report the distribution of this cap and additional charging headroom above the uniform reference, with its exact denominator. Keep intrinsically positive cases separate.",
+  "certificates": "Use a common knot grid containing all session endpoints and event boundaries. Certify each computed peak with a full service witness at the given watt and an overloaded time-subset cut one watt below, or exact attainment at zero. Independently enumerate session-subset cut inequalities for each tested certificate in portfolios with at most eight jobs. Report the scope of the enumeration.",
+  "privacy": "Only aggregate results, exact source hashes and verification counts leave process memory. No source rows, site-day identifiers, per-site cuts or station identities are retained. Replay takes the publisher bodies as local inputs.",
+  "limits": "Perfect hindsight scheduling of observed eligible windows and energy, continuous within each slice. The analysis excludes other site demand, unobserved or screened sessions, shared individual connectors, observed feeder capacity and driver response. It supplies no measured reduction or deliverable charging offer."
+}

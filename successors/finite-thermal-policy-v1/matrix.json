@@ -1,0 +1,3553 @@
+{
+  "alternatives_not_additive_assets": true,
+  "arms": [
+    "capped",
+    "uncapped"
+  ],
+  "cases": [
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:center:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:center:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:center:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:center:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:observe_current:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0:center:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0:center:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0:cold_low:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0:warm_high:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0:alternating:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:center:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:center:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:center:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:alternating:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:center:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:center:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:alternating:capped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:observe_current:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:center:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:center:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:center:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:center:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:center:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:center:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:observe_current:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0:center:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0:center:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0:cold_low:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0:warm_high:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0:alternating:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:center:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:center:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:center:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:alternating:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:center:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:center:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:alternating:capped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:observe_current:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:center:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:center:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:center:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:center:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:center:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:center:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:observe_current:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0:center:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0:center:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0:cold_low:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0:warm_high:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0:alternating:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:center:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:center:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:center:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:alternating:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:center:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:center:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:alternating:capped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:observe_current:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:observe_current:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:center:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:center:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:center:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:center:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "path": "alternating"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:center:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:center:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "center"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:cold_low:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:cold_low:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "cold_low"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:warm_high:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:warm_high:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "warm_high"
+    },
+    {
+      "arm": "capped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:alternating:capped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "alternating"
+    },
+    {
+      "arm": "uncapped",
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05:alternating:uncapped",
+      "parent_case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "path": "alternating"
+    }
+  ],
+  "evidence_class": "authored_software_execution",
+  "new_independent_confirmation": false,
+  "parent_case_order": [
+    "heating-mild-nominal:observe_current:eps0",
+    "heating-mild-nominal:observe_current:eps0.0199",
+    "heating-mild-nominal:observe_current:eps0.02",
+    "heating-mild-nominal:observe_current:eps0.05",
+    "heating-mild-nominal:commit_event_heat:eps0",
+    "heating-mild-nominal:commit_event_heat:eps0.0199",
+    "heating-mild-nominal:commit_event_heat:eps0.02",
+    "heating-mild-nominal:commit_event_heat:eps0.05",
+    "heating-mild-nominal:commit_all_heat:eps0",
+    "heating-mild-nominal:commit_all_heat:eps0.0199",
+    "heating-mild-nominal:commit_all_heat:eps0.02",
+    "heating-mild-nominal:commit_all_heat:eps0.05",
+    "heating-mild-box:observe_current:eps0",
+    "heating-mild-box:observe_current:eps0.0199",
+    "heating-mild-box:observe_current:eps0.02",
+    "heating-mild-box:observe_current:eps0.05",
+    "heating-mild-box:commit_event_heat:eps0",
+    "heating-mild-box:commit_event_heat:eps0.0199",
+    "heating-mild-box:commit_event_heat:eps0.02",
+    "heating-mild-box:commit_event_heat:eps0.05",
+    "heating-mild-box:commit_all_heat:eps0",
+    "heating-mild-box:commit_all_heat:eps0.0199",
+    "heating-mild-box:commit_all_heat:eps0.02",
+    "heating-mild-box:commit_all_heat:eps0.05",
+    "heating-cold-nominal:observe_current:eps0",
+    "heating-cold-nominal:observe_current:eps0.0199",
+    "heating-cold-nominal:observe_current:eps0.02",
+    "heating-cold-nominal:observe_current:eps0.05",
+    "heating-cold-nominal:commit_event_heat:eps0",
+    "heating-cold-nominal:commit_event_heat:eps0.0199",
+    "heating-cold-nominal:commit_event_heat:eps0.02",
+    "heating-cold-nominal:commit_event_heat:eps0.05",
+    "heating-cold-nominal:commit_all_heat:eps0",
+    "heating-cold-nominal:commit_all_heat:eps0.0199",
+    "heating-cold-nominal:commit_all_heat:eps0.02",
+    "heating-cold-nominal:commit_all_heat:eps0.05",
+    "heating-cold-box:observe_current:eps0",
+    "heating-cold-box:observe_current:eps0.0199",
+    "heating-cold-box:observe_current:eps0.02",
+    "heating-cold-box:observe_current:eps0.05",
+    "heating-cold-box:commit_event_heat:eps0",
+    "heating-cold-box:commit_event_heat:eps0.0199",
+    "heating-cold-box:commit_event_heat:eps0.02",
+    "heating-cold-box:commit_event_heat:eps0.05",
+    "heating-cold-box:commit_all_heat:eps0",
+    "heating-cold-box:commit_all_heat:eps0.0199",
+    "heating-cold-box:commit_all_heat:eps0.02",
+    "heating-cold-box:commit_all_heat:eps0.05",
+    "heating-warm-nominal:observe_current:eps0",
+    "heating-warm-nominal:observe_current:eps0.0199",
+    "heating-warm-nominal:observe_current:eps0.02",
+    "heating-warm-nominal:observe_current:eps0.05",
+    "heating-warm-nominal:commit_event_heat:eps0",
+    "heating-warm-nominal:commit_event_heat:eps0.0199",
+    "heating-warm-nominal:commit_event_heat:eps0.02",
+    "heating-warm-nominal:commit_event_heat:eps0.05",
+    "heating-warm-nominal:commit_all_heat:eps0",
+    "heating-warm-nominal:commit_all_heat:eps0.0199",
+    "heating-warm-nominal:commit_all_heat:eps0.02",
+    "heating-warm-nominal:commit_all_heat:eps0.05",
+    "heating-warm-box:observe_current:eps0",
+    "heating-warm-box:observe_current:eps0.0199",
+    "heating-warm-box:observe_current:eps0.02",
+    "heating-warm-box:observe_current:eps0.05",
+    "heating-warm-box:commit_event_heat:eps0",
+    "heating-warm-box:commit_event_heat:eps0.0199",
+    "heating-warm-box:commit_event_heat:eps0.02",
+    "heating-warm-box:commit_event_heat:eps0.05",
+    "heating-warm-box:commit_all_heat:eps0",
+    "heating-warm-box:commit_all_heat:eps0.0199",
+    "heating-warm-box:commit_all_heat:eps0.02",
+    "heating-warm-box:commit_all_heat:eps0.05"
+  ],
+  "paths": [
+    "center",
+    "cold_low",
+    "warm_high",
+    "alternating"
+  ],
+  "physical_measurements": 0,
+  "scheduled_execution_slots": 576,
+  "scheduled_pairs": 288,
+  "schema": "en05-finite-thermal-policy-matrix/1.0.0",
+  "source_contract_sha256": "0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c",
+  "study_id": "EN05-finite-thermal-policy-v1"
+}

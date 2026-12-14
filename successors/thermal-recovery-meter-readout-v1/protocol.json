@@ -1,0 +1,9 @@
+{
+  "study": "en05/thermal-recovery-meter-readout/1.0.0",
+  "two_loss_receipt_sha256": "7cec345c5ef3a799487f7032e3c8e5fad521a0a15199609e6ab3ed22cb73a703",
+  "cap_labels": ["1/40", "1/10", "1/4", "full_plant"],
+  "meter_halfwidth_W": ["0", "5", "25/2", "25", "50", "100"],
+  "meter_ticks_per_kW": 1000000,
+  "expected_plant_cases": 3,
+  "expected_recovery_hours": 24
+}

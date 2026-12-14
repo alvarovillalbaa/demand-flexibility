@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "comparison.py": "e5e8bbaed8478c2a340cf7488b0cf43d2747023375c4078e45042ceedb54f96c",
+    "independent.py": "a765375688b5f6af80cda8ffb78c4dc59f9e5eee6a6bff4140e5c0cdd85b5125",
+    "primary.py": "d0ba9f50de3307a1e54c11adb2a4439d23a4f294deb4c98594c90ffebf4449b7",
+    "protocol.json": "fb5c3ca09eb07cceabadc3218985094c6029a10c7dbb9c908a8df62e77d03882",
+    "record.py": "5185c8fc4ac41fc70807bd97b3b97ef2eed03c5002082c571ea714339a8622ac",
+    "reference.md": "39fd49142383876dd3dc5df0bb022c35a15c4289c45122c647f6706b91caf785",
+    "run.py": "1763429a8cca48189478cab8c45d597b42ee204e69a5587da4889fbe7b109b25",
+    "source-binding.json": "26a1da77ff4b0dee441ef8290cb5b605d1e18ffed48c70517136a8f5aafc9a7a",
+    "tests/unit/test_partial_forcing.py": "9bfc999e7ae7fb694e992e48d23a2b58919c0180003479bd03a1a69dff8e4149"
+  },
+  "recorded_at": "2026-11-24T18:10:19.149088+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en05/partial-forcing/1.0.0"
+}

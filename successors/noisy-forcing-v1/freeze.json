@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "c1bfb6ce0630fad75bd32e1cc29bd82d068cf75ef97d41de1a8820090aa14cf4",
+    "independent.py": "0b75c5120f5c6b075ea5d73c440c1db42df56ed80ba9540887a777a5c2ba3d69",
+    "primary.py": "81cb7468aa45200624abc9b2e1b93e051f3b19221659beb081748e4c36badc34",
+    "protocol.json": "e46b53080038924c70c70ad897891d638cbc560e8c91e566c05fd4eb50bfc96b",
+    "record.py": "60036564c011f640cb054052114235928a17e7a08e616aadd24200c5ab2b3c31",
+    "reference.md": "6e29c4065c449db4db7dfab8158e329571e05869b6e2c376fc6f8b1bfd265c7b",
+    "run.py": "10957e54b3b0e8184c589f8a7fb78a22d500e7f5776758ffae3181dcda4d4887",
+    "source-binding.json": "a05ace32d33956be6742018fd4b475500a8fb010bb70d779e01df920194de557",
+    "study.py": "842acc64457b9d2e5c4481cbda3137614fb9980297f2a0fe2aa2069e92d8c890",
+    "tests/unit/test_noisy_forcing.py": "311b90b71e0b9c62e7a0cb18bc67cf68a0a92761e1e1388aa4ace2c0596615fb"
+  },
+  "parent_outcomes_already_exposed": true,
+  "recorded_at": "2026-11-24T20:43:52.910679+00:00",
+  "version": "en05/noisy-forcing/1.0.0"
+}

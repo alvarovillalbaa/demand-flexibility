@@ -1,0 +1,14 @@
+{
+  "protocol_id": "en05-complete-analysis-v1",
+  "version": "1.0.0",
+  "stage": "Exploratory analysis correction after original outcomes; no new independent experiment",
+  "scope": "H1 primary completeness, intended event-day mapping, paired counterfactual integrity, numerical support and baseline/intervention service acceptance. Original H2/H3 outputs remain historical and are not reanalyzed here.",
+  "matrix": "Exactly one attempt for every registered case x stress x arm; cases must match event_days and uniquely map scenario_id to group_id. Missing, duplicate, unexpected, erroneous or nonfinite scheduled outcomes deny primary estimation. No successful-case subset.",
+  "paired_service": "Both intervention and its baseline must be service-complete, and the matched no-intervention row must meet both flags, for H1 acceptance. On an otherwise complete valid matrix, retain the effect when service fails but mark target_met false.",
+  "consistency": "All same-case/stress peers must share realization, baseline hash, full baseline power trace and baseline-service assertion. Nested delivery scenario/stress/controller/temporal labels must match their registered slot and original arm definition. Identical no-intervention/reference powers cannot carry contradictory service flags. Contradictions deny inference; a consistent service failure retains its effect with acceptance false.",
+  "numeric_support": {"minimum_baseline_kw": 0.01, "source": "Unchanged original main protocol; no new effect threshold", "metric_consistency_absolute_tolerance": 1e-12, "no_intervention_power_tolerance_kw": 1e-9, "purpose": "Arithmetic consistency only; these are not effect-size or empirical-accuracy tolerances. A day at/below registered denominator support blocks the primary estimate rather than being excluded."},
+  "effect": "Recompute nominal event peak reduction from complete recorded baseline/intervention power traces using each case event window; check the recorded fraction against recomputation.",
+  "uncertainty": {"draws": 2000, "seed": 61800, "indices_sorted_zero_based": [49,1949], "unit": "Registered whole event-day in case order", "target_fraction": 0.1, "source": "Preserve original bootstrap calculation and acceptance threshold on intact inputs"},
+  "retention": "Keep original source/config freezes, cases, ledgers and reports unchanged. Store original false-positive counterexamples, corrected denials, intact equivalence and verification separately. Freeze successor code/protocol/input bindings before final analysis; this is local exploratory provenance, not preregistration.",
+  "limits": "Mapping/trace consistency and declared service flags do not independently validate equipment physics, actual counterfactual truth, empirical population independence or field performance. No new observations or hardware authority."
+}

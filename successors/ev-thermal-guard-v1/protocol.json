@@ -1,0 +1,19 @@
+{
+  "study": "en05/ev-thermal-guard/1.0.0",
+  "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+  "carry_receipt_sha256": "dafca3996b088261cd83a338020b0e4a0659bacbc8ce76215679a6fb4473771e",
+  "question": "How much of the event peak reduction survives if a day must keep both its thermal peak and its closing state at or below the recorded chronological trajectory?",
+  "cohort": "Inherit the 366 roles, source data and 20 complete runs, run-opening bounds, seven hourly retentions, gross and signed net boundaries, and two-hour session extension. Keep the recorded hourly flow on complete days outside the charging cohort. Do not bridge gaps.",
+  "candidate_order": ["post_guarded", "0", "1/4", "1/2", "3/4", "1", "residual"],
+  "blend_grid": 1000,
+  "arms": {
+    "whole_schedules": "Try the recorded fallback and each existing whole schedule for the date.",
+    "partial_schedules": "Also try the fixed 0.001 fractions of the difference between recorded charging and each existing schedule."
+  },
+  "thermal_guard": "For both boundaries and every registered retention, require no increase in the day's chronological peak for any common opening in the inherited run-opening interval. Require the closing state at hour 24 to be at or below the recorded state for all of those openings. Carry the resulting state difference forward without resetting inside a run. Reset only at a data gap.",
+  "electric_guard": "Keep each session's exact AC energy, archived inferred connection and charger-rate bounds. Retain gross day, event and post-event peak ceilings of the recorded trace. Interpolation can give back some of the reduction in the precalculated schedules.",
+  "choice": "At each day and for each arm maximize the same-day gross event peak reduction among the registered candidates and current fractions. Break ties by smallest reassigned energy, then by registered candidate order. Retain the actual closing difference from that selection. The recorded schedule wins a zero-reduction tie.",
+  "optimization": "Use baseline daily peak breakpoints to compile the allowed endpoint intercepts. At a fixed opening difference a candidate endpoint is convex quadratic in its blend fraction. Feasible fractions form an initial interval since recorded charging is feasible by induction. Find its largest lattice point, then minimize the convex piecewise-linear event peak on the interval. Independently audit exact time propagation, each upper fraction and its successor, each event optimum, winner and induction.",
+  "primary": "Report counts of positive and fully preserved event reductions and the mean reduction over 73 analyzed charging days against the post-guarded electrical optimum. Report differences between whole and partial schedules, tail behavior and any failures across all original complete days.",
+  "limits": "This is retrospective day-by-day selection within a fixed library using the recorded daily inputs. No globally optimal sequence, between-retention guarantee, measured thermal calibration, transfer to real feeders or operating authority."
+}

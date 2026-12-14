@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "52158bb8c129d07a6931f1ab680c590a03bf06560eb6248216a4f9f8cbd93988",
+    "audit.py": "a8068b3781074db67f29d423a3807ca9962ed8644a18fa23c5fea5f4b8abfcb8",
+    "inputs.json": "78c2871fa15ee8100fef4f441b982b0dbf68e5bddf2a6f3281d189c264df2aaf",
+    "model.py": "d1d5a0adf2e189033b4028a85682b4c50a1e2408983a7d9ce74cdc7ce66f65cb",
+    "protocol.json": "10d941c88df4c9f41505840d3cda84fb1caca0dc1e5e70514cdcd22c8836edce",
+    "record.py": "30dd5fb54f8eafe670448c96611bc4349fc2f384e79f7ab1b9929c3766d9bf7e",
+    "reference.md": "afed86032c8311d067fb6d15dad83ac1c84efbc583644c1bf5230003616c4f71",
+    "source-binding.json": "b1760d66e5e9a4ec9a294d97076d59cd0dac90317e6c0809f9506527804f7856",
+    "source-review.json": "5ef5b28dbcff7b813a8da63e96c1a4b3b4a94419b52f28c2e909bb3e23c0f67a",
+    "study.py": "ca4feef0d12510c763ba137aae60ce5651197dbb317ed4c37f6349cb92f4f0ad",
+    "tests/test_recovery.py": "9d39a7875e0500b08dc383ba8d03386562d061d709bf8f9f12dbfd8a09f2462a"
+  },
+  "recorded_at": "2026-11-19T11:08:34.042660+00:00",
+  "version": "en05/rational-recovery/1.0.0"
+}

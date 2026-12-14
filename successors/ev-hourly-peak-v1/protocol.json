@@ -1,0 +1,13 @@
+{
+  "study": "en05/ev-hourly-peak/1.0.0",
+  "hourly_receipt_sha256": "6eafa644e2979c1933ee784fbdf98441095470bdd1bdf73d69a8e3ab6f5a4008",
+  "policy": "hourly_repair",
+  "band": "bounded_hourly",
+  "pending_dates": ["2016-08-13", "2016-08-30"],
+  "boundaries": ["gross", "grid_net"],
+  "opening_bisections": 3,
+  "primary": "Resolve the two inherited pending daily peak comparisons for the hourly-band repair. Keep all 95 complete days, the same charging fractions, the same shared independent hourly retentions, the same common run-opening interval and carry across each run. Compare the largest state among the daily opening and 24 hourly closing states.",
+  "estimand": "Bound the supremum of the alternative daily maximum minus the recorded daily maximum. Each upper certificate assigns a recorded comparator to every alternative hour and bounds its paired difference exactly. Each lower bound directly simulates the two complete daily maxima under one shared feasible history.",
+  "certificate": "For a later state, build a convex upper envelope of affine suffix maps in that state's own input. Negate the recorded history when the recorded state is later. For each suffix line, maximize the appropriate scalar combination of the two earlier states via an exact endpoint recurrence. Keep the smallest pair upper bound per alternative hour and a witnessed whole-day lower bound. If the root cell has no sign decision, bisect the common opening up to the declared depth. Preserve unresolved cells if the sign remains indeterminate. A separate audit projects reachable two-state convex hulls for the selected comparator pairs.",
+  "limits": "Same measured CoSSMic load series, simulated charging changes and squared-load proxy. There is no wider retention claim, transformer calibration or field generalization."
+}

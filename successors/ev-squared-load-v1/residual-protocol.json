@@ -1,0 +1,10 @@
+{
+  "study": "en05/ev-squared-load/1.0.1-residual",
+  "registration": "Keep the original five-blend test and first outcomes. Freeze this residual proof search before attempting decisions.",
+  "base_freeze_sha256": "12a9528df1bb446ac6ad96a8b7a45c0bcb7a646e47fd5d335bf7ff39ca64a1f0",
+  "base_study_sha256": "36a9fc304f72078bcb624a630855494cf7f88abc0e8f010b64add3e92139507c",
+  "pair_weights": ["1/4", "1/2", "3/4"],
+  "scope": "Only day-extension roles lacking a jointly certified schedule after the base comparison, with exactly the same hourly ceilings and service constraints.",
+  "constraints": "For every raised candidate and boundary, choose the largest confirmed increase at a registered anchor a>0, breaking ties by anchor order. If none, choose the midpoint of its first strict higher interval, then the first strictly positive refinement witness when needed. A raise proved only at zero can be skipped. At that retention use the candidate's first hottest endpoint and the observed daily thermal maximum as its necessary upper bound. Deduplicate boundary-retention-hour roles.",
+  "search": "Solve the exact minimum of each necessary quadratic violation, then each two-constraint weighted sum. Positive optimum proves no feasible schedule can meet all thermal constraints. For each unique optimizer passing the finite necessary inequalities, attempt the inherited continuous certification in both boundaries. Stop each residual role at its first proof of impossibility or first jointly certified schedule. Retain unresolved roles without a result of either kind. Check every reported optimizer by box-constrained marginal ordering and every full-domain certificate by the alternate proof arithmetic."
+}

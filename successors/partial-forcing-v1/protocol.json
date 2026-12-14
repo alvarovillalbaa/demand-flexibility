@@ -1,0 +1,23 @@
+{
+  "version": "en05/partial-forcing/1.0.0",
+  "source_contracts": 72,
+  "source_roles": 576,
+  "signal_orders": ["outdoor_only", "gain_only"],
+  "cap_roles": ["capped", "baseline_13kw"],
+  "heat_quanta_kw": ["1/1000", "1/100", "1/10", "1"],
+  "decoder_errors_K": ["0", "1/1048576"],
+  "state_bits": 128,
+  "timing": "In each originally committed quarter, reveal exactly the selected signal before useful heat. Other quarters keep full current forcing. The start-state report and future information are unchanged.",
+  "comparison": "Retain all original role statuses. Reopen their sets and compare nesting, exact endpoint distinctions and certified-policy and obstruction decisions. Test equal-width outdoor dominance, and equality when the action ceiling is constant across every affected row.",
+  "retention": "Retain each disposition, exact node-zero interval set, separate checkpoint-set and complete ordered-series digests, and resource refusals. Follow the original analytic handling for zero bands and explicit unavailable caps.",
+  "limits": [
+    "All inputs are inherited synthetic thermal cases for one hypothetical asset.",
+    "Full real rectangles, exact current signal when revealed, held quarter-hour forcing, HP-first allocation, finite heat lattice and reported-state error are model assumptions.",
+    "A positive result certifies a selector in the declared model. An outward exclusion applies to ideal exact-state lattice control.",
+    "Equal-width dominance does not extend to unequal input widths, and dispatch or electricity savings are outside scope.",
+    "Complete data and source outcomes were exposed before the new calculations. Written rules and Fraction arithmetic are shared by the implementations."
+  ],
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

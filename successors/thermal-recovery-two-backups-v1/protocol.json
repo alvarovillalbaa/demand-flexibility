@@ -1,0 +1,12 @@
+{
+  "study": "en05/thermal-recovery-two-backups/1.0.0",
+  "one_outage_receipt_sha256": "7facd3547eaf2a0c1b8669fc3d9917aeedcdeabe10df740e962ec2571efb62b0",
+  "notice": "availability of each scheduled backup is known before the affected command",
+  "outage_modes": ["none", "one", "adjacent_two", "any_two"],
+  "calendar_objectives": {
+    "adjacent": ["none", "one", "adjacent_two"],
+    "anywhere": ["none", "one", "any_two"],
+    "both": ["none", "one", "adjacent_two", "any_two"]
+  },
+  "scope": "Compute opening-stock sets and worst restricted-hour guarantees by outage shape. Find all minimum common calendars matching their all-hour targets and the inherited zero- and one-outage guarantees."
+}

@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "64d7a6a4b5a25bd2c63191f35e0ccf9b57ca83266bfcb10f5b36b8683bebb461",
+    "protocol.json": "303e396933a3d84cab0734c0cb2e7e2438bc9f6eef804c69a71d2ec1b663734d",
+    "run.py": "89200cda26cb85b067082cb44690a88faf4b6cdf6bf15d746ee5860249ac5439",
+    "tests/test_thresholds.py": "8e7f04d5a3f9dbd14f20204604dd98ea0bc17abf6e73dafda8ec58cd39d21d8c",
+    "thresholds.py": "1250fa138649bc9213d345d5013551fba6be41750bc1f3554002d28564569db4"
+  },
+  "recorded_at": "2026-11-24T23:08:15.191252+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/noisy-forcing-v1/freeze.json": "58c76d791e5e44dfba62b09a0172892009fa44b5d2e78aecc9f6cf90a6f34c6a",
+    "successors/noisy-forcing-v1/protocol.json": "e46b53080038924c70c70ad897891d638cbc560e8c91e566c05fd4eb50bfc96b",
+    "successors/noisy-forcing-v1/results/audit.json": "516530fce011f75f3307b64d30f29f8c04ca129f7bd11a5c1204c89923fe2a8b",
+    "successors/noisy-forcing-v1/results/study.json": "574aed3409f0036e0b5af31fe37e2bb5186f3a21e6a8f4cd8e6dd3201ed10ccc"
+  },
+  "version": "en05/forcing-threshold/1.0.0"
+}

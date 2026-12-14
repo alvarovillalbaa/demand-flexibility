@@ -1,0 +1,14 @@
+{
+  "producer_repository": "energy-orchestration",
+  "producer_version": "en03/metered-peak-shaving/1.0.0",
+  "release": "https://data.open-power-system-data.org/household_data/2020-04-15",
+  "attribution": "Open Power System Data, Household Data 2020-04-15, based on measurements from CoSSMic",
+  "license": "CC-BY-4.0",
+  "units": "cumulative kWh at published nominal-hour labels",
+  "producer_stage": "energy-orchestration/successors/metered-peak-shaving-v1",
+  "producer_freeze_sha256": "206f685baafe01485f7689d09ff149d3a842cf69607b8e31d311d6a26607af69",
+  "acquisition_sha256": "c813ca5e77b749b62c9eeb28fc9f863a2d0067763b2612b7182f8366480d6bef",
+  "hourly_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+  "metadata_sha256": "93500241f4bb19f84f2668b100f53ec531e0c7dcbfa5d8759425c1375d588670",
+  "scope": "Reuse only the source bodies and documentary release metadata. No import of EN-03 solver code or dispatch results. Read four pseudonymous meter feeds and the time/missing markers. The complete publisher body stays with the producer."
+}

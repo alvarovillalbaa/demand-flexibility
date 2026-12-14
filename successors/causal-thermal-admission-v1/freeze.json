@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-17T05:16:25.964128+00:00",
+  "files": {
+    "README.md": "5a4cdc02f02b0a56a56289ac08ce3e3469b0c24534a048275934d38cee5b8d47",
+    "admission.py": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+    "independent_check.py": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+    "matrix.json": "4555cbd14a2efb788db73f0d35fa0ef77307fdc8cbf112df105424936bda0e3d",
+    "protocol.json": "cfdd02a599320c52d74e3cc09c35237bb3545ba312a8dfc0b54964353a1f7549",
+    "reference.md": "a1a9f7fd46f9861e50e1dff5c9dc089971db53fdbe79f49bdeb9491d1a6e1a47",
+    "source-contract.json": "92fcae987e0fef64493245c6a7d01534b3c8638a0c58ccbb4ff1392325b96ed4",
+    "study.py": "4e32f456e08d1006bdae3db6e731ad0d9c65d86a90eb0d942033eeccd098beab",
+    "tests/test_admission.py": "97cf81612563516b44e388bf74922cdc4f3984553793d2bbc53e43aff6c9b2cb"
+  },
+  "first_registered_study_absent": true,
+  "physical_observations": 0,
+  "registration": "Exploratory information/service study on reused authored parent worlds. Analytic width reasoning and parent outcomes known before seal; not blind empirical confirmation.",
+  "schema": "en05-causal-thermal-freeze/1.0.0",
+  "study_id": "EN05-causal-thermal-admission-v1"
+}

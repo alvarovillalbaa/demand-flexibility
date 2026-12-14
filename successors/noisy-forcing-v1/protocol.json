@@ -1,0 +1,20 @@
+{
+  "version": "en05/noisy-forcing/1.0.0",
+  "source_contracts": 72,
+  "source_roles": 576,
+  "signal_orders": ["outdoor_only", "gain_only"],
+  "cap_roles": ["capped", "baseline_13kw"],
+  "heat_quanta_kw": ["1/1000", "1/100", "1/10", "1"],
+  "decoder_errors_K": ["0", "1/1048576"],
+  "state_bits": 128,
+  "forcing_error_fractions_of_halfwidth": ["1/4", "1/2"],
+  "timing": "Replace exact single-signal observation by its bounded-error report only in originally committed quarters. Keep all other information and service rules.",
+  "limits": [
+    "Authored measurement errors and synthetic forcing for one hypothetical asset.",
+    "One reported current signal, bounded absolute error, full real forcing rectangles and quarter-hour heat holds.",
+    "Inside sets certify selectors under the stated report errors. Outside exclusions apply to ideal state feedback with the same noisy forcing information.",
+    "No measured equipment, calibration, electricity saving, consumer admission or operating authority."
+  ],
+  "units": {"temperature": "K", "useful_heat": "kW", "electrical_cap": "kW", "relative_report_error": "1"},
+  "physical_validation": false
+}

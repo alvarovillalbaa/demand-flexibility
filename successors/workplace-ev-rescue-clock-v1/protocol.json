@@ -1,0 +1,12 @@
+{
+  "study": "en05/workplace-ev-rescue-clock/1.0.0",
+  "parent_receipt_sha256": "017f2a8c0f220ddc79514eee243a53d04cdfbad9aa1e2916ef77c60c81feef1e",
+  "source_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+  "policies": ["event_aware", "selected_reserve"],
+  "restorations_s": [0, 300, 600, 900],
+  "extra_cap_fractions": ["0", "1/4", "1/2", "unlimited"],
+  "checkpoint_delays_s": [0, 60, 300, 600, 900, 1800, 3600],
+  "cohort": "All 398 archive-derived site-days and the exact same original missed cohorts of 11 and 6 days. Entire executed prefix preserved through any chosen cut.",
+  "expiry": "A cut at or after the first unmet original shortened deadline cannot restore that session.",
+  "privacy": "Retain aggregate seconds relative to event end, resource roles and counts only. Remove temporary source after verification."
+}

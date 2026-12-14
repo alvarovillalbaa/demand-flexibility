@@ -1,0 +1,28 @@
+{
+  "version": "en05/causal-ev-shift/1.0.0",
+  "question": "How much evening peak reduction can chronological charging rules recover without observing the rest of the measured day?",
+  "registration": "Use the known archive and exact earlier oracle as an exploratory benchmark. Freeze all new policies before evaluating their schedules. Keep all 366 days and the original source dispositions.",
+  "parent_files_sha256": {
+    "protocol.json": "bb6fc55c3dd34aa5eb4c07f6b7fcdd360183ba3871ae8614e3a4bfbaee0b36ca",
+    "freeze.json": "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d",
+    "source-binding.json": "50be7ed7fafd26cb494276b5c8791cd023f4645376d12551b7b346d6e89bca1e",
+    "source.py": "10449751aabcecfe674561ef472fa93e6124e908e94e9d253b96409c76b5aa00",
+    "scheduling.py": "10a800a2d867db3a752182bfdb3961110ff5b85cb69e463775241e0e0664b30e",
+    "verify_ev.py": "c190866f9cf936c9c119a378e3aa7bef6004dd721d0abd79f15c708940d876ce",
+    "results/study.json": "a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1",
+    "results/audit.json": "2bc61ab88731608fed76bfb79f30aeecc77d0bd8dc110a5f1753ebfa9fbce08a"
+  },
+  "parent_owner_receipt_sha256": "c856162ef2995b939dd8de3cb3ae82b4eee5d08aca9151173a4798e46852223d",
+  "extension_hours": 2,
+  "arms": ["flat", "clock", "lagged_background", "previous_complete_day"],
+  "information": "Reveal each original start, modeled exclusive deadline, energy and hourly rate cap together at the modeled release. The session card is supplied exogenously by retrospective segmentation. No unreleased session, original EV charge shape, target-day quality mask or later realized background is supplied to a policy. A decision at index h can use background and its simulated gross load at strictly earlier indices only. The same-clock profile comes from the latest prior complete admitted-meter day, including no-charge and boundary-censored days. Use the last observed hour as the profile fallback when no previous complete day exists. Day zero has no prehistory.",
+  "policies": {
+    "flat": "Spread the entire energy evenly across the declared connected window.",
+    "clock": "Uniformly spread as much of the known energy as possible outside event hours, then spread the residual evenly inside event hours.",
+    "lagged_background": "At each decision hold the previously observed hourly background constant as the forecast for all remaining hours.",
+    "previous_complete_day": "At each decision use the same hour of the latest earlier complete day as the background forecast for all remaining hours."
+  },
+  "receding_objective": "For the active session only, minimize the predicted evening peak first and full-day peak second. Realized simulated peaks up to the previous hour are fixed floors. Outside the session the forecast includes only the background. Allocate the remaining session energy at the earliest hours within the resulting caps. Commit only the first hour, then observe the actual background. Preserve exact planned caps for verification.",
+  "scoring": "Compare with measured charging and the pinned perfect-foresight evening optimum on identical slots. Require exact session energy, nonnegative power, per-session maximum, zero charging outside all windows, and a feasible remaining energy obligation after each hour. Record event, day and post-event peaks, shifted energy, signed post-event energy change, oracle regret, and paired counts on days with an oracle event improvement.",
+  "limits": "The underlying cumulative kWh are measured. Charging windows, accepted charge cards, ideal hourly actuation and availability of completed background estimates are modeled. The benchmark is conditional on complete days and exact declared service. Connection timestamps, real-time meter latency, driver response, energy savings and observed treatment effects require separate evidence."
+}
