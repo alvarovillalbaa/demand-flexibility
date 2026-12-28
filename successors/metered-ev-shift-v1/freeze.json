@@ -1,0 +1,15 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "2b2140a2a64f01b1299e599f38bd59737eba113b7ce2665d3dbaaf6423ac333e",
+    "protocol.json": "bb6fc55c3dd34aa5eb4c07f6b7fcdd360183ba3871ae8614e3a4bfbaee0b36ca",
+    "run.py": "8fb9e515c02b915ee0849bf39e5cfe680e96808ecfe2c2e560609f024ca791bd",
+    "scheduling.py": "10a800a2d867db3a752182bfdb3961110ff5b85cb69e463775241e0e0664b30e",
+    "source-binding.json": "50be7ed7fafd26cb494276b5c8791cd023f4645376d12551b7b346d6e89bca1e",
+    "source.py": "10449751aabcecfe674561ef472fa93e6124e908e94e9d253b96409c76b5aa00",
+    "tests/test_shifting.py": "c60dd9bdcea618c930ebffd93c56d2020e2b5ebf00941d03e06b4291f4340b64",
+    "verify_ev.py": "c190866f9cf936c9c119a378e3aa7bef6004dd721d0abd79f15c708940d876ce"
+  },
+  "recorded_at": "2026-11-25T04:43:51.595165+00:00",
+  "version": "en05/metered-ev-shift/1.0.0"
+}

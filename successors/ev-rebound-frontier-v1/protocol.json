@@ -1,0 +1,12 @@
+{
+  "version": "en05/ev-rebound-frontier/1.0.0",
+  "question": "On the accepted 2016 metered EV cohort, when does attaining the minimum evening peak require a higher later peak, if the daily peak cannot increase and all charging service is preserved?",
+  "parent": "en05/metered-ev-shift/1.0.0",
+  "parent_freeze_sha256": "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d",
+  "parent_study_sha256": "a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1",
+  "design": "Reuse the parent calendar, quality and boundary dispositions, EV energy, inferred disjoint sessions, rates, UTC event, and 0, 2 and 6 hour added availability. Freeze this successor before computing its outcomes. The parent's evening and daily peak results are already known.",
+  "bounds": "For each day cap all hours at the observed day peak. Also cap event hours at E and post-event hours at R. Scan the complete feasible region with E from the background event peak to the observed event peak and R from the background post-event peak to the observed day peak. The observed post-event peak is a partition boundary.",
+  "proof": "Each session is feasible exactly when its sum of clipped per-hour headroom is at least its original energy. Across each rectangular cell the inequalities are affine. Clip the cell by every session inequality using exact rationals. The resulting closed convex cells include degenerate feasible points and segments. Recheck each vertex against original headroom and find both lexicographic optima independently with the inherited scalar cap inversion.",
+  "objectives": "Minimize E and then R with the day cap alone, and repeat with R at most the observed post-event peak. Compare both minima with parent evening schedules. Retain equality-attaining hourly schedules preserving each original session's AC kWh. At selected caps, keep available baseline charging first and then assign remaining energy to earliest eligible hours.",
+  "scope": "Hindsight analysis on one pseudonymous household with counterfactual availability and inferred rates on nominal hourly buckets. Post-event energy and post-event peak are distinct, and whole-day peaks in the witnesses are capped. Measured EV input is AC energy at the meter; the study does not measure connection state, physical actuation, battery-side service or deployment outcomes."
+}

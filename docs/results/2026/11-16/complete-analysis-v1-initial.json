@@ -1,0 +1,18 @@
+{
+  "checks_before_review_gap": {
+    "corrected_mutations_retained": 5,
+    "intact_H1_exactly_equivalent": true,
+    "legacy_false_positive_reproductions": 3,
+    "maximum_normalized_decimal_residual": 2.32e-14,
+    "original_receipt_compared_without_writing": true,
+    "original_tests": 21,
+    "original_verifier_decimal_asset_intervals": 774144,
+    "original_verifier_scheduled_rows": 1920,
+    "successor_tests": 12
+  },
+  "known_gap": "Reference power/service consistency was checked only fornominal. A contradictory nonnominal no-intervention service flag still yielded target_mettrue. See successor results/review-gap.json.",
+  "original_freezes_source_outcomes_changed": false,
+  "schema_version": "en05-complete-analysis/1.0.0",
+  "status": "first exploratory implementation; known independent-review gap, not final acceptance",
+  "successor_freeze_sha256": "39cbab4f6865924ed8541a9cfef2bcb066536cebdfd30389a068b21b304784dd"
+}

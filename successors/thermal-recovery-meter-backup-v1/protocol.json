@@ -1,0 +1,8 @@
+{
+  "study": "en05/thermal-recovery-meter-backup/1.0.0",
+  "meter_receipt_sha256": "91f36d841502c0fd160c9f67b262c16242cf54f36a14053273ab54b9de0ae62a",
+  "meter_halfwidth_W": ["50", "100"],
+  "registered_cap_labels": ["1/40", "1/10", "1/4", "full_plant"],
+  "stock_read_cap": 24,
+  "scope": "Exact bounded-error readback for every hourly update, including terminal stock. A backup can be requested on an ambiguous power report and is available before the next decision or terminal readback."
+}

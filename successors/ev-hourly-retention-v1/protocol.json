@@ -1,0 +1,15 @@
+{
+  "study": "en05/ev-hourly-retention/1.0.0",
+  "fixed_retention_receipt_sha256": "ccd5195c867546a9a9c53ee69d93c7a48a55c986b207611d3fb29d97e5a6542c",
+  "bands": {
+    "fixed_reference": ["3/4", "3/4"],
+    "bounded_hourly": ["5/8", "7/8"],
+    "full_hourly": ["0", "1"]
+  },
+  "primary": "Exact difference of alternative minus recorded closing thermal proxy on each complete day, maximized over a shared retention sequence allowed to vary independently per hour. Keep gross and signed net power separate. Reset the comparison at each archived data gap, with the same unknown opening for the alternative and recorded histories.",
+  "policies": "Reevaluate all three frozen policies. Add one day-by-day repair under bounded_hourly. Use the original partial winners as the only allowed directions and their original fractions as ceilings. Maximize the admissible fraction on the inherited lattice given the earlier repaired state; keep any immediate successor's positive closing proof. No global optimum is claimed.",
+  "radius": {"center": "3/4", "divisions": 10000, "maximum_steps": 2500, "policy": "repaired_partial"},
+  "radius_estimand": "Enclose the largest symmetric retention radius that preserves daily closing on every complete day and both power boundaries for the fixed-retention repair. Test exact rational radii on the declared grid. Keep a positive closing witness at the first failing radius, or record that the allowed domain ceiling passes.",
+  "peak_scope": "Count days for which same-hour domination proves peak nonincrease. A positive state difference by itself will never be labeled a peak increase.",
+  "limits": "One measured cohort and the published square-load proxy. This asks about closing thermal memory and a sufficient condition for peak nonincrease. It does not infer actual transformer temperature, an empirically plausible range of retention, operation approval, or new load flexibility outside the archived directions."
+}

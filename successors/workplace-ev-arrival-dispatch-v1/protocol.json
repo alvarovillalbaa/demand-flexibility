@@ -1,0 +1,10 @@
+{
+  "study": "en05/workplace-ev-arrival-dispatch/1.0.0",
+  "parent_receipt_sha256": "c4d309c94c66ddec8bfae1a7b3903b0c3ad7df66511c40210cd7adb96fa14d00",
+  "deadline_advances_s": [0, 900],
+  "headroom_placements": ["symmetric_reference", "before_only", "after_only", "both_sides"],
+  "policies": ["eager_earliest_deadline", "event_aware_replan"],
+  "reference": "Use the maximum of each strictly earlier admitted day’s minimum whole-watt uniform EV cap for the same site and session rate. Withhold each site’s first admitted day from scoring. Fit from original windows. Use the reference as the physical event cap and the two exterior caps, except for a 25 percent increment rounded up in the assigned exterior periods.",
+  "scope": "Reuse the 414 admitted site-days and original energy obligations. Replay arrivals chronologically. Reveal exact energy and the modeled deadline only at arrival. Compare immediate deadline-priority charging and exact residual-flow event-aware replanning under the same limits. A separate full-roster optimum diagnoses feasibility. Keep missed service, conditional peaks, and completion deficits. This is retrospective time-ordered evaluation with assumed session information and ideal controls.",
+  "privacy": "Only aggregate metrics and counts are retained. Input files, site labels, session data and dispatch traces remain temporary and are removed after isolated audit."
+}

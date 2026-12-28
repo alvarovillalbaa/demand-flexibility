@@ -1,0 +1,9 @@
+{
+  "audit_freeze_sha256": "00bcc291f5453653987dbeb86248a35d17b3731e3e38449f0bd209c03ff3e0dc",
+  "independent_archival_rows": 3395,
+  "initial_event_terminal_bounds": 4776,
+  "original_study_sha256": "5bf3e151b4390d3a6b53c9faae73a9536198dbaade82b57e5a768fe7fe898d11",
+  "positive_growth_roots": 94,
+  "status": "PASS",
+  "trace_ledgers": 1194
+}

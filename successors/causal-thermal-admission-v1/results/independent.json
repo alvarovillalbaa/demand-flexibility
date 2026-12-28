@@ -1,0 +1,3742 @@
+{
+  "all_primary_decisions_resolved": true,
+  "arithmetic_reconstruction_pass": true,
+  "case_reports": [
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 191
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 191
+            }
+          }
+        }
+      },
+      "query_count": 1,
+      "status": "full_cap_infeasible"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 191
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 191
+            }
+          }
+        }
+      },
+      "query_count": 1,
+      "status": "full_cap_infeasible"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "no_next": 72,
+              "pass": 120
+            },
+            "outer": {
+              "no_next": 72,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "no_next": 72,
+              "pass": 120
+            },
+            "outer": {
+              "no_next": 72,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "no_next": 72,
+              "pass": 120
+            },
+            "outer": {
+              "no_next": 72,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "no_next": 72,
+              "pass": 120
+            },
+            "outer": {
+              "no_next": 72,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 191
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 191
+            }
+          }
+        }
+      },
+      "query_count": 1,
+      "status": "full_cap_infeasible"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 191
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 191
+            }
+          }
+        }
+      },
+      "query_count": 1,
+      "status": "full_cap_infeasible"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 71,
+              "pass": 120
+            }
+          }
+        }
+      },
+      "query_count": 19,
+      "status": "certified_bracket"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 192
+            },
+            "outer": {
+              "not_required": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "not_required": 184,
+              "pass": 8
+            },
+            "outer": {
+              "not_required": 184,
+              "pass": 8
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 191
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 191
+            }
+          }
+        }
+      },
+      "query_count": 1,
+      "status": "full_cap_infeasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_infeasible",
+          "width_gate_counts": {
+            "inner": {
+              "fail": 1,
+              "no_next": 191
+            },
+            "outer": {
+              "fail": 1,
+              "no_next": 191
+            }
+          }
+        }
+      },
+      "query_count": 1,
+      "status": "full_cap_infeasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "certified_feasible",
+          "width_gate_counts": {
+            "inner": {
+              "pass": 192
+            },
+            "outer": {
+              "pass": 192
+            }
+          }
+        }
+      },
+      "query_count": 2,
+      "status": "standby_feasible"
+    }
+  ],
+  "certificate_comparison_tolerance": "0",
+  "checker_sha256": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+  "comparison_count": 417228,
+  "cross_mode_descriptors": [
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-mild-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.0199",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-mild-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.02",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-mild-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.05",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-mild-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": null,
+          "cap_upper_kw": null,
+          "status": "full_cap_infeasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-mild-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.0199",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": null,
+          "cap_upper_kw": null,
+          "status": "full_cap_infeasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-mild-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.02",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "0.304907989501953125",
+          "cap_upper_kw": "0.30500701904296875",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-mild-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.05",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "0.304907989501953125",
+          "cap_upper_kw": "0.30500701904296875",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.274604949951171875",
+          "cap_upper_kw": "0.2747039794921875",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-mild-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.0199",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.02",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.05",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "0.874822998046875",
+          "cap_upper_kw": "0.874922027587890625",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": null,
+          "cap_upper_kw": null,
+          "status": "full_cap_infeasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.0199",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": null,
+          "cap_upper_kw": null,
+          "status": "full_cap_infeasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.02",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "1.07367431640625",
+          "cap_upper_kw": "1.073773345947265625",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.05",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": "1.07367431640625",
+          "cap_upper_kw": "1.073773345947265625",
+          "status": "certified_bracket"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        },
+        "observe_current": {
+          "cap_lower_kw": "1.037726593017578125",
+          "cap_upper_kw": "1.03782562255859375",
+          "status": "certified_bracket"
+        }
+      },
+      "parent_case_id": "heating-cold-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.0199",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.02",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.05",
+      "nominal_mode_math_equality": "verified",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-nominal",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": null,
+          "cap_upper_kw": null,
+          "status": "full_cap_infeasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.0199",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": null,
+          "cap_upper_kw": null,
+          "status": "full_cap_infeasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.02",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-box",
+      "status": "verified_descriptor"
+    },
+    {
+      "commitment_index_ranges": {
+        "commit_all_heat": [
+          [
+            0,
+            192
+          ]
+        ],
+        "commit_event_heat": [
+          [
+            72,
+            80
+          ]
+        ],
+        "observe_current": []
+      },
+      "epsilon_c": "0.05",
+      "outcomes": {
+        "commit_all_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "commit_event_heat": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        },
+        "observe_current": {
+          "cap_lower_kw": ".02",
+          "cap_upper_kw": ".02",
+          "status": "standby_feasible"
+        }
+      },
+      "parent_case_id": "heating-warm-box",
+      "status": "verified_descriptor"
+    }
+  ],
+  "diagnostic_metadata_method": "separate exact-rational replay at declared exponential bounds and directed100 rounding; does not replace the Taylor130 scientific enclosure proof",
+  "errors": [],
+  "limits": [
+    "State is observed before selection; commitment hides current forcing, not past-state information.",
+    "All72 variants concern one hypothetical physical control; they are not additive offers or independent units.",
+    "Nonzero checkpoint epsilon is an explicit new service variant, not a correction to the exact parent target.",
+    "Common-useful-heat obstruction is not a general fixed-electrical-power impossibility theorem: post-observation HP/backup allocation was excluded.",
+    "No finite commands, energy/delivery results, empirical availability or operating authority are established."
+  ],
+  "method": "independent rational positive Taylor60 with geometric tail, directed Decimal130, no primary/parent imports",
+  "parent_parity_reports": [
+    {
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "nested"
+        }
+      },
+      "parent_case_id": "heating-mild-nominal",
+      "status": "matched_and_nested"
+    },
+    {
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "nested"
+        }
+      },
+      "parent_case_id": "heating-mild-box",
+      "status": "matched_and_nested"
+    },
+    {
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "nested"
+        }
+      },
+      "parent_case_id": "heating-cold-nominal",
+      "status": "matched_and_nested"
+    },
+    {
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "lower_kernel": {
+          "layers": 193,
+          "status": "nested"
+        }
+      },
+      "parent_case_id": "heating-cold-box",
+      "status": "matched_and_nested"
+    },
+    {
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "nested"
+        }
+      },
+      "parent_case_id": "heating-warm-nominal",
+      "status": "matched_and_nested"
+    },
+    {
+      "kernels": {
+        "baseline_kernel": {
+          "layers": 193,
+          "status": "nested"
+        },
+        "capped_kernel": {
+          "layers": 193,
+          "status": "nested"
+        }
+      },
+      "parent_case_id": "heating-warm-box",
+      "status": "matched_and_nested"
+    }
+  ],
+  "raw_input_sha256": {
+    "freeze": "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+    "source_contract": "92fcae987e0fef64493245c6a7d01534b3c8638a0c58ccbb4ff1392325b96ed4",
+    "study": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432"
+  },
+  "retained_case_reports": 72,
+  "scheduled_cases": 72,
+  "schema": "en05-causal-thermal-independent/1.0.0",
+  "sharp_checkpoint_spread": {
+    "blocked_main_epsilons": [
+      "0",
+      "0.0199"
+    ],
+    "condition": "2*epsilon >= beta*0.8",
+    "forcing_width_kw": "0.8",
+    "required_symmetric_terminal_halfwidth_c": [
+      "0.01990033250166389285218804563992688445584183749232506623224250941370454566250940996356893844123237801407333254118055103222330330662",
+      "0.01990033250166389285218804563992688445584183749232506623224250941370454566250940996356893844123237801407333254118055103222330330859"
+    ],
+    "scope": "commit_all_heat at final uncertain quarter; necessary only, not global sufficiency"
+  },
+  "status": "passed",
+  "study_id": "EN05-causal-thermal-admission-v1"
+}

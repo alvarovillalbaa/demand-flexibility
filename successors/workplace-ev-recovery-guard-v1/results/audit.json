@@ -1,0 +1,10 @@
+{
+  "audited_fixed_policy_day_ledgers": 38208,
+  "independent_guard_cap_checks": 110720,
+  "independent_oracle_checks": 6368,
+  "scored_site_days": 398,
+  "selected_policy_prefix_checks": 9408,
+  "status": "PASS",
+  "study_sha256": "e8a9c046943fc274fac9b0a6868e894654dcea98b4d267d8c4e638194ed6b752",
+  "walk_forward_selections": 6368
+}

@@ -1,0 +1,19 @@
+{
+  "study": "en05/ev-thermal-carry/1.0.0",
+  "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+  "squared_load_receipt_sha256": "2747c4a395b41b640aa9fbcc17b962bb7a10e53eb9e85eeff5e07d346643339a",
+  "question": "Do the isolated repeated-day nonincrease certificates survive thermal carry in the observed chronology?",
+  "registration": "The archived schedules and periodic model results are known. The source calendar and contiguous run lengths can be inspected as design inputs. Freeze the initial state, retention anchors, fallback and scoring before computing chronological states.",
+  "additional_availability_h": 2,
+  "retention_per_hour": ["0", "1/4", "1/2", "3/4", "9/10", "99/100", "1"],
+  "reporting_scale_per_kW2": 1000000000000000000,
+  "chronology": "Keep all 366 UTC day roles. Propagate through every consecutive complete 24-hour meter day, including days without charging and complete days with boundary-censored sessions. Break before any unavailable day. Restart each run from an unknown common initial state between zero and the maximum squared hourly power anywhere in that run across the recorded and both alternative paths, separately at each boundary. Do not infer state through a gap.",
+  "policies": {
+    "post_guarded": "Use the archived post-guarded allocation on each of the 73 analyzed days. Keep recorded demand on other complete days.",
+    "periodic_certified": "Use the archived selected joint periodic certificate, including the accepted residual witness. Use the original recorded charging on every other day. An observed fallback gives up any event reduction from the post-guarded schedule for that date."
+  },
+  "thermal": "For q=P^2 and hourly retention a update state to a*state+(1-a)*q. Evaluate gross and signed net grid kW separately with PV held fixed. Daily peak includes the opening state and all 24 hourly endpoints. At a=1 the chronological state stays at its initial value, distinct from the isolated periodic limit.",
+  "certificate": "At each fixed retention, expand every endpoint as an affine function of the common initial state for the run. Take exact extrema of alternative-minus-recorded daily peak over the initial-state interval using both upper envelopes. Report equal, nonincrease, increase for some initial states, or increase for all initial states. Store outward-rounded extrema in the stated grid, and retain a bracket at the cold-start diagnostic. Verify the envelopes and quantities with an independent forward scan.",
+  "primary": "At a=3/4 and a=9/10 compare day-level increases under both frozen policies and boundaries. Report the maximum increase over the initial-state interval, the number of affected original analyzed days, and increases on dates with no local schedule change. Retain every fixed-retention result.",
+  "limits": "Sensitivity for selected retention anchors and a continuous common opening interval on complete runs of one household. No between-anchor claim, unknown meter-gap arrivals, measured connection, transformer temperature, true feeder current, ambient, other customers or field operation."
+}

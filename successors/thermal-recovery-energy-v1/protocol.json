@@ -1,0 +1,13 @@
+{
+  "study": "en05/thermal-recovery-energy/1.0.0",
+  "recovery_receipt_sha256": "60331770bf6c9c8d6684fff274ecf0ce102aef4e28d9f5a28e5adbd6db1769d7",
+  "recovery_export_manifest_sha256": "6ad4af35c0c9f214aa1a096526e654c7d5307082b9e3bb0ef3b3d99b62e3e27a",
+  "hours_after_event": 24,
+  "peak_factors": ["1", "5/4", "3/2"],
+  "target_energy_width_kWh": "1/10000",
+  "maximum_on_off_splits": 256,
+  "primary": "At each registered peak, bound the least 24-hour recovery electricity for the three archived offers. Preserve the treatment prefix, exact useful heat, original thermal losses and equipment, baseline inventory at hour 44, and baseline commands after hour 44.",
+  "controls": "Use the archived exact absolute minimum peak as the common reference for each scenario. Retain its feasible schedule as the initial upper witness at all three caps. Report signed energy relative to the archived baseline and whether its sign is resolved.",
+  "certificate": "Use the lower convex envelope of hourly electrical cost in thermal store increments as the relaxation. Compute exact relaxed energy for each branch by convex piecewise-linear inventory propagation. Branch on an undecided hour with the largest auxiliary-cost gap; a binary partition covers the off and heating modes. Score actual electrical cost on every feasible trajectory and replay the best trajectory under the original plant.",
+  "scope": "Three authored heating scenarios, hourly continuous modulation, the original on/off auxiliary cost, known weather and exact baseline inventory target. No new field observations, forecasting or cycling constraints."
+}

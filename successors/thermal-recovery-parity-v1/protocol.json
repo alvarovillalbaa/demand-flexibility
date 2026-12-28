@@ -1,0 +1,11 @@
+{
+  "study": "en05/thermal-recovery-parity/1.0.0",
+  "energy_receipt_sha256": "dbc6fdfc2fbd38d1bc3fcf39f1b7266ad210ee3bbab9da93540ca7395576e83e",
+  "target_peak_width_kW": "1/1000",
+  "maximum_queries_per_case": 20,
+  "maximum_on_off_splits": 1024,
+  "primary": "For each archived heating case, enclose the smallest recovery peak cap at which 24-hour recovery uses no more electricity than the paired baseline. Preserve heat service, the original event, the baseline terminal inventory, and the original on and off auxiliary costs.",
+  "accounting": "Also derive the minimum cap that keeps full 48-hour electricity at or below baseline. The treatment prefix is fixed and the commands after inventory recovery match baseline. Report both energy differences at the exact minimum physical peak.",
+  "method": "Start from audited parent peaks and witnesses. Bisect the widest unclassified cap gap. At fixed cap accept a full feasible trajectory meeting the energy budget or exclude it by a complete on and off lower-bound cover. Save unresolved queries and independently check the final endpoints and full plant trajectories.",
+  "scope": "Conditional inverse calculation on three authored cases with hourly modulation and known weather. Real equipment cycling, forecast error and field transfer require separate evidence."
+}

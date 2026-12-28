@@ -1,0 +1,1676 @@
+[
+  {
+    "source": "docs/results/2026/11-17/causal-offer-selected-cap-review.json",
+    "original_sha256": "567009f605a75dec187562cfb01365aece63f606e839d638f156d683f0f446a0",
+    "content": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B -",
+      "exit_code": 1,
+      "finding": "heat_window recomputes a selected kernel at its own event_cap_kw but does not yet bind that selected role to the minimum-cap analysis cap_upper/status. A complete valid baseline13 kernel can replace capped_kernel while cap_upper still declares.02; reply explicitly reports13.",
+      "limits": "The authored fixture has one quarter outside the fixed event window. This proves admission of contradictory certificate metadata, not a violated physical event cap, unsafe actuator action, measured failure or source authentication bypass.",
+      "logs_truncated": false,
+      "recorded_at": "2026-11-17T04:59:27.538209+00:00",
+      "schema": "en05-causal-offer-selected-cap-review/1.0.0",
+      "scope": "Pre-freeze one-quarter authored data-only certificate-role consistency counterexample. No registered case or matrix solve; no physical cap violation is claimed.",
+      "source_path": "demand-flexibility/successors/causal-thermal-admission-v1/admission.py",
+      "source_sha256_after": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+      "source_sha256_before": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+      "started_at": "2026-11-17T04:59:27.494498+00:00",
+      "status": "PROBE_FAILED",
+      "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 13, in <module>\n  File \"{workspace}/demand-flexibility/successors/causal-thermal-admission-v1/admission.py\", line 400, in heat_window\n    selected = _selected_kernel(solution)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/demand-flexibility/successors/causal-thermal-admission-v1/admission.py\", line 350, in _selected_kernel\n    require(CAP_FLOOR <= lo <= hi <= CAP_FULL and numeric(capped[\"event_cap_kw\"]) == hi,\n  File \"{workspace}/demand-flexibility/successors/causal-thermal-admission-v1/admission.py\", line 38, in require\n    raise ValueError(message)\nValueError: selected cap differs from declared analysis upper cap\n",
+      "stdin_python": "from pathlib import Path\nfrom copy import deepcopy\nimport hashlib,importlib.util,json\np=Path('demand-flexibility/successors/causal-thermal-admission-v1/admission.py')\ns=importlib.util.spec_from_file_location('authored_cap_metadata_probe',p)\nm=importlib.util.module_from_spec(s);s.loader.exec_module(m)\ncard=deepcopy(m.FIXED_CARD);card['checkpoint_indices']=[1]\nforcing={'case_id':'authored-cap-role-review','rows':[{'index':0,'outdoor_c':'10','internal_kw':'1','outdoor_halfwidth_K':'0','internal_halfwidth_kw':'0'}]}\nsolution=m.minimum_cap(card,forcing,'observe_current','.02')\nobservation={'outdoor_c':'10','internal_kw':'1'}\nvalid=m.heat_window(solution,0,'20',observation)\nforged=deepcopy(solution);forged['capped_kernel']=deepcopy(forged['baseline_kernel'])\nreply=m.heat_window(forged,0,'20',observation)\nassert solution['cap_upper_kw']=='.02' and reply['status']=='admitted_window' and reply['event_cap_kw']=='13'\nprint(json.dumps({'core_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'card':card,'forcing':forcing,'mode':'observe_current','epsilon_c':'.02','query':{'index':0,'T':'20','observed_current':observation},'declared_analysis_status':forged['status'],'declared_cap_upper_kw':forged['cap_upper_kw'],'replacement':'capped_kernel=deepcopy(baseline_kernel); every other analysis field unchanged','original_window':valid,'forged_reply':reply,'unexpected_contradictory_metadata_admitted':True,'registered_source_case':False,'registered_matrix_read':False,'physical_cap_violation_demonstrated':False},sort_keys=True))\n",
+      "stdout": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-thermal-independent-authored-checks-first-command.json",
+    "original_sha256": "711e376b5f017fdda4b5e990b3141c2e20a3b5fcb16686fab8441682b63f9369",
+    "content": {
+      "checker_sha256": "38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be",
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "python3.12",
+        "-B",
+        "docs/results/2026/11-17/causal-thermal-independent-authored-checks.py",
+        "--expected-checker-sha256",
+        "38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be",
+        "--expected-core-sha256",
+        "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352"
+      ],
+      "core_sha256": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+      "cwd": "{workspace}/demand-flexibility",
+      "elapsed_s": 0.3646572500001639,
+      "exit_code": 0,
+      "harness_sha256": "967026ca95c549398249b3b0362f181340570715c8ed9a40af32c875132829df",
+      "registered_case_solves": 0,
+      "registered_matrix_loaded": false,
+      "schema": "en05-causal-thermal-authored-command/1.0.0",
+      "started_at_utc": "2026-11-17T05:02:39.749218+00:00",
+      "stderr": "",
+      "stdout": "{\"authored_analysis_count\": 37, \"checker_sha256\": \"38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be\", \"comparisons\": 7455, \"core_sha256\": \"4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352\", \"expected_tamper_refusals\": [{\"mutation\": \"hybrid-mask\", \"reason\": \"hybrid mask / witness order\"}, {\"mutation\": \"checkpoint-band\", \"reason\": \"explicit changed checkpoint service\"}], \"fixture_outcomes\": [{\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"event-bisection\", \"mode\": \"observe_current\", \"status\": \"certified_bracket\"}], \"harness_sha256\": \"967026ca95c549398249b3b0362f181340570715c8ed9a40af32c875132829df\", \"independent_checker_primary_imports\": false, \"registered_case_solves\": 0, \"registered_matrix_loaded\": false, \"registered_parent_data_loaded\": false, \"scope\": \"Authored short-horizon/cap-bisection API fixtures only; no physical/field or independent-confirmatory evidence.\", \"status\": \"PASS\"}\n"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-thermal-independent-development-v1.0.2.json",
+    "original_sha256": "e564be44ee49e51475f0ccc800e2d600bc51defaf5a5b250239114db0a44f3f7",
+    "content": {
+      "checker_sha256": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+      "core_sha256": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+      "earlier_exact_records_and_harnesses": {
+        "causal-thermal-independent-authored-checks-first-command.json": "711e376b5f017fdda4b5e990b3141c2e20a3b5fcb16686fab8441682b63f9369",
+        "causal-thermal-independent-authored-checks.py": "967026ca95c549398249b3b0362f181340570715c8ed9a40af32c875132829df",
+        "causal-thermal-independent-metadata-v1.0.1-first-command.json": "c48a9e607a410e5fb5191aeef199360cb6420619ca2ec96ce30e87c7fc310f27",
+        "causal-thermal-independent-metadata-v1.0.1.py": "504088956c0387102716c75596680ea056cfb4a67bc5163c98af6c271fdf8cda",
+        "causal-thermal-independent-typed-metadata-v1.0.2.py": "ac711c42d658f942dd576ffd284db523346001a2099bd4f46b2ef36ea187e83c"
+      },
+      "numerical_proof_method": "IndependentTaylor60/directed130; separate declared-E/direct-round100 replay validates compact diagnostics, not physical independence.",
+      "physical_validation": false,
+      "recorded_at_utc": "2026-11-17T05:13:22.934118+00:00",
+      "registered_case_solves": 0,
+      "registered_matrix_loaded": false,
+      "registered_parent_data_loaded": false,
+      "retained_history": {
+        "boolean_typing_note": "Static root concern, not claimed as an observed old false acceptance. Added exact JSON Boolean preservation and direct authored type regressions.",
+        "first_metadata_correction_checker_sha256": "4d5a97795c1401d82f8f1e4d3045cb77cf344d0e6afe797bb9facda5bb4384f2",
+        "initial_7455_check_pass_receipt": "causal-thermal-independent-authored-checks-first-command.json",
+        "initial_candidate_checker_sha256": "38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be",
+        "peer_observations": "Three JSON-decoupled compact diagnostic mutations accepted at38b; full scientific classification remained correct. Peer owns exact direct-observation receipt."
+      },
+      "runs": [
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.12",
+            "-B",
+            "successors/causal-thermal-admission-v1/independent_check.py",
+            "--self-test"
+          ],
+          "cwd": "{workspace}/demand-flexibility",
+          "elapsed_s": 0.049702584015903994,
+          "exit_code": 0,
+          "group": "self",
+          "runtime": "python3.12",
+          "started_at_utc": "2026-11-17T05:13:20.733083+00:00",
+          "stderr": "",
+          "stdout": "{\"Taylor_terms\": 60, \"authored_checks\": 27, \"precision\": 130, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"status\": \"PASS\"}\n",
+          "stdout_sha256": "7d3958be0062dda795cc4c0e6447414fc891d02c0b20d0aa4b159505c5e277e5"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.12",
+            "-B",
+            "docs/results/2026/11-17/causal-thermal-independent-metadata-v1.0.1.py",
+            "--expected-checker-sha256",
+            "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+            "--expected-core-sha256",
+            "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352"
+          ],
+          "cwd": "{workspace}/demand-flexibility",
+          "elapsed_s": 0.9296604999981355,
+          "exit_code": 0,
+          "group": "metadata",
+          "runtime": "python3.12",
+          "started_at_utc": "2026-11-17T05:13:20.783245+00:00",
+          "stderr": "",
+          "stdout": "{\"authored_analysis_count\": 37, \"checker_sha256\": \"4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e\", \"comparisons\": 7601, \"core_sha256\": \"4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352\", \"expected_tamper_refusals\": [{\"mutation\": \"hybrid-mask\", \"reason\": \"hybrid mask / witness order\"}, {\"mutation\": \"checkpoint-band\", \"reason\": \"explicit changed checkpoint service\"}], \"extra_clean_authored_analyses\": 2, \"fixture_outcomes\": [{\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"event-bisection\", \"mode\": \"observe_current\", \"status\": \"certified_bracket\"}], \"harness_sha256\": \"504088956c0387102716c75596680ea056cfb4a67bc5163c98af6c271fdf8cda\", \"independent_checker_primary_imports\": false, \"metadata_regression_comparisons\": 6489, \"metadata_tamper_refusals\": [{\"mutation\": \"first-block-index\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"first-block-committed\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"first-empty-index\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"intermediate-width-counts\", \"reason\": \"complete declared-precision query diagnostics\"}], \"original_harness_sha256\": \"967026ca95c549398249b3b0362f181340570715c8ed9a40af32c875132829df\", \"registered_case_solves\": 0, \"registered_matrix_loaded\": false, \"registered_parent_data_loaded\": false, \"scope\": \"Authored short-horizon/cap-bisection API fixtures only; no physical/field or independent-confirmatory evidence.\", \"status\": \"PASS\"}\n",
+          "stdout_sha256": "93c825c0f6ac769e69167745fcf70290c0337f5a2288be17053535d35ff8dcc2"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.12",
+            "-B",
+            "docs/results/2026/11-17/causal-thermal-independent-typed-metadata-v1.0.2.py",
+            "--expected-checker-sha256",
+            "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+            "--expected-core-sha256",
+            "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352"
+          ],
+          "cwd": "{workspace}/demand-flexibility",
+          "elapsed_s": 0.04768112499732524,
+          "exit_code": 0,
+          "group": "types",
+          "runtime": "python3.12",
+          "started_at_utc": "2026-11-17T05:13:21.712938+00:00",
+          "stderr": "",
+          "stdout": "{\"checker_sha256\": \"4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e\", \"comparisons\": 272, \"core_sha256\": \"4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352\", \"expected_refusals\": [{\"mutation\": \"committed-string\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"committed-integer\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"membership-integer\", \"reason\": \"exact outer initial membership\"}], \"harness_sha256\": \"ac711c42d658f942dd576ffd284db523346001a2099bd4f46b2ef36ea187e83c\", \"registered_case_solves\": 0, \"registered_matrix_loaded\": false, \"status\": \"PASS\"}\n",
+          "stdout_sha256": "34a62990445caf90c0d8e135b2747c49944d6b5b5aff426be1be2162edc6257b"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.11",
+            "-B",
+            "successors/causal-thermal-admission-v1/independent_check.py",
+            "--self-test"
+          ],
+          "cwd": "{workspace}/demand-flexibility",
+          "elapsed_s": 0.07406483401427977,
+          "exit_code": 0,
+          "group": "self",
+          "runtime": "python3.11",
+          "started_at_utc": "2026-11-17T05:13:21.760648+00:00",
+          "stderr": "",
+          "stdout": "{\"Taylor_terms\": 60, \"authored_checks\": 27, \"precision\": 130, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"status\": \"PASS\"}\n",
+          "stdout_sha256": "7d3958be0062dda795cc4c0e6447414fc891d02c0b20d0aa4b159505c5e277e5"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.11",
+            "-B",
+            "docs/results/2026/11-17/causal-thermal-independent-metadata-v1.0.1.py",
+            "--expected-checker-sha256",
+            "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+            "--expected-core-sha256",
+            "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352"
+          ],
+          "cwd": "{workspace}/demand-flexibility",
+          "elapsed_s": 1.0538592080119997,
+          "exit_code": 0,
+          "group": "metadata",
+          "runtime": "python3.11",
+          "started_at_utc": "2026-11-17T05:13:21.834747+00:00",
+          "stderr": "",
+          "stdout": "{\"authored_analysis_count\": 37, \"checker_sha256\": \"4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e\", \"comparisons\": 7601, \"core_sha256\": \"4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352\", \"expected_tamper_refusals\": [{\"mutation\": \"hybrid-mask\", \"reason\": \"hybrid mask / witness order\"}, {\"mutation\": \"checkpoint-band\", \"reason\": \"explicit changed checkpoint service\"}], \"extra_clean_authored_analyses\": 2, \"fixture_outcomes\": [{\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"event-bisection\", \"mode\": \"observe_current\", \"status\": \"certified_bracket\"}], \"harness_sha256\": \"504088956c0387102716c75596680ea056cfb4a67bc5163c98af6c271fdf8cda\", \"independent_checker_primary_imports\": false, \"metadata_regression_comparisons\": 6489, \"metadata_tamper_refusals\": [{\"mutation\": \"first-block-index\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"first-block-committed\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"first-empty-index\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"intermediate-width-counts\", \"reason\": \"complete declared-precision query diagnostics\"}], \"original_harness_sha256\": \"967026ca95c549398249b3b0362f181340570715c8ed9a40af32c875132829df\", \"registered_case_solves\": 0, \"registered_matrix_loaded\": false, \"registered_parent_data_loaded\": false, \"scope\": \"Authored short-horizon/cap-bisection API fixtures only; no physical/field or independent-confirmatory evidence.\", \"status\": \"PASS\"}\n",
+          "stdout_sha256": "93c825c0f6ac769e69167745fcf70290c0337f5a2288be17053535d35ff8dcc2"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.11",
+            "-B",
+            "docs/results/2026/11-17/causal-thermal-independent-typed-metadata-v1.0.2.py",
+            "--expected-checker-sha256",
+            "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+            "--expected-core-sha256",
+            "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352"
+          ],
+          "cwd": "{workspace}/demand-flexibility",
+          "elapsed_s": 0.044108792004408315,
+          "exit_code": 0,
+          "group": "types",
+          "runtime": "python3.11",
+          "started_at_utc": "2026-11-17T05:13:22.888662+00:00",
+          "stderr": "",
+          "stdout": "{\"checker_sha256\": \"4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e\", \"comparisons\": 272, \"core_sha256\": \"4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352\", \"expected_refusals\": [{\"mutation\": \"committed-string\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"committed-integer\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"membership-integer\", \"reason\": \"exact outer initial membership\"}], \"harness_sha256\": \"ac711c42d658f942dd576ffd284db523346001a2099bd4f46b2ef36ea187e83c\", \"registered_case_solves\": 0, \"registered_matrix_loaded\": false, \"status\": \"PASS\"}\n",
+          "stdout_sha256": "34a62990445caf90c0d8e135b2747c49944d6b5b5aff426be1be2162edc6257b"
+        }
+      ],
+      "schema": "en05-causal-thermal-independent-development/1.0.2",
+      "status": "PASS",
+      "stdout_identical_across_runtimes": {
+        "metadata": true,
+        "self": true,
+        "types": true
+      }
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-thermal-independent-execution.json",
+    "original_sha256": "bb4cc0b10090bc4f316475b2f9bfa272a76cc950634465bf5e9e68e10156e2d8",
+    "content": {
+      "checker_source_sha256": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+      "compressed_study_sha256": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432",
+      "cross_mode_descriptor_count": 24,
+      "first_capture_and_development_records": {
+        "causal-thermal-independent-development-v1.0.2.json": {
+          "bytes": 20161,
+          "sha256": "e564be44ee49e51475f0ccc800e2d600bc51defaf5a5b250239114db0a44f3f7"
+        },
+        "causal-thermal-independent-first-command.json": {
+          "bytes": 1486,
+          "sha256": "63d9a8e71cf35bf1974fad3c5ecd37e51872977ab6506d4a4aa26ea714b2a1ee"
+        },
+        "causal-thermal-prefreeze-peer-review.json": {
+          "bytes": 9496,
+          "sha256": "a2d131ce2ad1f56933d033718c3a5bc71d048ed21598af229149dc48e2c84b53"
+        }
+      },
+      "independent_report": {
+        "bytes": 91602,
+        "path": "successors/causal-thermal-admission-v1/results/independent.json",
+        "sha256": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7"
+      },
+      "parent_parity_count": 6,
+      "readonly_checks": [
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.12",
+            "-B",
+            "independent_check.py",
+            "--check",
+            "--source-root",
+            "{workspace}/thermal-efficiency",
+            "--freeze-sha256",
+            "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+            "--study-sha256",
+            "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432"
+          ],
+          "cwd": "{workspace}/demand-flexibility/successors/causal-thermal-admission-v1",
+          "elapsed_s": 29.48582512498251,
+          "exit_code": 0,
+          "finished_at_utc": "2026-11-17T05:20:19.131701+00:00",
+          "first_report_unchanged": true,
+          "started_at_utc": "2026-11-17T05:19:49.645737+00:00",
+          "stderr": "",
+          "stdout_bytes": 91602,
+          "stdout_equals_first_report": true,
+          "stdout_sha256": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7"
+        },
+        {
+          "command": [
+            "PYTHONDONTWRITEBYTECODE=1",
+            "python3.11",
+            "-B",
+            "independent_check.py",
+            "--check",
+            "--source-root",
+            "{workspace}/thermal-efficiency",
+            "--freeze-sha256",
+            "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+            "--study-sha256",
+            "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432"
+          ],
+          "cwd": "{workspace}/demand-flexibility/successors/causal-thermal-admission-v1",
+          "elapsed_s": 34.39895500001148,
+          "exit_code": 0,
+          "finished_at_utc": "2026-11-17T05:20:53.530797+00:00",
+          "first_report_unchanged": true,
+          "started_at_utc": "2026-11-17T05:20:19.131886+00:00",
+          "stderr": "",
+          "stdout_bytes": 91602,
+          "stdout_equals_first_report": true,
+          "stdout_sha256": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7"
+        }
+      ],
+      "recorded_at_utc": "2026-11-17T05:20:53.531977+00:00",
+      "schema": "en05-causal-thermal-independent-execution/1.0.0",
+      "scope": {
+        "first_independent_capture_count": 1,
+        "frozen_source_edited": false,
+        "new_measurements": 0,
+        "physical_validation": false,
+        "primary_or_parent_model_imported_or_reexecuted": false,
+        "readonly_check_count": 2
+      },
+      "source_freeze_sha256": "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+      "status": "PASS",
+      "stdout_retention": "Both complete check outputs equal the retained independent report; that exact artifact is referenced rather than duplicated.",
+      "verification_summary": {
+        "all_primary_decisions_resolved": true,
+        "arithmetic_reconstruction_pass": true,
+        "comparison_count": 417228,
+        "errors": [],
+        "retained_case_reports": 72,
+        "scheduled_cases": 72,
+        "status": "passed"
+      }
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-thermal-independent-first-command.json",
+    "original_sha256": "63d9a8e71cf35bf1974fad3c5ecd37e51872977ab6506d4a4aa26ea714b2a1ee",
+    "content": {
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "python3.12",
+        "-B",
+        "independent_check.py",
+        "--capture",
+        "--source-root",
+        "{workspace}/thermal-efficiency",
+        "--freeze-sha256",
+        "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+        "--study-sha256",
+        "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432"
+      ],
+      "cwd": "{workspace}/demand-flexibility/successors/causal-thermal-admission-v1",
+      "elapsed_s": 29.96281833399553,
+      "exit_code": 0,
+      "finished_at_utc": "2026-11-17T05:17:58.693664+00:00",
+      "freeze_sha256": "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+      "mode": "first_capture",
+      "primary_or_parent_model_imported_or_reexecuted": false,
+      "report_bytes": 91602,
+      "report_path": "successors/causal-thermal-admission-v1/results/independent.json",
+      "report_sha256": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7",
+      "schema": "en05-causal-thermal-independent-command/1.0.0",
+      "started_at_utc": "2026-11-17T05:17:28.730671+00:00",
+      "stderr": "",
+      "stdout_bytes": 91602,
+      "stdout_equals_retained_report": true,
+      "stdout_retention": "Exact stdout retained in the independent report when equality is true; no duplicate report copy.",
+      "stdout_sha256": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7",
+      "study_sha256": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-thermal-independent-metadata-v1.0.1-first-command.json",
+    "original_sha256": "c48a9e607a410e5fb5191aeef199360cb6420619ca2ec96ce30e87c7fc310f27",
+    "content": {
+      "checker_sha256": "4d5a97795c1401d82f8f1e4d3045cb77cf344d0e6afe797bb9facda5bb4384f2",
+      "command": [
+        "PYTHONDONTWRITEBYTECODE=1",
+        "python3.12",
+        "-B",
+        "docs/results/2026/11-17/causal-thermal-independent-metadata-v1.0.1.py",
+        "--expected-checker-sha256",
+        "4d5a97795c1401d82f8f1e4d3045cb77cf344d0e6afe797bb9facda5bb4384f2",
+        "--expected-core-sha256",
+        "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352"
+      ],
+      "core_sha256": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+      "cwd": "{workspace}/demand-flexibility",
+      "elapsed_s": 0.9435025409911759,
+      "exit_code": 0,
+      "harness_sha256": "504088956c0387102716c75596680ea056cfb4a67bc5163c98af6c271fdf8cda",
+      "registered_case_solves": 0,
+      "registered_matrix_loaded": false,
+      "schema": "en05-causal-thermal-authored-command/1.0.1",
+      "started_at_utc": "2026-11-17T05:09:14.054510+00:00",
+      "stderr": "",
+      "stdout": "{\"authored_analysis_count\": 37, \"checker_sha256\": \"4d5a97795c1401d82f8f1e4d3045cb77cf344d0e6afe797bb9facda5bb4384f2\", \"comparisons\": 7593, \"core_sha256\": \"4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352\", \"expected_tamper_refusals\": [{\"mutation\": \"hybrid-mask\", \"reason\": \"hybrid mask / witness order\"}, {\"mutation\": \"checkpoint-band\", \"reason\": \"explicit changed checkpoint service\"}], \"extra_clean_authored_analyses\": 2, \"fixture_outcomes\": [{\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"nominal\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"observe_current\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_event_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"box\", \"mode\": \"commit_all_heat\", \"status\": \"standby_feasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"observe_current\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_event_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.0199\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.02\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0.05\", \"fixture\": \"hot-no-cooling\", \"mode\": \"commit_all_heat\", \"status\": \"full_cap_infeasible\"}, {\"epsilon_c\": \"0\", \"fixture\": \"event-bisection\", \"mode\": \"observe_current\", \"status\": \"certified_bracket\"}], \"harness_sha256\": \"504088956c0387102716c75596680ea056cfb4a67bc5163c98af6c271fdf8cda\", \"independent_checker_primary_imports\": false, \"metadata_regression_comparisons\": 6485, \"metadata_tamper_refusals\": [{\"mutation\": \"first-block-index\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"first-block-committed\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"first-empty-index\", \"reason\": \"complete declared-precision query diagnostics\"}, {\"mutation\": \"intermediate-width-counts\", \"reason\": \"complete declared-precision query diagnostics\"}], \"original_harness_sha256\": \"967026ca95c549398249b3b0362f181340570715c8ed9a40af32c875132829df\", \"registered_case_solves\": 0, \"registered_matrix_loaded\": false, \"registered_parent_data_loaded\": false, \"scope\": \"Authored short-horizon/cap-bisection API fixtures only; no physical/field or independent-confirmatory evidence.\", \"status\": \"PASS\"}\n"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/causal-thermal-prefreeze-peer-review.json",
+    "original_sha256": "a2d131ce2ad1f56933d033718c3a5bc71d048ed21598af229149dc48e2c84b53",
+    "content": {
+      "schema": "en05-causal-thermal-prefreeze-peer-review/1.0.0",
+      "recorded_at_utc": "2026-11-17T05:13:15Z",
+      "classification": "prospective authored software peer review before registered capture",
+      "status": "PASS_AFTER_CHECKER_CORRECTION",
+      "scope": "Read-only adversarial review of the independent checker and driver integration against the new admission core. Only this receipt was written by the reviewer during this task.",
+      "registered_matrix_read": false,
+      "registered_forcing_cases_evaluated": 0,
+      "registered_main_outputs_created": 0,
+      "scientific_source_edits_by_reviewer": 0,
+      "reviewed_sources": {
+        "stage": "demand-flexibility/successors/causal-thermal-admission-v1",
+        "primary_core_sha256": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+        "primary_tests_sha256": "97cf81612563516b44e388bf74922cdc4f3984553793d2bbc53e43aff6c9b2cb",
+        "initial_checker_sha256": "38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be",
+        "corrected_checker_sha256": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e"
+      },
+      "finding": {
+        "id": "compact-query-witness-not-bound-to-query-layers",
+        "component": "independent_check.py",
+        "defect_class": "checker diagnostic-integrity defect; no primary core equation defect established",
+        "description": "The original compact-query checks validated a reported local inequality and count denominator, but did not bind the reported first width obstruction or empty-layer index to the actual query layers. A compact query could contradict its retained full baseline kernel and still pass.",
+        "scientific_limit": "The observed mutation did not change the case's correct full-cap-infeasible classification. It invalidated the claimed independent validation of diagnostic provenance, not a demonstrated feasibility result.",
+        "resolution": "The checker owner added separate exact-rational reconstruction of declared precision-100 diagnostics at the declared exponential enclosure, complete compact-record equality, and baseline/final compact-to-full mirrors. This metadata path is separate from the independently bounded Taylor130 scientific enclosure proof. Exact Boolean normalization and type checks also reject integer/string witness aliases."
+      },
+      "authored_fixture": {
+        "card": "An independent in-memory copy of the fixed physical card values, with checkpoint_indices=[2]. No registered card/forcing matrix was loaded.",
+        "forcing": {
+          "case_id": "authored-peer-two-quarter",
+          "rows": [
+            {
+              "index": 0,
+              "outdoor_c": "10",
+              "internal_kw": "1",
+              "outdoor_halfwidth_K": "1",
+              "internal_halfwidth_kw": ".2"
+            },
+            {
+              "index": 1,
+              "outdoor_c": "10",
+              "internal_kw": "1",
+              "outdoor_halfwidth_K": "1",
+              "internal_halfwidth_kw": ".2"
+            }
+          ]
+        },
+        "mode": "commit_all_heat",
+        "epsilon_c": "0",
+        "analysis_call": "admission.minimum_cap(card, forcing, 'commit_all_heat', '0')",
+        "serialization_for_targeted_probe": "json.loads(json.dumps(analysis))",
+        "actual_outer_first_width_block_index": 1,
+        "actual_outer_first_empty_index": 1,
+        "mutations": [
+          {
+            "name": "first_block_index",
+            "path": "cap_tests[0].first_width_block_outer.index",
+            "from": 1,
+            "to": 0
+          },
+          {
+            "name": "first_block_commitment",
+            "path": "cap_tests[0].first_width_block_outer.committed",
+            "from": true,
+            "to": false
+          },
+          {
+            "name": "empty_index",
+            "path": "cap_tests[0].empty_witness.outer_first_empty_index",
+            "from": 1,
+            "to": 0
+          }
+        ]
+      },
+      "first_naive_probe": {
+        "checker_sha256": "38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be",
+        "serialization": "deepcopy of the in-memory analysis without JSON roundtrip",
+        "clean_analysis_accepted": true,
+        "observations": [
+          {
+            "mutation": "first_block_index",
+            "accepted": false,
+            "error": "AssertionError: hybrid mask / witness order"
+          },
+          {
+            "mutation": "first_block_commitment",
+            "accepted": false,
+            "error": "AssertionError: hybrid mask / witness order"
+          },
+          {
+            "mutation": "empty_index",
+            "accepted": false,
+            "error": "AssertionError: empty witness order"
+          }
+        ],
+        "interpretation": "This probe preserved shared dictionary aliases between compact metadata and the full kernel. Mutations also changed the full kernel, so rejection was correct and did not isolate the compact-record defect. No false acceptance is claimed for this first probe."
+      },
+      "direct_json_roundtrip_probe": {
+        "checker_sha256": "38b30dbe72671cc22d65204bcfc5cf8de3ca10d5f25a0f58f21be9f1f40672be",
+        "full_baseline_kernel_unchanged_by_mutations": true,
+        "source_sha256_verified_unchanged_before_and_after": true,
+        "observations": [
+          {
+            "mutation": "clean",
+            "accepted": true,
+            "comparisons": 81,
+            "status": "full_cap_infeasible"
+          },
+          {
+            "mutation": "first_block_index",
+            "accepted": true,
+            "comparisons": 81,
+            "status": "full_cap_infeasible"
+          },
+          {
+            "mutation": "first_block_commitment",
+            "accepted": true,
+            "comparisons": 81,
+            "status": "full_cap_infeasible"
+          },
+          {
+            "mutation": "empty_index",
+            "accepted": true,
+            "comparisons": 81,
+            "status": "full_cap_infeasible"
+          }
+        ],
+        "interpretation": "JSON serialization removes the in-memory aliases, matching captured-file semantics. These are directly observed compact-only false acceptances."
+      },
+      "corrected_targeted_probe": {
+        "checker_sha256": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+        "source_sha256_verified_unchanged_before_and_after": true,
+        "exit_code": 0,
+        "observations": [
+          {
+            "mutation": "clean",
+            "accepted": true,
+            "comparisons": 85,
+            "status": "full_cap_infeasible"
+          },
+          {
+            "mutation": "first_block_index",
+            "accepted": false,
+            "error": "AssertionError: complete declared-precision query diagnostics"
+          },
+          {
+            "mutation": "first_block_commitment",
+            "accepted": false,
+            "error": "AssertionError: complete declared-precision query diagnostics"
+          },
+          {
+            "mutation": "empty_index",
+            "accepted": false,
+            "error": "AssertionError: complete declared-precision query diagnostics"
+          }
+        ],
+        "extra_type_probes": [
+          {
+            "path": "cap_tests[0].first_width_block_outer.committed",
+            "value": 1,
+            "accepted": false,
+            "error": "AssertionError: complete declared-precision query diagnostics"
+          },
+          {
+            "path": "cap_tests[0].first_width_block_outer.committed",
+            "value": "true",
+            "accepted": false,
+            "error": "AssertionError: complete declared-precision query diagnostics"
+          },
+          {
+            "path": "cap_tests[0].first_width_block_outer.index",
+            "value": true,
+            "accepted": false,
+            "error": "AssertionError: complete declared-precision query diagnostics"
+          }
+        ]
+      },
+      "reproduction_recipe": {
+        "working_directory": "RESEARCH workspace root",
+        "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=demand-flexibility/successors/causal-thermal-admission-v1 {python312} -",
+        "procedure": [
+          "Verify the reviewed checker SHA before import. Import admission and load independent_check.py using importlib.util.spec_from_file_location; do not import any parent solver.",
+          "Create the two-quarter authored fixture above and a deepcopy of admission.FIXED_CARD with checkpoint_indices=[2].",
+          "Calculate the authored minimum-cap analysis. Use deepcopy directly for the naive probe; for the targeted probe first perform json.loads(json.dumps(analysis)).",
+          "For each mutation, deepcopy that base analysis and change only the indicated compact field. Leave the retained baseline kernel unchanged in the JSON-roundtripped probe.",
+          "Call checker.check_analysis(card, forcing, 'commit_all_heat', '0', mutated_analysis, checker.Audit(), admission.SOURCE_SHA256). Record return or exception.",
+          "Verify checker source SHA remains unchanged. The corrected-source command asserts clean acceptance and rejection of all three original mutations."
+        ]
+      },
+      "other_read_only_review": {
+        "interval_science": "Containment directions are sound: primary inward layers are subsets of independent Taylor130 inward layers; independent outward layers are subsets of primary outward layers. Classification uses exact membership with no infeasibility epsilon. Inner failure alone remains unresolved.",
+        "width_scope": "The common-heat gate uses the mode's own successor kernel and the directed beta bound. A local terminal-width obstruction is necessary only and is not presented as global sufficiency.",
+        "parent_parity": "Static integration review found same-cap baseline/lower/capped roles, all193 layers, parent80 inward subset new100 inward and new100 outward subset parent80 outward. Main context binds these comparisons to observe_current/epsilon0 and fixed parent identities. No registered parent kernel comparison was executed by this peer task.",
+        "denominators_and_failures": "Static integration review found all72 ordered alternatives, six parity rows, typed primary errors and unresolved outcomes retained. The driver keeps partial result objects on per-case error. No complete72-case run was executed in this review.",
+        "remaining_substantive_findings": []
+      },
+      "limits": [
+        "This is pre-freeze authored software review, not a registered experiment, empirical validation, physical service guarantee or operating authority.",
+        "The peer probes covered short authored cases. Actual72-case certificates and six parent parity comparisons remain for the coordinated post-freeze capture and independent verification.",
+        "No primary, parent, protocol, matrix, source contract, frozen output or driver file was edited by this reviewer during this task."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-core-authored-checks-v1.0.1.json",
+    "original_sha256": "a9aae30400dc9fd50203f6ef3ea081276c1f2513fd01a6377954524d20bf1b58",
+    "content": {
+      "schema": "en05-finite-thermal-core-authored-checks/1.0.1",
+      "recorded_at_utc": "2026-11-17T06:15:27.456534+00:00",
+      "status": "PASS_AUTHORED_TESTS",
+      "scope": "Versioned additional pre-freeze evidence for explicit forcing precision refusal; both21-test commands captured separately.",
+      "no_registered_execution": true,
+      "registered_source_cases_executed": 0,
+      "prior_receipt": {
+        "path": "docs/results/2026/11-17/finite-thermal-core-authored-checks.json",
+        "bytes": 9480,
+        "sha256": "b36561a20a4c7f276d7359d3d8653cc3b85d10b14c696c15c7b18ab20bab4dc1",
+        "preserved": true
+      },
+      "source": {
+        "core": {
+          "path": "successors/finite-thermal-policy-v1/execution.py",
+          "bytes": 32140,
+          "sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7"
+        },
+        "tests": {
+          "path": "successors/finite-thermal-policy-v1/tests/test_execution.py",
+          "bytes": 16282,
+          "sha256": "6d0fd89f073e85c8894d21f7117c0a3b298f8a2d9092f43bd0ba58be51462f7e"
+        },
+        "source_contract_sha256": "0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c"
+      },
+      "correction": {
+        "classification": "prospective pre-freeze input-domain correction; no prior registered experiment",
+        "finding": "Realized authored forcing could otherwise be rounded to100 digits for the plant while the exact rational audit retained the original value.",
+        "change": "At source-case intake require every registered-path corner and center forcing value to be exactly representable at control precision100. Refuse unsupported values before any heat selection; no silent change of physical forcing.",
+        "regression": "An authored committed case with internal gain1+1e-120 is explicitly refused before select_heat. The case's other semantic pins are coherent.",
+        "first_observed_old_execution_failure": false,
+        "reason": "This precision gap was found by static review; no old-source false execution is claimed.",
+        "scientific_version": "1.0.0 remains prospective and unfrozen at this checkpoint."
+      },
+      "commands": [
+        {
+          "working_directory": "{workspace}/demand-flexibility",
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/finite-thermal-policy-v1 {python312} -m unittest discover -s successors/finite-thermal-policy-v1/tests -v",
+          "exit_code": 0,
+          "finished_at": "2026-11-17T06:15:27.387072+00:00",
+          "runtime": "Python 3.12.14",
+          "started_at": "2026-11-17T06:15:27.229412+00:00",
+          "stderr": "test_authored_forcing_is_not_silently_rounded_before_plant (test_execution.ExecutionTests.test_authored_forcing_is_not_silently_rounded_before_plant) ... ok\ntest_causal_prefix_fork_and_plant_order (test_execution.ExecutionTests.test_causal_prefix_fork_and_plant_order) ... ok\ntest_commitment_rejects_actual_observation_and_uses_full_box (test_execution.ExecutionTests.test_commitment_rejects_actual_observation_and_uses_full_box) ... ok\ntest_complete_positive_band_is_strict_and_has_all_ledgers (test_execution.ExecutionTests.test_complete_positive_band_is_strict_and_has_all_ledgers) ... ok\ntest_eps0_outward_support_fallback_is_checkpoint_only (test_execution.ExecutionTests.test_eps0_outward_support_fallback_is_checkpoint_only) ... ok\ntest_exact_holding_and_excursion_audits_differ (test_execution.ExecutionTests.test_exact_holding_and_excursion_audits_differ) ... ok\ntest_exact_holding_preserves_state_and_zero_energy_change (test_execution.ExecutionTests.test_exact_holding_preserves_state_and_zero_energy_change) ... ok\ntest_failed_committed_plant_retains_postdecision_realization (test_execution.ExecutionTests.test_failed_committed_plant_retains_postdecision_realization) ... ok\ntest_nominal_committed_fallback_uses_known_singleton_box (test_execution.ExecutionTests.test_nominal_committed_fallback_uses_known_singleton_box) ... ok\ntest_observed_controls_may_change_after_current_revelation (test_execution.ExecutionTests.test_observed_controls_may_change_after_current_revelation) ... ok\ntest_off_priority_and_finite_midpoint (test_execution.ExecutionTests.test_off_priority_and_finite_midpoint) ... ok\ntest_partial_failure_keeps_successful_prefix (test_execution.ExecutionTests.test_partial_failure_keeps_successful_prefix) ... ok\ntest_point_energy_rounding_is_distinct_from_true_physical_interval (test_execution.ExecutionTests.test_point_energy_rounding_is_distinct_from_true_physical_interval) ... ok\ntest_positive_heat_never_uses_standby_auxiliary_branch (test_execution.ExecutionTests.test_positive_heat_never_uses_standby_auxiliary_branch) ... ok\ntest_private_context_is_independent_of_hostile_caller (test_execution.ExecutionTests.test_private_context_is_independent_of_hostile_caller) ... ok\ntest_raw_enclosure_is_carried_through_intermediate_checkpoint (test_execution.ExecutionTests.test_raw_enclosure_is_carried_through_intermediate_checkpoint) ... ok\ntest_source_and_domain_refusals (test_execution.ExecutionTests.test_source_and_domain_refusals) ... ok\ntest_source_case_and_selected_cap_roles_are_bound (test_execution.ExecutionTests.test_source_case_and_selected_cap_roles_are_bound) ... ok\ntest_source_negative_is_unavailable_without_execution (test_execution.ExecutionTests.test_source_negative_is_unavailable_without_execution) ... ok\ntest_true_thermal_ledgers_enclose_independent_high_precision_solution (test_execution.ExecutionTests.test_true_thermal_ledgers_enclose_independent_high_precision_solution) ... ok\ntest_zone_energy_interval_retains_initial_state_correlation (test_execution.ExecutionTests.test_zone_energy_interval_retains_initial_state_correlation) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 0.027s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "working_directory": "{workspace}/demand-flexibility",
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/finite-thermal-policy-v1 {bin}/python3.11 -m unittest discover -s successors/finite-thermal-policy-v1/tests -v",
+          "exit_code": 0,
+          "finished_at": "2026-11-17T06:15:27.456534+00:00",
+          "runtime": "Python 3.11.16",
+          "started_at": "2026-11-17T06:15:27.229412+00:00",
+          "stderr": "test_authored_forcing_is_not_silently_rounded_before_plant (test_execution.ExecutionTests.test_authored_forcing_is_not_silently_rounded_before_plant) ... ok\ntest_causal_prefix_fork_and_plant_order (test_execution.ExecutionTests.test_causal_prefix_fork_and_plant_order) ... ok\ntest_commitment_rejects_actual_observation_and_uses_full_box (test_execution.ExecutionTests.test_commitment_rejects_actual_observation_and_uses_full_box) ... ok\ntest_complete_positive_band_is_strict_and_has_all_ledgers (test_execution.ExecutionTests.test_complete_positive_band_is_strict_and_has_all_ledgers) ... ok\ntest_eps0_outward_support_fallback_is_checkpoint_only (test_execution.ExecutionTests.test_eps0_outward_support_fallback_is_checkpoint_only) ... ok\ntest_exact_holding_and_excursion_audits_differ (test_execution.ExecutionTests.test_exact_holding_and_excursion_audits_differ) ... ok\ntest_exact_holding_preserves_state_and_zero_energy_change (test_execution.ExecutionTests.test_exact_holding_preserves_state_and_zero_energy_change) ... ok\ntest_failed_committed_plant_retains_postdecision_realization (test_execution.ExecutionTests.test_failed_committed_plant_retains_postdecision_realization) ... ok\ntest_nominal_committed_fallback_uses_known_singleton_box (test_execution.ExecutionTests.test_nominal_committed_fallback_uses_known_singleton_box) ... ok\ntest_observed_controls_may_change_after_current_revelation (test_execution.ExecutionTests.test_observed_controls_may_change_after_current_revelation) ... ok\ntest_off_priority_and_finite_midpoint (test_execution.ExecutionTests.test_off_priority_and_finite_midpoint) ... ok\ntest_partial_failure_keeps_successful_prefix (test_execution.ExecutionTests.test_partial_failure_keeps_successful_prefix) ... ok\ntest_point_energy_rounding_is_distinct_from_true_physical_interval (test_execution.ExecutionTests.test_point_energy_rounding_is_distinct_from_true_physical_interval) ... ok\ntest_positive_heat_never_uses_standby_auxiliary_branch (test_execution.ExecutionTests.test_positive_heat_never_uses_standby_auxiliary_branch) ... ok\ntest_private_context_is_independent_of_hostile_caller (test_execution.ExecutionTests.test_private_context_is_independent_of_hostile_caller) ... ok\ntest_raw_enclosure_is_carried_through_intermediate_checkpoint (test_execution.ExecutionTests.test_raw_enclosure_is_carried_through_intermediate_checkpoint) ... ok\ntest_source_and_domain_refusals (test_execution.ExecutionTests.test_source_and_domain_refusals) ... ok\ntest_source_case_and_selected_cap_roles_are_bound (test_execution.ExecutionTests.test_source_case_and_selected_cap_roles_are_bound) ... ok\ntest_source_negative_is_unavailable_without_execution (test_execution.ExecutionTests.test_source_negative_is_unavailable_without_execution) ... ok\ntest_true_thermal_ledgers_enclose_independent_high_precision_solution (test_execution.ExecutionTests.test_true_thermal_ledgers_enclose_independent_high_precision_solution) ... ok\ntest_zone_energy_interval_retains_initial_state_correlation (test_execution.ExecutionTests.test_zone_energy_interval_retains_initial_state_correlation) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 0.026s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "checks": {
+        "core_ast": "PASS",
+        "tests_ast": "PASS",
+        "explicit_untracked_source_whitespace": "PASS"
+      },
+      "review": {
+        "conditional_math": "Whole carried-temperature windows use cold/low forcing for the lower heat bound and warm/high for the upper, with exact-rational exponential extrema and directed100 endpoints. Committed selection receives no actual forcing or path.",
+        "finite_command": "Nearest100 midpoint is clamped inside directed finite inward endpoints. Plant enforces exact power, backup and flow limits; every strictly positive heat pays the complete active auxiliary load.",
+        "zero_band": "Support fallback is restricted to an EPS0 checkpoint singleton under observed or known-singleton forcing. Its cumulative endpoint enclosure must remain within1e-40; strict service is sticky false. Raw state/enclosure is carried without resetting at the intermediate checkpoint.",
+        "ledgers": "Numerical point-ledger energy uses rounded100 states. Physical interval energy uses the exact analytic solution over cumulative endpoints; it need not contain a numerical point-ledger value in sub-ULP cases. The tiny-positive-heat regression preserves this distinction and auxiliary cost.",
+        "exact_point_audit": "Polynomial coefficients derive from actual emitted heat and realized rational forcing, not rounded displayed temperature. The audit gives exact identity or nonidentity without a lower bound on numerical error or hardware impossibility claim."
+      },
+      "remaining_scientific_scope": [
+        "The same off/midpoint policy is not an energy optimizer.",
+        "Four authored disturbance paths do not establish all-path finite execution or empirical availability.",
+        "Actual576 registered execution remains PENDING_STORAGE_RESERVE; no registered trace or energy outcome is present."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-core-authored-checks.json",
+    "original_sha256": "b36561a20a4c7f276d7359d3d8653cc3b85d10b14c696c15c7b18ab20bab4dc1",
+    "content": {
+      "schema": "en05-finite-thermal-core-authored-checks/1.0.0",
+      "recorded_at_utc": "2026-11-17T06:13:55Z",
+      "status": "PASS_AUTHORED_TESTS",
+      "scope": "First20 authored unit tests, prior to the precision-domain correction. No registered execution or parent solver import.",
+      "no_registered_execution": true,
+      "registered_source_cases_executed": 0,
+      "source": {
+        "core": {
+          "path": "successors/finite-thermal-policy-v1/execution.py",
+          "bytes": 31863,
+          "sha256": "e6d0a6a135af99ffa5222798aa8394d37ea8190f5ffa15d74af9dd4102c46ddd"
+        },
+        "tests": {
+          "path": "successors/finite-thermal-policy-v1/tests/test_execution.py",
+          "bytes": 15503,
+          "sha256": "68dc6c23f87ef7378ec76634da3b2cf0d0ec8be7b6dee2efe58d17dcb77649a4"
+        },
+        "source_contract_sha256": "0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c"
+      },
+      "commands": [
+        {
+          "working_directory": "{workspace}/demand-flexibility",
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/finite-thermal-policy-v1 {python312} -m unittest discover -s successors/finite-thermal-policy-v1/tests -v",
+          "runtime": "Python3.12.14",
+          "exit_code": 0,
+          "stdout": null,
+          "stderr": null,
+          "combined_output": "test_causal_prefix_fork_and_plant_order (test_execution.ExecutionTests.test_causal_prefix_fork_and_plant_order) ... ok\ntest_commitment_rejects_actual_observation_and_uses_full_box (test_execution.ExecutionTests.test_commitment_rejects_actual_observation_and_uses_full_box) ... ok\ntest_complete_positive_band_is_strict_and_has_all_ledgers (test_execution.ExecutionTests.test_complete_positive_band_is_strict_and_has_all_ledgers) ... ok\ntest_eps0_outward_support_fallback_is_checkpoint_only (test_execution.ExecutionTests.test_eps0_outward_support_fallback_is_checkpoint_only) ... ok\ntest_exact_holding_and_excursion_audits_differ (test_execution.ExecutionTests.test_exact_holding_and_excursion_audits_differ) ... ok\ntest_exact_holding_preserves_state_and_zero_energy_change (test_execution.ExecutionTests.test_exact_holding_preserves_state_and_zero_energy_change) ... ok\ntest_failed_committed_plant_retains_postdecision_realization (test_execution.ExecutionTests.test_failed_committed_plant_retains_postdecision_realization) ... ok\ntest_nominal_committed_fallback_uses_known_singleton_box (test_execution.ExecutionTests.test_nominal_committed_fallback_uses_known_singleton_box) ... ok\ntest_observed_controls_may_change_after_current_revelation (test_execution.ExecutionTests.test_observed_controls_may_change_after_current_revelation) ... ok\ntest_off_priority_and_finite_midpoint (test_execution.ExecutionTests.test_off_priority_and_finite_midpoint) ... ok\ntest_partial_failure_keeps_successful_prefix (test_execution.ExecutionTests.test_partial_failure_keeps_successful_prefix) ... ok\ntest_point_energy_rounding_is_distinct_from_true_physical_interval (test_execution.ExecutionTests.test_point_energy_rounding_is_distinct_from_true_physical_interval) ... ok\ntest_positive_heat_never_uses_standby_auxiliary_branch (test_execution.ExecutionTests.test_positive_heat_never_uses_standby_auxiliary_branch) ... ok\ntest_private_context_is_independent_of_hostile_caller (test_execution.ExecutionTests.test_private_context_is_independent_of_hostile_caller) ... ok\ntest_raw_enclosure_is_carried_through_intermediate_checkpoint (test_execution.ExecutionTests.test_raw_enclosure_is_carried_through_intermediate_checkpoint) ... ok\ntest_source_and_domain_refusals (test_execution.ExecutionTests.test_source_and_domain_refusals) ... ok\ntest_source_case_and_selected_cap_roles_are_bound (test_execution.ExecutionTests.test_source_case_and_selected_cap_roles_are_bound) ... ok\ntest_source_negative_is_unavailable_without_execution (test_execution.ExecutionTests.test_source_negative_is_unavailable_without_execution) ... ok\ntest_true_thermal_ledgers_enclose_independent_high_precision_solution (test_execution.ExecutionTests.test_true_thermal_ledgers_enclose_independent_high_precision_solution) ... ok\ntest_zone_energy_interval_retains_initial_state_correlation (test_execution.ExecutionTests.test_zone_energy_interval_retains_initial_state_correlation) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.028s\n\nOK\n",
+          "capture_boundary": "The first exec_command exposed combined output only; separated stdout/stderr are not claimed."
+        },
+        {
+          "working_directory": "{workspace}/demand-flexibility",
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/finite-thermal-policy-v1 {bin}/python3.11 -m unittest discover -s successors/finite-thermal-policy-v1/tests -v",
+          "runtime": "Python3.11",
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "test_causal_prefix_fork_and_plant_order (test_execution.ExecutionTests.test_causal_prefix_fork_and_plant_order) ... ok\ntest_commitment_rejects_actual_observation_and_uses_full_box (test_execution.ExecutionTests.test_commitment_rejects_actual_observation_and_uses_full_box) ... ok\ntest_complete_positive_band_is_strict_and_has_all_ledgers (test_execution.ExecutionTests.test_complete_positive_band_is_strict_and_has_all_ledgers) ... ok\ntest_eps0_outward_support_fallback_is_checkpoint_only (test_execution.ExecutionTests.test_eps0_outward_support_fallback_is_checkpoint_only) ... ok\ntest_exact_holding_and_excursion_audits_differ (test_execution.ExecutionTests.test_exact_holding_and_excursion_audits_differ) ... ok\ntest_exact_holding_preserves_state_and_zero_energy_change (test_execution.ExecutionTests.test_exact_holding_preserves_state_and_zero_energy_change) ... ok\ntest_failed_committed_plant_retains_postdecision_realization (test_execution.ExecutionTests.test_failed_committed_plant_retains_postdecision_realization) ... ok\ntest_nominal_committed_fallback_uses_known_singleton_box (test_execution.ExecutionTests.test_nominal_committed_fallback_uses_known_singleton_box) ... ok\ntest_observed_controls_may_change_after_current_revelation (test_execution.ExecutionTests.test_observed_controls_may_change_after_current_revelation) ... ok\ntest_off_priority_and_finite_midpoint (test_execution.ExecutionTests.test_off_priority_and_finite_midpoint) ... ok\ntest_partial_failure_keeps_successful_prefix (test_execution.ExecutionTests.test_partial_failure_keeps_successful_prefix) ... ok\ntest_point_energy_rounding_is_distinct_from_true_physical_interval (test_execution.ExecutionTests.test_point_energy_rounding_is_distinct_from_true_physical_interval) ... ok\ntest_positive_heat_never_uses_standby_auxiliary_branch (test_execution.ExecutionTests.test_positive_heat_never_uses_standby_auxiliary_branch) ... ok\ntest_private_context_is_independent_of_hostile_caller (test_execution.ExecutionTests.test_private_context_is_independent_of_hostile_caller) ... ok\ntest_raw_enclosure_is_carried_through_intermediate_checkpoint (test_execution.ExecutionTests.test_raw_enclosure_is_carried_through_intermediate_checkpoint) ... ok\ntest_source_and_domain_refusals (test_execution.ExecutionTests.test_source_and_domain_refusals) ... ok\ntest_source_case_and_selected_cap_roles_are_bound (test_execution.ExecutionTests.test_source_case_and_selected_cap_roles_are_bound) ... ok\ntest_source_negative_is_unavailable_without_execution (test_execution.ExecutionTests.test_source_negative_is_unavailable_without_execution) ... ok\ntest_true_thermal_ledgers_enclose_independent_high_precision_solution (test_execution.ExecutionTests.test_true_thermal_ledgers_enclose_independent_high_precision_solution) ... ok\ntest_zone_energy_interval_retains_initial_state_correlation (test_execution.ExecutionTests.test_zone_energy_interval_retains_initial_state_correlation) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.027s\n\nOK\n",
+          "capture_boundary": "subprocess.run(text=True,capture_output=True); streams captured separately."
+        }
+      ],
+      "checks": {
+        "core_ast": "PASS",
+        "tests_ast": "PASS",
+        "explicit_untracked_source_whitespace": "PASS",
+        "git_diff_check": "PASS"
+      },
+      "review": {
+        "strict_caps": "Finite midpoint is rounded at100 and clamped within directed finite inward endpoints; exact physical power/flow limits are checked after selection.",
+        "zero_band_carry": "Only checkpoint support fallback can depart strict EPS0 membership; raw state/enclosure carries through the checkpoint and strict service remains false.",
+        "reported_ledgers": "Numerical point energy from rounded100 states is distinct from the true continuous-RC interval energy; point values need not lie in physical intervals for sub-ULP heat.",
+        "conditional_precision_gap": "Static review found that realized authored forcing with more than100 significant digits could be rounded before the plant but used exactly in the coefficient audit. Registered72 forcing is exactly representable. Root authorized an explicit domain refusal and versioned additional evidence before freeze."
+      },
+      "limits": [
+        "Authored software checks do not qualify empirical performance or operating authority.",
+        "Registered576 capture remains PENDING_STORAGE_RESERVE; no registered execution result is supplied by this receipt.",
+        "This initial receipt is preserved; the precision-domain correction must have a separate versioned receipt."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-independent-development-checks-v1.0.1.json",
+    "original_sha256": "29b528ab6b026038af0df942e5345c508dd3f751535edb6733c166104b295e49",
+    "content": {
+      "authored_tamper_denials_per_runtime": 6,
+      "authored_trace_comparisons_per_runtime": 42380,
+      "checks": [
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.12",
+            "-B",
+            "{workspace}/demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py",
+            "--self-test"
+          ],
+          "exit_code": 0,
+          "name": "self_test",
+          "runtime": "python3.12",
+          "stderr": "",
+          "stdout_bytes": 153,
+          "stdout_json": {
+            "Taylor_terms": 60,
+            "authored_checks": 28,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "status": "PASS",
+            "true_precision": 130
+          },
+          "stdout_sha256": "721d1da13558e4f02446c12b49e61e746dd1b19fff939cee520f27cf38b8cd74",
+          "working_directory": "RESEARCH"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.12",
+            "-B",
+            "{workspace}/demand-flexibility/docs/results/2026/11-17/check_finite_thermal_independent_authored_v1.py"
+          ],
+          "exit_code": 0,
+          "name": "authored_trace_adapter",
+          "runtime": "python3.12",
+          "stderr": "",
+          "stdout_bytes": 4657,
+          "stdout_json": {
+            "checker_sha256": "191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66",
+            "core_sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+            "harness_sha256": "db142383ff114300bd4fee258f1915965dbcfb4f3b082142c88519fcf32286d7",
+            "limits": "Hand-authored source K software fixtures are not parent viability proofs, registered results, field data or energy-optimality evidence.",
+            "raw_trace_written": false,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "reports": {
+              "committed_cold_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "80e5d48df638b7458ecfac0494d3fcf82551586537facb27c0a7d2f913f8bc73",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 378,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "f3d382f97a1566286d71dcc6c7099fe18d4820857195eb1410d7d1a7f7be174c"
+              },
+              "committed_warm_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "918b2bc5022f7bcd49435a2705bc0d6fe7bbbe94f747a5f6ec2f51dab7c9ddf4",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 378,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "4b3232f927762940c1e2363fa52035409cb578be1bcf5f282b20ea97ae3f8d63"
+              },
+              "epsilon_zero_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "b91150a3dcf5fc1cb0cabef148a49ad6b3e69d3a3bc628ea2ebbfb4b11c82060",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20533,
+                "completion": true,
+                "fixture_sha256": "ec75a8f382c2f9c754aed9aca983bad896eab4188efe4bbfc0b98ad434dde21d",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": false,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "90a3cc03dc598446fd6bfaadaa33a21f298b4321958cf2200fb5f5fd9a46ba2b"
+              },
+              "exact_hold20_positive_control": {
+                "active_heat_commands": 0,
+                "checkpoint_audits_sha256": "2a9642e358a2726acb75a800b23cfa9204cdaae24b1c5d9910b82c8776628793",
+                "checkpoint_conclusions": [
+                  "proved_exact_identity"
+                ],
+                "comparisons": 382,
+                "completion": true,
+                "fixture_sha256": "4ab1e44fdb082a32e87afd2d7e1f44af26d02ecc12e9c04ce97b2a3c3bbf446a",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "971d4655e84da2aa4271c16b103cfe1368c662d18f5fb56157d47f938208486f"
+              },
+              "genuine_terminal_selection_refusal": {
+                "active_heat_commands": 0,
+                "checkpoint_audits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "checkpoint_conclusions": [],
+                "comparisons": 176,
+                "completion": false,
+                "fixture_sha256": "41b62b1c440c02f4fa50b9a58551312c5a3941bee9fa141ab518bf0333b09e4b",
+                "numeric_support": false,
+                "physical_steps": 0,
+                "status": "partial_unresolved",
+                "strict_path_service": false,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "1f1efe627b66707665278aa1ac7d749b0b597715f2afd567a8317ad99b88f2cc"
+              },
+              "positive_epsilon_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "4d21bc8d507ca51f61cccaf4f10256819993c6b0e8eb35d1d385acd2ac461b2d",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20533,
+                "completion": true,
+                "fixture_sha256": "87ba2197f3aadf53c97a97f4a0708d98ddac109a336e165e89b8853cb88102bf",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "a662e34718af80aedeca766c086b32754a6a6d7b90598be44be1edecbf1aaf58"
+              }
+            },
+            "status": "AUTHORED_ONLY_PASS",
+            "tamper_denials": {
+              "clean_supported_prefix_truncation": {
+                "class": "AssertionError",
+                "reason": "incomplete execution lacks an independently established terminal failure"
+              },
+              "committed_current_observation": {
+                "class": "AssertionError",
+                "reason": "no actual-current/path input before committed action"
+              },
+              "energy_channel": {
+                "class": "AssertionError",
+                "reason": "point64 electrical_kwh"
+              },
+              "exact_audit_nonzero_hidden": {
+                "class": "AssertionError",
+                "reason": "exact rational prefix audit nonzero_count"
+              },
+              "future_observation_in_selector_hash": {
+                "class": "AssertionError",
+                "reason": "observed current outdoor path"
+              },
+              "raw44_state_reset": {
+                "class": "AssertionError",
+                "reason": "raw cumulative enclosure carry"
+              }
+            }
+          },
+          "stdout_sha256": "91c0e7627ee10f1464adf9c2ec72a62daeeb0a44b23f3d8a50986c2ddebecce6",
+          "working_directory": "RESEARCH"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py",
+            "--self-test"
+          ],
+          "exit_code": 0,
+          "name": "self_test",
+          "runtime": "python3.11",
+          "stderr": "",
+          "stdout_bytes": 153,
+          "stdout_json": {
+            "Taylor_terms": 60,
+            "authored_checks": 28,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "status": "PASS",
+            "true_precision": 130
+          },
+          "stdout_sha256": "721d1da13558e4f02446c12b49e61e746dd1b19fff939cee520f27cf38b8cd74",
+          "working_directory": "RESEARCH"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/docs/results/2026/11-17/check_finite_thermal_independent_authored_v1.py"
+          ],
+          "exit_code": 0,
+          "name": "authored_trace_adapter",
+          "runtime": "python3.11",
+          "stderr": "",
+          "stdout_bytes": 4657,
+          "stdout_json": {
+            "checker_sha256": "191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66",
+            "core_sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+            "harness_sha256": "db142383ff114300bd4fee258f1915965dbcfb4f3b082142c88519fcf32286d7",
+            "limits": "Hand-authored source K software fixtures are not parent viability proofs, registered results, field data or energy-optimality evidence.",
+            "raw_trace_written": false,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "reports": {
+              "committed_cold_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "80e5d48df638b7458ecfac0494d3fcf82551586537facb27c0a7d2f913f8bc73",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 378,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "f3d382f97a1566286d71dcc6c7099fe18d4820857195eb1410d7d1a7f7be174c"
+              },
+              "committed_warm_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "918b2bc5022f7bcd49435a2705bc0d6fe7bbbe94f747a5f6ec2f51dab7c9ddf4",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 378,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "4b3232f927762940c1e2363fa52035409cb578be1bcf5f282b20ea97ae3f8d63"
+              },
+              "epsilon_zero_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "b91150a3dcf5fc1cb0cabef148a49ad6b3e69d3a3bc628ea2ebbfb4b11c82060",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20533,
+                "completion": true,
+                "fixture_sha256": "ec75a8f382c2f9c754aed9aca983bad896eab4188efe4bbfc0b98ad434dde21d",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": false,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "90a3cc03dc598446fd6bfaadaa33a21f298b4321958cf2200fb5f5fd9a46ba2b"
+              },
+              "exact_hold20_positive_control": {
+                "active_heat_commands": 0,
+                "checkpoint_audits_sha256": "2a9642e358a2726acb75a800b23cfa9204cdaae24b1c5d9910b82c8776628793",
+                "checkpoint_conclusions": [
+                  "proved_exact_identity"
+                ],
+                "comparisons": 382,
+                "completion": true,
+                "fixture_sha256": "4ab1e44fdb082a32e87afd2d7e1f44af26d02ecc12e9c04ce97b2a3c3bbf446a",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "971d4655e84da2aa4271c16b103cfe1368c662d18f5fb56157d47f938208486f"
+              },
+              "genuine_terminal_selection_refusal": {
+                "active_heat_commands": 0,
+                "checkpoint_audits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "checkpoint_conclusions": [],
+                "comparisons": 176,
+                "completion": false,
+                "fixture_sha256": "41b62b1c440c02f4fa50b9a58551312c5a3941bee9fa141ab518bf0333b09e4b",
+                "numeric_support": false,
+                "physical_steps": 0,
+                "status": "partial_unresolved",
+                "strict_path_service": false,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "1f1efe627b66707665278aa1ac7d749b0b597715f2afd567a8317ad99b88f2cc"
+              },
+              "positive_epsilon_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "4d21bc8d507ca51f61cccaf4f10256819993c6b0e8eb35d1d385acd2ac461b2d",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20533,
+                "completion": true,
+                "fixture_sha256": "87ba2197f3aadf53c97a97f4a0708d98ddac109a336e165e89b8853cb88102bf",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "a662e34718af80aedeca766c086b32754a6a6d7b90598be44be1edecbf1aaf58"
+              }
+            },
+            "status": "AUTHORED_ONLY_PASS",
+            "tamper_denials": {
+              "clean_supported_prefix_truncation": {
+                "class": "AssertionError",
+                "reason": "incomplete execution lacks an independently established terminal failure"
+              },
+              "committed_current_observation": {
+                "class": "AssertionError",
+                "reason": "no actual-current/path input before committed action"
+              },
+              "energy_channel": {
+                "class": "AssertionError",
+                "reason": "point64 electrical_kwh"
+              },
+              "exact_audit_nonzero_hidden": {
+                "class": "AssertionError",
+                "reason": "exact rational prefix audit nonzero_count"
+              },
+              "future_observation_in_selector_hash": {
+                "class": "AssertionError",
+                "reason": "observed current outdoor path"
+              },
+              "raw44_state_reset": {
+                "class": "AssertionError",
+                "reason": "raw cumulative enclosure carry"
+              }
+            }
+          },
+          "stdout_sha256": "91c0e7627ee10f1464adf9c2ec72a62daeeb0a44b23f3d8a50986c2ddebecce6",
+          "working_directory": "RESEARCH"
+        }
+      ],
+      "cross_runtime_authored_adapter_stdout_identical": true,
+      "cross_runtime_self_test_stdout_identical": true,
+      "files_sha256": {
+        "authored_harness": "db142383ff114300bd4fee258f1915965dbcfb4f3b082142c88519fcf32286d7",
+        "execution.py": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+        "independent_check.py": "191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66",
+        "initial_harness_error": "53c23f76d42e07263e5e0e62da40d667c2a7735ae7e42098b2decfa9a274db1b",
+        "study.py": "faaa3859e7a46160ec4a2fbb1cbcce54fc4c1b8eff5e92e025564fc787adadaf"
+      },
+      "limits": [
+        "Only authored software fixtures were executed by an external harness. The checker imports neither execution nor a parent solver.",
+        "Authored K layers are test inputs, not independently established universal viability certificates.",
+        "The576registered executions and288paired results were not generated or independently checked. Storage reserve failed; main remains pending.",
+        "Point64 and outward physical intervals are different ledgers; numerical support does not establish strict exact checkpoint service.",
+        "No hardware, measured calibration, energy optimality, new environment, source export or publication."
+      ],
+      "missing_main_refusal": {
+        "command": [
+          "python3.12",
+          "-B",
+          "{workspace}/demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py",
+          "--capture",
+          "--workspace-root",
+          "{home}/Desktop/SOFTWARE/RESEARCH",
+          "--freeze-sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000",
+          "--study-sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "created_independent_report": false,
+        "exit_code": 2,
+        "stderr": "usage: independent_check.py [-h] (--self-test | --capture | --check)\n                            [--workspace-root WORKSPACE_ROOT]\n                            [--freeze-sha256 FREEZE_SHA256]\n                            [--study-sha256 STUDY_SHA256] [--out OUT]\nindependent_check.py: error: first primary study absent; registered execution remains pending; no audit performed\n",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "working_directory": "RESEARCH"
+      },
+      "model_imports_in_checker": false,
+      "positive_and_negative_termination_controls": true,
+      "prefreeze_checker_correction": {
+        "finding_origin": "independent peer observed JSON-decoupled clean-supported-prefix truncation falsely accepted; owner did not rerun old-source acceptance",
+        "fix": "Any incomplete execution requires an independently established terminal failure, with typed retained cause. Actual selection refusal remains accepted as a valid retained negative.",
+        "main_started_before_fix": false,
+        "old_source_sha256": "29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501"
+      },
+      "previous_development_receipt": {
+        "path": "docs/results/2026/11-17/finite-thermal-independent-development-checks.json",
+        "preserved": true,
+        "raw_sha256": "3a979cb2b2bd99e4ecf6dec6674c0bae97ebc56d3b6e16ff8a5a90d381bb13c1"
+      },
+      "raw_trace_written": false,
+      "recorded_at_utc": "2026-11-17T06:30:11.965061+00:00",
+      "registered_execution_calls": 0,
+      "registered_matrix_loaded": false,
+      "schema": "en05-finite-thermal-independent-development/1.0.1",
+      "status": "AUTHORED_ONLY_PASS_REGISTERED_MAIN_PENDING_STORAGE_RESERVE"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-independent-development-checks.json",
+    "original_sha256": "3a979cb2b2bd99e4ecf6dec6674c0bae97ebc56d3b6e16ff8a5a90d381bb13c1",
+    "content": {
+      "checks": [
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.12",
+            "-B",
+            "{workspace}/demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py",
+            "--self-test"
+          ],
+          "exit_code": 0,
+          "name": "self_test",
+          "runtime": "python3.12",
+          "stderr": "",
+          "stdout_bytes": 153,
+          "stdout_json": {
+            "Taylor_terms": 60,
+            "authored_checks": 28,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "status": "PASS",
+            "true_precision": 130
+          },
+          "stdout_sha256": "721d1da13558e4f02446c12b49e61e746dd1b19fff939cee520f27cf38b8cd74",
+          "working_directory": "RESEARCH"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.12",
+            "-B",
+            "{workspace}/demand-flexibility/docs/results/2026/11-17/check_finite_thermal_independent_authored_v1.py"
+          ],
+          "exit_code": 0,
+          "name": "authored_trace_adapter",
+          "runtime": "python3.12",
+          "stderr": "",
+          "stdout_bytes": 3958,
+          "stdout_json": {
+            "checker_sha256": "29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501",
+            "core_sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+            "harness_sha256": "8a4dbc37f6ed59247b930dfa8914d82eb57211c8d02acec2bb1fff2b3f8af56b",
+            "limits": "Hand-authored source K software fixtures are not parent viability proofs, registered results, field data or energy-optimality evidence.",
+            "raw_trace_written": false,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "reports": {
+              "committed_cold_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "80e5d48df638b7458ecfac0494d3fcf82551586537facb27c0a7d2f913f8bc73",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 377,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "f3d382f97a1566286d71dcc6c7099fe18d4820857195eb1410d7d1a7f7be174c"
+              },
+              "committed_warm_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "918b2bc5022f7bcd49435a2705bc0d6fe7bbbe94f747a5f6ec2f51dab7c9ddf4",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 377,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "4b3232f927762940c1e2363fa52035409cb578be1bcf5f282b20ea97ae3f8d63"
+              },
+              "epsilon_zero_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "b91150a3dcf5fc1cb0cabef148a49ad6b3e69d3a3bc628ea2ebbfb4b11c82060",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20532,
+                "completion": true,
+                "fixture_sha256": "ec75a8f382c2f9c754aed9aca983bad896eab4188efe4bbfc0b98ad434dde21d",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": false,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "90a3cc03dc598446fd6bfaadaa33a21f298b4321958cf2200fb5f5fd9a46ba2b"
+              },
+              "exact_hold20_positive_control": {
+                "active_heat_commands": 0,
+                "checkpoint_audits_sha256": "2a9642e358a2726acb75a800b23cfa9204cdaae24b1c5d9910b82c8776628793",
+                "checkpoint_conclusions": [
+                  "proved_exact_identity"
+                ],
+                "comparisons": 381,
+                "completion": true,
+                "fixture_sha256": "4ab1e44fdb082a32e87afd2d7e1f44af26d02ecc12e9c04ce97b2a3c3bbf446a",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "971d4655e84da2aa4271c16b103cfe1368c662d18f5fb56157d47f938208486f"
+              },
+              "positive_epsilon_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "4d21bc8d507ca51f61cccaf4f10256819993c6b0e8eb35d1d385acd2ac461b2d",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20532,
+                "completion": true,
+                "fixture_sha256": "87ba2197f3aadf53c97a97f4a0708d98ddac109a336e165e89b8853cb88102bf",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "a662e34718af80aedeca766c086b32754a6a6d7b90598be44be1edecbf1aaf58"
+              }
+            },
+            "status": "AUTHORED_ONLY_PASS",
+            "tamper_denials": {
+              "committed_current_observation": {
+                "class": "AssertionError",
+                "reason": "no actual-current/path input before committed action"
+              },
+              "energy_channel": {
+                "class": "AssertionError",
+                "reason": "point64 electrical_kwh"
+              },
+              "exact_audit_nonzero_hidden": {
+                "class": "AssertionError",
+                "reason": "exact rational prefix audit nonzero_count"
+              },
+              "future_observation_in_selector_hash": {
+                "class": "AssertionError",
+                "reason": "observed current outdoor path"
+              },
+              "raw44_state_reset": {
+                "class": "AssertionError",
+                "reason": "raw cumulative enclosure carry"
+              }
+            }
+          },
+          "stdout_sha256": "b12e0e77a2bdb542a4ee2655196754d57dc19e0ea3ab4a4857fec481711092f7",
+          "working_directory": "RESEARCH"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py",
+            "--self-test"
+          ],
+          "exit_code": 0,
+          "name": "self_test",
+          "runtime": "python3.11",
+          "stderr": "",
+          "stdout_bytes": 153,
+          "stdout_json": {
+            "Taylor_terms": 60,
+            "authored_checks": 28,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "status": "PASS",
+            "true_precision": 130
+          },
+          "stdout_sha256": "721d1da13558e4f02446c12b49e61e746dd1b19fff939cee520f27cf38b8cd74",
+          "working_directory": "RESEARCH"
+        },
+        {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "command": [
+            "python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/docs/results/2026/11-17/check_finite_thermal_independent_authored_v1.py"
+          ],
+          "exit_code": 0,
+          "name": "authored_trace_adapter",
+          "runtime": "python3.11",
+          "stderr": "",
+          "stdout_bytes": 3958,
+          "stdout_json": {
+            "checker_sha256": "29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501",
+            "core_sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+            "harness_sha256": "8a4dbc37f6ed59247b930dfa8914d82eb57211c8d02acec2bb1fff2b3f8af56b",
+            "limits": "Hand-authored source K software fixtures are not parent viability proofs, registered results, field data or energy-optimality evidence.",
+            "raw_trace_written": false,
+            "registered_execution_calls": 0,
+            "registered_matrix_loaded": false,
+            "reports": {
+              "committed_cold_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "80e5d48df638b7458ecfac0494d3fcf82551586537facb27c0a7d2f913f8bc73",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 377,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "f3d382f97a1566286d71dcc6c7099fe18d4820857195eb1410d7d1a7f7be174c"
+              },
+              "committed_warm_fork": {
+                "active_heat_commands": 1,
+                "checkpoint_audits_sha256": "918b2bc5022f7bcd49435a2705bc0d6fe7bbbe94f747a5f6ec2f51dab7c9ddf4",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 377,
+                "completion": true,
+                "fixture_sha256": "fa59f220a6318086729ddc2548ca41b2ece95f165753443b8e934d1e90916c1c",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "4b3232f927762940c1e2363fa52035409cb578be1bcf5f282b20ea97ae3f8d63"
+              },
+              "epsilon_zero_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "b91150a3dcf5fc1cb0cabef148a49ad6b3e69d3a3bc628ea2ebbfb4b11c82060",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20532,
+                "completion": true,
+                "fixture_sha256": "ec75a8f382c2f9c754aed9aca983bad896eab4188efe4bbfc0b98ad434dde21d",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": false,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "90a3cc03dc598446fd6bfaadaa33a21f298b4321958cf2200fb5f5fd9a46ba2b"
+              },
+              "exact_hold20_positive_control": {
+                "active_heat_commands": 0,
+                "checkpoint_audits_sha256": "2a9642e358a2726acb75a800b23cfa9204cdaae24b1c5d9910b82c8776628793",
+                "checkpoint_conclusions": [
+                  "proved_exact_identity"
+                ],
+                "comparisons": 381,
+                "completion": true,
+                "fixture_sha256": "4ab1e44fdb082a32e87afd2d7e1f44af26d02ecc12e9c04ce97b2a3c3bbf446a",
+                "numeric_support": true,
+                "physical_steps": 2,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "971d4655e84da2aa4271c16b103cfe1368c662d18f5fb56157d47f938208486f"
+              },
+              "positive_epsilon_192": {
+                "active_heat_commands": 40,
+                "checkpoint_audits_sha256": "4d21bc8d507ca51f61cccaf4f10256819993c6b0e8eb35d1d385acd2ac461b2d",
+                "checkpoint_conclusions": [
+                  "proved_not_exact_rational_sequence",
+                  "proved_not_exact_rational_sequence"
+                ],
+                "comparisons": 20532,
+                "completion": true,
+                "fixture_sha256": "87ba2197f3aadf53c97a97f4a0708d98ddac109a336e165e89b8853cb88102bf",
+                "numeric_support": true,
+                "physical_steps": 192,
+                "status": "completed",
+                "strict_path_service": true,
+                "tiny_positive_heat_commands": 0,
+                "trace_sha256": "a662e34718af80aedeca766c086b32754a6a6d7b90598be44be1edecbf1aaf58"
+              }
+            },
+            "status": "AUTHORED_ONLY_PASS",
+            "tamper_denials": {
+              "committed_current_observation": {
+                "class": "AssertionError",
+                "reason": "no actual-current/path input before committed action"
+              },
+              "energy_channel": {
+                "class": "AssertionError",
+                "reason": "point64 electrical_kwh"
+              },
+              "exact_audit_nonzero_hidden": {
+                "class": "AssertionError",
+                "reason": "exact rational prefix audit nonzero_count"
+              },
+              "future_observation_in_selector_hash": {
+                "class": "AssertionError",
+                "reason": "observed current outdoor path"
+              },
+              "raw44_state_reset": {
+                "class": "AssertionError",
+                "reason": "raw cumulative enclosure carry"
+              }
+            }
+          },
+          "stdout_sha256": "b12e0e77a2bdb542a4ee2655196754d57dc19e0ea3ab4a4857fec481711092f7",
+          "working_directory": "RESEARCH"
+        }
+      ],
+      "cross_runtime_authored_adapter_stdout_identical": true,
+      "cross_runtime_self_test_stdout_identical": true,
+      "files_sha256": {
+        "authored_harness": "8a4dbc37f6ed59247b930dfa8914d82eb57211c8d02acec2bb1fff2b3f8af56b",
+        "execution.py": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+        "independent_check.py": "29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501",
+        "initial_harness_error": "53c23f76d42e07263e5e0e62da40d667c2a7735ae7e42098b2decfa9a274db1b",
+        "study.py": "faaa3859e7a46160ec4a2fbb1cbcce54fc4c1b8eff5e92e025564fc787adadaf"
+      },
+      "limits": [
+        "Only authored software fixtures were executed by an external harness. The checker imports neither execution nor a parent solver.",
+        "Authored K layers are test inputs, not independently established universal viability certificates.",
+        "The576registered executions and288paired results were not generated or independently checked. Storage reserve failed; main remains pending.",
+        "Point64 and outward physical intervals are different ledgers; numerical support does not establish strict exact checkpoint service.",
+        "No hardware, measured calibration, energy optimality, new environment, source export or publication."
+      ],
+      "missing_main_refusal": {
+        "command": [
+          "python3.12",
+          "-B",
+          "{workspace}/demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py",
+          "--capture",
+          "--workspace-root",
+          "{home}/Desktop/SOFTWARE/RESEARCH",
+          "--freeze-sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000",
+          "--study-sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "created_independent_report": false,
+        "exit_code": 2,
+        "stderr": "usage: independent_check.py [-h] (--self-test | --capture | --check)\n                            [--workspace-root WORKSPACE_ROOT]\n                            [--freeze-sha256 FREEZE_SHA256]\n                            [--study-sha256 STUDY_SHA256] [--out OUT]\nindependent_check.py: error: first primary study absent; registered execution remains pending; no audit performed\n",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "working_directory": "RESEARCH"
+      },
+      "model_imports_in_checker": false,
+      "raw_trace_written": false,
+      "recorded_at_utc": "2026-11-17T06:27:32.602213+00:00",
+      "registered_execution_calls": 0,
+      "registered_matrix_loaded": false,
+      "schema": "en05-finite-thermal-independent-development/1.0.0",
+      "status": "AUTHORED_ONLY_PASS_REGISTERED_MAIN_PENDING_STORAGE_RESERVE"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-independent-peer-review-closure-v1.0.1.json",
+    "original_sha256": "127f1db5fa8d7db45f8536dfc0d2768acf5697fc190c05bda5abe88cb2e02856",
+    "content": {
+      "schema": "en05-finite-thermal-independent-peer-review-closure/1.0.1",
+      "recorded_at_utc": "2026-11-17T06:31:31Z",
+      "status": "PASS_TARGETED_CLOSURE_WITH_GENUINE_PARTIAL",
+      "finding_id": "supported-prefix-accepted-without-terminal-failure",
+      "no_registered_execution": true,
+      "registered_source_cases_executed": 0,
+      "checker_sha256": "191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66",
+      "core_sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+      "authored_tests_sha256": "6d0fd89f073e85c8894d21f7117c0a3b298f8a2d9092f43bd0ba58be51462f7e",
+      "preserved_receipts": [
+        {
+          "path": "docs/results/2026/11-17/finite-thermal-independent-peer-review-closure.json",
+          "bytes": 5217,
+          "sha256": "5845c95745c0df0db328603eb5c9f327f998f57df9c6faacfc8164dba7c04b6e",
+          "preserved": true
+        },
+        {
+          "path": "docs/results/2026/11-17/finite-thermal-independent-peer-review.json",
+          "bytes": 5698,
+          "sha256": "66a7c198c698e2813407e603d9fff7bd5aad760f8ddbd3a0d1efb546d5230da0",
+          "preserved": true
+        }
+      ],
+      "previous_targeted_closure": "The existing closure records clean completed2-quarter acceptance and denial of the same fabricated clean-supported prefix at corrected191b; it is unchanged.",
+      "additional_probe": {
+        "working_directory": "{home}/Desktop/SOFTWARE/RESEARCH",
+        "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=demand-flexibility/successors/finite-thermal-policy-v1 {python312} -",
+        "stdin_python": "from pathlib import Path\nimport hashlib,importlib.util,json\nimport execution\np=Path('demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py');sha=hashlib.sha256(p.read_bytes()).hexdigest();assert sha=='191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66'\nspec=importlib.util.spec_from_file_location('peerchecker_partial',p);checker=importlib.util.module_from_spec(spec);spec.loader.exec_module(checker)\nt=Path('demand-flexibility/successors/finite-thermal-policy-v1/tests/test_execution.py');spec=importlib.util.spec_from_file_location('authored_partial_fixtures',t);fixtures=importlib.util.module_from_spec(spec);spec.loader.exec_module(fixtures)\nparent=fixtures.source_case(2,epsilon='.02')\nfor role in ('baseline_kernel','capped_kernel'):\n parent['result'][role]['inner'][-1]=['20','20']\n parent['result'][role]['outer'][-1]=['20','20']\nresult=execution.execute(parent,'center','uncapped')\nchecked=checker.check_execution(parent,result,expected_core_sha256=execution.SOURCE_SHA256)\nassert result['status']=='partial_unresolved' and result['trace'][-1]['status']=='selection_unresolved'\nassert checked['status']=='partial_unresolved' and checked['physical_steps']==1\nassert hashlib.sha256(p.read_bytes()).hexdigest()==sha\nprint(json.dumps({'checker_sha256':sha,'genuine_partial':{'accepted':True,'status':checked['status'],'physical_steps':checked['physical_steps'],'trace_rows':len(result['trace']),'last_row_status':result['trace'][-1]['status'],'reason':result['reason']}},sort_keys=True))\n",
+        "exit_code": 0,
+        "combined_output": "{\"checker_sha256\": \"191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66\", \"genuine_partial\": {\"accepted\": true, \"last_row_status\": \"selection_unresolved\", \"physical_steps\": 1, \"reason\": \"no finite inward command; checkpoint-only support fallback unavailable\", \"status\": \"partial_unresolved\", \"trace_rows\": 2}}\n",
+        "fixture": "Authored2-quarter epsilon.02 source, with a manually authored singleton final kernel within that positive physical band. One supported off quarter is followed by a genuinely empty finite inward window; EPS0 fallback is unavailable.",
+        "source_sha_verified_unchanged_before_after": true
+      },
+      "observations": {
+        "clean_completed_fixture": "accepted,2 physical steps (prior closure)",
+        "fabricated_clean_supported_prefix": "denied: incomplete execution lacks an independently established terminal failure (prior closure)",
+        "genuine_partial": {
+          "accepted": true,
+          "status": "partial_unresolved",
+          "trace_rows": 2,
+          "physical_steps": 1,
+          "last_row_status": "selection_unresolved",
+          "reason": "no finite inward command; checkpoint-only support fallback unavailable"
+        }
+      },
+      "conclusion": "The corrected checker distinguishes a genuine retained terminal refusal from an unexplained truncation while preserving clean completed execution.",
+      "remaining_material_findings": [],
+      "limits": [
+        "Bounded authored pre-freeze peer review only. No broad test rerun, registered576 capture, new cap search or parent solver import.",
+        "No scientific source was edited by this reviewer. Registered execution remains pending storage reserve."
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-independent-peer-review-closure.json",
+    "original_sha256": "5845c95745c0df0db328603eb5c9f327f998f57df9c6faacfc8164dba7c04b6e",
+    "content": {
+      "schema": "en05-finite-thermal-independent-peer-review-closure/1.0.0",
+      "recorded_at_utc": "2026-11-17T06:30:23Z",
+      "status": "PASS_TARGETED_CLOSURE",
+      "finding_id": "supported-prefix-accepted-without-terminal-failure",
+      "no_registered_execution": true,
+      "registered_source_cases_executed": 0,
+      "scientific_source_edits_by_reviewer": 0,
+      "prior_receipt": {
+        "path": "docs/results/2026/11-17/finite-thermal-independent-peer-review.json",
+        "bytes": 5698,
+        "sha256": "66a7c198c698e2813407e603d9fff7bd5aad760f8ddbd3a0d1efb546d5230da0",
+        "preserved": true
+      },
+      "bindings": {
+        "docs/results/2026/11-17/finite-thermal-independent-peer-review.json": {
+          "bytes": 5698,
+          "sha256": "66a7c198c698e2813407e603d9fff7bd5aad760f8ddbd3a0d1efb546d5230da0"
+        },
+        "successors/finite-thermal-policy-v1/execution.py": {
+          "bytes": 32140,
+          "sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7"
+        },
+        "successors/finite-thermal-policy-v1/independent_check.py": {
+          "bytes": 60449,
+          "sha256": "191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66"
+        },
+        "successors/finite-thermal-policy-v1/tests/test_execution.py": {
+          "bytes": 16282,
+          "sha256": "6d0fd89f073e85c8894d21f7117c0a3b298f8a2d9092f43bd0ba58be51462f7e"
+        }
+      },
+      "correction": "A feasible-source incomplete execution now requires an independently established stopped flag and a typed retained terminal cause. A clean but shortened supported prefix is not a legitimate stopping outcome.",
+      "probe": {
+        "working_directory": "{home}/Desktop/SOFTWARE/RESEARCH",
+        "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=demand-flexibility/successors/finite-thermal-policy-v1 {python312} -",
+        "stdin_python": "from pathlib import Path\nfrom copy import deepcopy\nimport hashlib,importlib.util,json\nimport execution\np=Path('demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py');sha=hashlib.sha256(p.read_bytes()).hexdigest();assert sha=='191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66'\nspec=importlib.util.spec_from_file_location('peerchecker',p);checker=importlib.util.module_from_spec(spec);spec.loader.exec_module(checker)\ntestpath=Path('demand-flexibility/successors/finite-thermal-policy-v1/tests/test_execution.py');spec=importlib.util.spec_from_file_location('authored_fixtures',testpath);fixtures=importlib.util.module_from_spec(spec);spec.loader.exec_module(fixtures)\nparent=fixtures.source_case(2,epsilon='0');result=execution.execute(parent,'center','uncapped')\nclean=checker.check_execution(parent,result,expected_core_sha256=execution.SOURCE_SHA256)\ntruncated=deepcopy(result);truncated['trace']=truncated['trace'][:1];last=truncated['trace'][-1]\ntruncated.update(status='partial_unresolved',completion=False,numeric_support=False,strict_path_service=False,summary=None,checkpoint_exact_audits=[],reason=None)\ntruncated['prefix_summary']=execution._summary(truncated['trace'],execution.number(last['temperature_after_c']),execution.interval(last['temperature_after_interval_c']),False,False)\ntry:\n probe=checker.check_execution(parent,truncated,expected_core_sha256=execution.SOURCE_SHA256)\n mutation={'accepted':True,'status':probe['status'],'physical_steps':probe['physical_steps'],'last_row_status':last['status'],'reason':truncated['reason']}\nexcept Exception as exc:mutation={'accepted':False,'error':type(exc).__name__+': '+str(exc)}\nassert not mutation['accepted'], mutation\nassert hashlib.sha256(p.read_bytes()).hexdigest()==sha\nprint(json.dumps({'checker_sha256':sha,'clean':{'status':clean['status'],'physical_steps':clean['physical_steps']},'truncated_supported_prefix':mutation},sort_keys=True))\n",
+        "exit_code": 0,
+        "combined_output": "{\"checker_sha256\": \"191b3d81a76b93aca04aaf5c358f5503eae895c11abed58b6bdc55f3ebbd9e66\", \"clean\": {\"physical_steps\": 2, \"status\": \"completed\"}, \"truncated_supported_prefix\": {\"accepted\": false, \"error\": \"AssertionError: incomplete execution lacks an independently established terminal failure\"}}\n",
+        "capture_boundary": "exec_command combined output; no separate-stream claim. The command exited0 and its explicit assertion required forged-prefix denial.",
+        "checker_sha256_verified_unchanged_before_after": true
+      },
+      "observations": {
+        "clean": {
+          "accepted": true,
+          "status": "completed",
+          "physical_steps": 2
+        },
+        "truncated_supported_prefix": {
+          "accepted": false,
+          "error": "AssertionError: incomplete execution lacks an independently established terminal failure"
+        }
+      },
+      "other_review": "No additional material issue established in declared100 control/auxiliary reconstruction, cumulative Taylor130 propagation, numerical-point64 versus physical-interval64 energy, or retained full/prefix status gates.",
+      "limits": [
+        "Only this same short authored fixture was retested; no broad suites, registered source execution or main capture.",
+        "This closes checker stop-cause validation, not an empirical validation, full-horizon finite delivery claim or storage clearance."
+      ],
+      "remaining_material_findings": []
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/finite-thermal-independent-peer-review.json",
+    "original_sha256": "66a7c198c698e2813407e603d9fff7bd5aad760f8ddbd3a0d1efb546d5230da0",
+    "content": {
+      "schema": "en05-finite-thermal-independent-peer-review/1.0.0",
+      "recorded_at_utc": "2026-11-17T06:29:12Z",
+      "status": "PREFREEZE_CHECKER_FINDING_RECORDED",
+      "scope": "Bounded read-only peer review of partial/error retention, cumulative dynamics, auxiliary branches and numerical-point versus physical-interval ledgers.",
+      "no_registered_execution": true,
+      "registered_source_cases_executed": 0,
+      "scientific_source_edits_by_reviewer": 0,
+      "bindings": {
+        "checker_sha256": "29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501",
+        "core_sha256": "024379312fb12f8fcb55c4337bcdecfc2a5fd4eada18c1fbf2896f6b15e4a8e7",
+        "authored_tests_sha256": "6d0fd89f073e85c8894d21f7117c0a3b298f8a2d9092f43bd0ba58be51462f7e",
+        "source_sha_verified_unchanged_before_after_probe": true
+      },
+      "finding": {
+        "id": "supported-prefix-accepted-without-terminal-failure",
+        "component": "check_execution in independent_check.py",
+        "kind": "checker outcome-retention defect; no physical equation or completed-service false acceptance established",
+        "cause": "The checker inferred incomplete status from a short trace but did not require its independently established stopped flag. A clean supported prefix could therefore be relabelled partial_unresolved without any retained stopping transition/cause.",
+        "directly_observed": true,
+        "scope_limit": "The physically computed prefix remained valid. Its claimed stopping outcome was not. The forged result did not claim complete horizon service, and overall primary-unresolved status remains distinct."
+      },
+      "probe": {
+        "working_directory": "{home}/Desktop/SOFTWARE/RESEARCH",
+        "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=demand-flexibility/successors/finite-thermal-policy-v1 {python312} -",
+        "stdin_python": "from pathlib import Path\nfrom copy import deepcopy\nimport hashlib,importlib.util,json\nimport execution\np=Path('demand-flexibility/successors/finite-thermal-policy-v1/independent_check.py');sha=hashlib.sha256(p.read_bytes()).hexdigest();assert sha=='29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501'\nspec=importlib.util.spec_from_file_location('peerchecker',p);checker=importlib.util.module_from_spec(spec);spec.loader.exec_module(checker)\ntestpath=Path('demand-flexibility/successors/finite-thermal-policy-v1/tests/test_execution.py');spec=importlib.util.spec_from_file_location('authored_fixtures',testpath);fixtures=importlib.util.module_from_spec(spec);spec.loader.exec_module(fixtures)\nparent=fixtures.source_case(2,epsilon='0');result=execution.execute(parent,'center','uncapped')\nclean=checker.check_execution(parent,result,expected_core_sha256=execution.SOURCE_SHA256)\ntruncated=deepcopy(result);truncated['trace']=truncated['trace'][:1];last=truncated['trace'][-1]\ntruncated.update(status='partial_unresolved',completion=False,numeric_support=False,strict_path_service=False,summary=None,checkpoint_exact_audits=[],reason=None)\ntruncated['prefix_summary']=execution._summary(truncated['trace'],execution.number(last['temperature_after_c']),execution.interval(last['temperature_after_interval_c']),False,False)\ntry:\n probe=checker.check_execution(parent,truncated,expected_core_sha256=execution.SOURCE_SHA256)\n mutation={'accepted':True,'status':probe['status'],'physical_steps':probe['physical_steps'],'last_row_status':last['status'],'reason':truncated['reason']}\nexcept Exception as exc:mutation={'accepted':False,'error':type(exc).__name__+': '+str(exc)}\nassert hashlib.sha256(p.read_bytes()).hexdigest()==sha\nprint(json.dumps({'checker_sha256':sha,'clean':{'status':clean['status'],'physical_steps':clean['physical_steps']},'truncated_supported_prefix':mutation},sort_keys=True))\n",
+        "fixture": "Authored source_case(2,epsilon='0'), center path, uncapped arm; manual source intervals from authored unit fixtures. No parent solver import.",
+        "mutation": "Deepcopy completed result, retain first supported row only, clear checkpoint audits/full summary, set partial status/false gates/reasonNone, and compute truthful prefix totals from retained row.",
+        "alias_note": "The operation truncates the copied trace list and does not mutate shared source/kernel fields. No alias-dependent rejection or JSON-roundtrip execution is claimed for this probe.",
+        "exit_code": 0,
+        "stdout": {
+          "checker_sha256": "29ccf688a1d475e7b1855ba6a19334bf62d09dab2e93baab85104c25ff170501",
+          "clean": {
+            "physical_steps": 2,
+            "status": "completed"
+          },
+          "truncated_supported_prefix": {
+            "accepted": true,
+            "last_row_status": "step_supported",
+            "physical_steps": 1,
+            "reason": null,
+            "status": "partial_unresolved"
+          }
+        },
+        "stderr": ""
+      },
+      "other_review": {
+        "control_aux": "Declared100 off/midpoint/fallback reconstruction, actual positive-heat auxiliary branch and exact cap checks read consistent with the primary.",
+        "cumulative_and_energy": "True Taylor130 trajectories and physical interval energy are checked separately from declared100 state and numerical point64 energy; no false numerical-point membership in physical energy intervals is required.",
+        "remaining_material_findings": []
+      },
+      "resolution_pending": "Checker owner has supplied a corrected candidate; a separate closure receipt will retain the same clean-plus-truncated probe result against its exact hash.",
+      "limits": [
+        "Prospective authored software peer review only; no registered576 execution or empirical/physical claim.",
+        "Do not reinterpret the malformed partial acceptance as an observed full-horizon energy or service failure."
+      ]
+    }
+  }
+]

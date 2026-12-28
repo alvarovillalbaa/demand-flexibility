@@ -1,0 +1,68 @@
+{
+  "schema_version": "en05/workplace-ev-asymmetric-cap-verification/v1",
+  "study": "en05/workplace-ev-asymmetric-cap/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.7910/DVN/NFPQLW",
+    "version": "1.0",
+    "license": "CC0-1.0",
+    "parent_receipt_sha256": "29c319dc860aa47d87fe1cf486f105258653f7cb7cdd1dec757e3728dd62f49f",
+    "original_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+    "archival_tsv_sha256": "f5a5d4cbce295f3b093e77b608d237e41d3bb509832e088cab64072d9d1f9d3e",
+    "source_rows": 3395,
+    "eligible_site_days": 414,
+    "eligible_sessions": 1021,
+    "retained": "Aggregate results and verification counts",
+    "temporary_source_copies_removed": true
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "759f46c80fa37b506b73dab1f11c2906f7371cdd73e4bec744b4ff5baef971c6"
+  },
+  "analytical_certificates": {
+    "site_day_and_rate_roles": 828,
+    "enumerated_session_subsets": 6556,
+    "zero_feasible_frontiers": 447,
+    "verified_frontier_vertices": 901,
+    "verified_frontier_linear_segments": 454,
+    "exact_axis_flow_checks": 5107,
+    "strict_cut_checks": 3926,
+    "intrinsic_zero_infeasibility_checks": 381
+  },
+  "independent_piecewise_inverse": {
+    "status": "PASS",
+    "independent_continuous_scenario_optima": 3312,
+    "independent_uniform_and_zero_event_roles": 828
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files": 29,
+    "gitless_bytes_excluding_external_inputs": 81538,
+    "refused_socket_and_dns_probes": 2,
+    "study_and_first_attempt_byte_identical": true,
+    "focused_tests_per_interpreter": 4,
+    "rejections": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed CSV"
+    ]
+  },
+  "native": {
+    "unit_tests": 21,
+    "main_cases": 1920,
+    "independent_decimal_intervals": 774144,
+    "fnd01_envelopes": 16,
+    "linked_bundle": "PASS",
+    "contract_tamper_rejections": 4,
+    "verification_read_only": true
+  },
+  "workspace_tests": 18,
+  "git_diff_check": "PASS",
+  "artifacts_sha256": {
+    "successors/workplace-ev-asymmetric-cap-v1/freeze.json": "759f46c80fa37b506b73dab1f11c2906f7371cdd73e4bec744b4ff5baef971c6",
+    "successors/workplace-ev-asymmetric-cap-v1/results/first-attempt.json": "753d0131729bffbd53be765cd69319ded2f3dc92fb34e7b3a6dc8a5d84be141d",
+    "successors/workplace-ev-asymmetric-cap-v1/results/study.json": "789ec85d5a4e3c8e4327c2a8074c66103a49ad305a2e95978417077f8c393ff8",
+    "docs/results/2026/11-25/workplace-ev-asymmetric-cap-findings.md": "0dccee9edff2a9ca6157e9dabf8d8d8f13d414c5aad200a26fbe9c3e8ba88840"
+  },
+  "scope": "Exact hindsight feasibility on recorded eligible workplace charging windows under modeled EV-only caps. Actual feeder power, other site demand, connector restrictions and field delivery remain unmeasured."
+}

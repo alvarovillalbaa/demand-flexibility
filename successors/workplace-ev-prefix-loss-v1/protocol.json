@@ -1,0 +1,12 @@
+{
+  "study": "en05/workplace-ev-prefix-loss/1.0.0",
+  "parent_receipt_sha256": "b9a33f034be4bc91e38266dd7fed0a1e52398bcea423c4038edb35aa6744488a",
+  "rate_W": 6600,
+  "deadline_advance_s": 900,
+  "cap_placement": "after_only",
+  "scored_days": 398,
+  "horizon_s": 86400,
+  "policies": ["event_aware", "selected_reserve", "eager"],
+  "root_threshold": "The first time after which full-roster unavoidable energy shortfall is strictly greater than its own time-zero minimum.",
+  "scope": "Replay the matched chronology and physical caps of the parent comparison. Freeze each executed prefix and admit all future arrivals only in the hypothetical recovery. Retain aggregate results with no raw session or site-day outputs."
+}

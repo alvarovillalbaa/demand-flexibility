@@ -1,0 +1,606 @@
+{
+  "alternatives_not_additive_assets": true,
+  "cases": [
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.0199",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "control_variable": "heat-pump-and-thermal-store",
+      "epsilon_c": "0.05",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "physical_asset_id": "t2-heating-plant-001"
+    }
+  ],
+  "epsilon_c_values": [
+    "0",
+    "0.0199",
+    "0.02",
+    "0.05"
+  ],
+  "evidence_class": "authored_software_sensitivity",
+  "modes": [
+    "observe_current",
+    "commit_event_heat",
+    "commit_all_heat"
+  ],
+  "new_independent_confirmation": false,
+  "parent_case_order": [
+    "heating-mild-nominal",
+    "heating-mild-box",
+    "heating-cold-nominal",
+    "heating-cold-box",
+    "heating-warm-nominal",
+    "heating-warm-box"
+  ],
+  "physical_measurements": 0,
+  "schema": "en05-causal-thermal-matrix/1.0.0",
+  "source_contract_sha256": "92fcae987e0fef64493245c6a7d01534b3c8638a0c58ccbb4ff1392325b96ed4",
+  "study_id": "EN05-causal-thermal-admission-v1"
+}

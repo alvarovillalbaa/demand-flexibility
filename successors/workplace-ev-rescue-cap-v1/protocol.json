@@ -1,0 +1,11 @@
+{
+  "study": "en05/workplace-ev-rescue-cap/1.0.0",
+  "parent_receipt_sha256": "0dd9721714345a404ac79d4963e128144128e22e83c02f3fd5c55d8d63e904d2",
+  "source_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+  "policies": ["event_aware", "selected_reserve"],
+  "rescue_starts": ["event_end", "event_end_or_first_visible_deficit"],
+  "additional_cap_fractions": ["0", "1/4", "1/2"],
+  "primary": "Exact smallest constant extra post-event feeder cap in watts at the two cuts, or an unrecoverable session under unchanged deadlines and individual rate. Report counts and feasible-power distributions separately by fixed policy and cut.",
+  "cohort": "All 398 source site-days replayed under the exact parent plant and training chronology. Analyze originally feasible days that the executed policy left incomplete. Compare cuts within each policy on its own fixed set of misses.",
+  "privacy": "Retain aggregates only. Keep the pinpoint-verified public source temporarily outside the repository."
+}

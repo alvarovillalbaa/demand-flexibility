@@ -1,0 +1,13 @@
+{
+  "archival_rows_independently_checked": 3395,
+  "attaining_flow_limits": 228,
+  "closed_root_limits": 97,
+  "deadline_flow_solves": 369,
+  "exclusive_expiry_limits": 131,
+  "freeze_sha256": "200646aa39123a78e17c95f6554a2d8c2dfb48f38f7bb32b32cf060b6dc91bf8",
+  "initial_exclusions": 44,
+  "resource_clocks_checked": 272,
+  "status": "PASS",
+  "strict_affine_cuts": 97,
+  "study_sha256": "6f26cd9e6c7c92218b2aedcc8ebd410d87769ac8c900baf6087011721fdc9e5f"
+}

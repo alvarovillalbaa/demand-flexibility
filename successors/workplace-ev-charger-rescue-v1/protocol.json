@@ -1,0 +1,13 @@
+{
+  "study": "en05/workplace-ev-charger-rescue/1.0.0",
+  "restored_clock_receipt_sha256": "3b624d77e153f1873cf16d452eaa4a3ae3bcef9e13da26011e993c0581fc41f6",
+  "source_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+  "cuts": ["event_end", "fixed_15_minute_delay", "visible_warning"],
+  "fixed_delay_s": 900,
+  "restorations_s": [0, 300, 600, 900],
+  "extra_feeder_fractions": ["0", "1/4", "1/2", "unlimited"],
+  "charger_checkpoints_W": [6600, 7260, 8250, 9900],
+  "primary": "At each registered cut, uniform deadline restoration and feeder cap, find the exact smallest common individual charger limit that can complete all remaining session energy on each missed site-day. Classify no finite solution by an unavailable restored window or inadequate aggregate feeder capacity at unlimited individual power.",
+  "controls": "Keep all 398 scored site-days and the same originally feasible missed cohorts of 11 and 6. At 6600 W, all 96 aggregate count cells must reproduce the restored-window clock result at the same cuts. Independent source grouping and controller reconstruction verify each attainable threshold or physical model exclusion.",
+  "privacy": "Use a temporary byte-exact public CSV. Retain only aggregate power, time and counts, with no row, user, site-day or station identifiers."
+}

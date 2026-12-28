@@ -1,0 +1,9 @@
+{
+  "study": "en05/ev-thermal-rebound/1.0.1-refinement",
+  "registration": "The first study is complete and immutable. Its unresolved day roles are known. Freeze this supplementary proof before attempting any additional sign decision.",
+  "base_freeze_sha256": "72987f110e8211589694fc250aacd8ce467bbedfb729c59117cb676b7e630edc",
+  "base_study_sha256": "cce08be3f3a8489f17adfd6a9ed4ea3f380f06d644b30269cb20b13ea40b60fe",
+  "maximum_depth": 14,
+  "scope": "Revisit unresolved leaves only on day roles whose overall rise or nonincrease is unresolved. Keep all original conclusions and interval records. No modifications to the meter roster, charging schedules, proxy or base results.",
+  "method": "Each candidate endpoint polynomial may have a different dominating baseline endpoint. Require nonnegative Bernstein differences for every candidate and store the chosen baseline index per endpoint. Alternatively, store an exact peak increase at a dyadic midpoint as a counterexample. Refine undecided subintervals through depth fourteen. Validate dominance by dyadic subdivision of the original Bernstein basis, independent of the direct translated-power construction. Verify any witness increase by the periodic recurrence."
+}

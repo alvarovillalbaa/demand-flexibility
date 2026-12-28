@@ -1,0 +1,11 @@
+{
+  "study": "en05/thermal-recovery-deadline/1.0.0",
+  "offer_receipt_sha256": "487848eb4321177fc838ccf4aeb571e389fa2c3fef28c18d63b911f3c03d2e35",
+  "offer_method_freeze_sha256": "8d17f6b3aad348beda9e5fbaa4e4f2217b7ecc02dfc9f9a1cf2c61c95a3412f8",
+  "deadlines_after_event_hours": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+  "boundary": "Use all three admitted EN-05 heating offers and their pinned EN-04 producer. Fix the treatment commands through event end. Retain a constant zone target with the exact heat needed at that target, match the baseline store at the selected deadline, and then reuse all remaining baseline commands. Canonicalize archived store endpoints to the nearest 1e-9 kWh before solving. Recheck full paths with original response tolerances.",
+  "physics": "Continuously modulate heat-pump output and store charge or discharge at the registered hourly actions, equipment limits, COP map and storage decay. Keep the original 0.02 kW controls and active pump/fan auxiliaries. Verify the heat pump can span every useful-heating-plus-charge command by itself; resistive backup adds no feasible least-power command in that domain.",
+  "primary": "For every deadline compute the exact minimum nonnegative margin above same-hour baseline electricity, and the exact minimum absolute constant electrical peak up to that deadline. Keep equipment, inventory and full thermal service, an attaining witness and a lower certificate. Report 1, 2, 6, 12 and 24 h values and the change in archived inventory mismatches. Compare each attaining trajectory's recovery-period energy against the frozen offers as a descriptive diagnostic.",
+  "audit": "Read the numeric input independently, reconstruct COP and targets, propagate feasible stock backward, prove the lower certificate with an active power or exact weighted stock interval, and replay all full trajectories through the existing EN-05 independent plant simulator.",
+  "limits": "Three authored weather histories, fixed heating offer and exact future forcing. The adaptation replans after a known event; it does not change the earlier dispatch. Exact results apply to the stated continuous hourly model, not hardware, tariffs, minimum cycling, synchronization below one hour, or unobserved weather."
+}

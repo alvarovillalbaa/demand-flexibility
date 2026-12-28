@@ -1,0 +1,41 @@
+{
+  "development_evidence_sha256": {
+    "docs/results/2026/11-16/thermal-transition-admission-development.md": "2038ec5b4dc403db965ccc71bc7e4b85313d90e01167e7b74ccd53a71671648f",
+    "docs/results/2026/11-17/thermal-transition-admission-pre-freeze-review.md": "751879c8ce759bf80018be39e9c7db9ddd6171d2e0982426167b87496d413c15"
+  },
+  "files": {
+    "README.md": "4fdbdddb86a0b7571913ea60161c653eb47ef7f7934eaf4b1dcbc6a817d2e1ed",
+    "protocol.json": "282412b4c4ceca40430cc2344d2203db61f12932f88900a280524336963c5721",
+    "source-contract.json": "679c9238eab78a15a5fdb78516a5c9ed7b476d6a85729023325e890fdaf898bd",
+    "study.py": "ce88b852beca6ea5b5cf40a9299f8b8d6d80b893b350d7f2c9241cfbd12efe57",
+    "tests/fixtures/one-hour-development-admission.json": "04fecdc8782cb62595e6ca2bf5aa73acb94332779ae3f5a8c3959cb79ba2683b",
+    "tests/test_admission.py": "6e2b850b3776de52b7b449bf999910ffa62fcbd90980c96586075d1343be766e",
+    "thermal_admission.py": "d0ea1162202ad25c0fd1dcce74d99b1e1edddac36c70e75bdffc0519483972fd"
+  },
+  "frozen_at_utc": "2026-11-16T23:44:04.355603Z",
+  "input_registration": "No upstream graph, downstream raw/canonical input seal or main admission captured at this seal. An exclusive input seal with separately trusted canonical SHA is required only after all3stage freezes and EN04 firstgraph confirmation.",
+  "local_date": "2026-11-17",
+  "local_timezone": "Europe/Madrid",
+  "owner": "EN-05",
+  "preservation": "Original and earlier successor source/freezes/outcomes remain unchanged; all invalid edge attempts and prior failed development evidence are retained.",
+  "protocol_canonical_sha256": "ee2719989fe234280f18f0cb2b3100599fb3f6d68c71ac78b25f4f47b5e6a11a",
+  "readme_chronology": "Frozen README records pre-freeze development; this freeze and subsequent dated receipts record later source sealing/capture chronology without editing frozen documentation.",
+  "registration": "Coordinated three-stage computational source/protocol seal after exposed analytic tests and root source/equation review, before first registered EN04 fullgraph capture or EN05 input registration/admission. Not external preregistration or new empirical evidence.",
+  "related_source_files_sha256": {
+    "EN-03": {
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/freeze.json": "44110ad78fe79cdfb466379d5e52c0eb487df09db7a1ced06dee5d635cd43979",
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/input-contract.json": "2d83744cb548557defbb26908a1e5d3f126db6e99364c088f4364a42fd16466e",
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/optimizer.py": "567a325d9f558781795fa1d33488adad2b4d5d7f6d2702e8a63b65aca7923e7a",
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/protocol.json": "fdca0c8d758a03232a447f77bc41e2b52b31064454b36c100a40ed39c79a208c",
+      "energy-orchestration/successors/joint-thermal-dispatch-v1/study.py": "87159aa0b0aeab782e458b72c58a61aac94e11619183297b1a9d51c636bba060"
+    },
+    "EN-04": {
+      "thermal-efficiency/successors/thermal-transition-graph-v1/protocol.json": "e34d774394ea45edc7f7deb6c968e134ef586ca9978a4cd7d6174d63fa54ab6b",
+      "thermal-efficiency/successors/thermal-transition-graph-v1/thermal_graph.py": "123bfb16d25d5a0bba9068183d55c1fc127a300f14e5cc47a5d97d141a3f2761"
+    }
+  },
+  "review": "Root review accepted independent source-operation RC branch correction plus separate algebraic/RC conservation checks;16 focused tests pass. Prior21 unit tests and retained1920-row original verifier passed separately.",
+  "schema": "en05-thermal-transition-admission-freeze/1.0.0",
+  "source_contract_sha256": "679c9238eab78a15a5fdb78516a5c9ed7b476d6a85729023325e890fdaf898bd",
+  "storage": "Root reports current StorageGuard6.6GiB vs30GiB reserve; no copied export/install/large acquisition authorized or performed. Root gate evidence docs/results/2026/11-17/joint-thermal-storage-gate.json."
+}

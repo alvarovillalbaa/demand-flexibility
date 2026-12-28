@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "14e21b78dfecae7e964f980e2cd8a36683b05ff247dbb0ddcf804e86c9695f39",
+    "independent.py": "a808ca6c674b286f4f2693ae72c040b5f5f789a41062e5764a9a11ed5115fd40",
+    "policy.py": "d3cdb06cad209257560e34593cc3e72fbb485f01b21c49e4efb6fe60a04fdece",
+    "protocol.json": "2f8b14e763e856f12af498e917b0308aaddc9aab821213dc4146df0f9d889dae",
+    "run.py": "bf60095c115512fcd765ab51dcbd75a218d1de4846718d82584dd431af42d7f3",
+    "tests/test_policy.py": "df7ac98bfb8a16f491592a761c7474a37e9bb51a3ed27eb405508181fcb869d3"
+  },
+  "recorded_at": "2026-11-25T05:20:34.334631+00:00",
+  "version": "en05/causal-ev-shift/1.0.0"
+}

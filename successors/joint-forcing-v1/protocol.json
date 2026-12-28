@@ -1,0 +1,23 @@
+{
+  "version": "en05/joint-forcing/1.0.0",
+  "question": "How do concurrent indoor-controller reports of outdoor temperature and internal gains trade measurement error, and can two signals rescue cases excluded with either signal alone?",
+  "registration": "Exploratory reuse of the 576-role synthetic thermal cohort and the 25 single-signal threshold results. Freeze before calculating the joint-error candidates.",
+  "source_files_sha256": {
+    "successors/forcing-threshold-v1/freeze.json": "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+    "successors/forcing-threshold-v1/protocol.json": "303e396933a3d84cab0734c0cb2e7e2438bc9f6eef804c69a71d2ec1b663734d",
+    "successors/forcing-threshold-v1/results/study.json": "b16672ef0f07a2bca7556a04d75276ddac4491786ec4a8ac2255dc64f6e482e5",
+    "successors/forcing-threshold-v1/results/audit.json": "e7fbe2657a3c0bb8bc63d26d931f7c663ab129009afb246d6513e3aa0b7a500c",
+    "successors/forcing-lattice-obstruction-v1/freeze.json": "6f8b1921d44ee9a830ea5cfeffd5516c6bc759f1312f0ec8c122ad28078c9c91",
+    "successors/forcing-lattice-obstruction-v1/results/analysis.json": "df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5"
+  },
+  "source_roles": 576,
+  "transferred_threshold_roles": 25,
+  "remaining_numeric_roles": 6,
+  "report_geometry": "Two independently bounded scalar errors, concurrent before the selected command in originally committed quarters. Each error fraction is relative to its own source halfwidth. All registered forcing rectangles have equal heat-equivalent halfwidths.",
+  "comparison_sums": ["0", "1/2", "1"],
+  "allocation_paths": ["best_outdoor", "equal", "worst_outdoor"],
+  "sum_grid_denominator": 4096,
+  "state_bits": 128,
+  "decoder_errors_K": ["0", "1/1048576"],
+  "limits": "Synthetic one-zone RC model with the original heat lattice, caps, service bands and exact information in other quarters. Measurements, installed performance and operating authority require separate evidence."
+}

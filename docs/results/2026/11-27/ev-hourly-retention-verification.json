@@ -1,0 +1,66 @@
+{
+  "study": "en05/ev-hourly-retention/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+    "producer": "energy-orchestration",
+    "producer_hourly_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "meter_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+    "fixed_retention_receipt_sha256": "ccd5195c867546a9a9c53ee69d93c7a48a55c986b207611d3fb29d97e5a6542c",
+    "calendar_roles": 366,
+    "complete_days": 95,
+    "charging_days": 73,
+    "complete_runs": 20
+  },
+  "primary": {
+    "hourly_retention_band": ["5/8", "7/8"],
+    "fixed_retention_repair_closing_counterexamples": ["2016-03-09", "2016-03-10"],
+    "fixed_retention_repair_symmetric_radius_around_three_quarters": {
+      "last_passing": "763/10000",
+      "first_failing": "764/10000",
+      "first_failing_day": "2016-03-09",
+      "boundary": "grid_net"
+    },
+    "hourly_band_repair": {
+      "certified_daily_closings": 95,
+      "peak_certified_by_same_hour_domination": 93,
+      "peak_unresolved_by_same_hour_domination": ["2016-08-13", "2016-08-30"],
+      "closing_counterexample_days_on_full_hourly_domain": 5,
+      "mean_event_reduction_W_rounded": 3.166,
+      "retained_electrical_reference_percent_rounded": 4.348,
+      "selected_fraction_steps_over_1000": {"2016-03-09": 0, "2016-08-13": 244, "2016-08-30": 1000}
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_python": 3,
+    "focused_python_versions": ["3.11.16", "3.12.14"],
+    "independent_meter_projection": true,
+    "sharp_daily_boundary_bounds_and_attainment": 2280,
+    "electrical_service_and_envelope_checks": 8,
+    "refuted_immediate_successor_fractions": 1,
+    "radius_enclosure_checked": true,
+    "gitless_read_paths": 97,
+    "gitless_producer_paths": 4,
+    "gitless_logical_bytes": 19929030,
+    "gitless_byte_exact_replay_python": "3.11.16",
+    "gitless_byte_exact_audit_python": "3.12.14",
+    "gitless_denial_probes": 5,
+    "gitless_tamper_refusals": 4,
+    "native_operator_units": 21,
+    "native_synthetic_scheduled_outcomes": 1920,
+    "native_decimal_asset_intervals": 774144,
+    "native_canonical_receipt_preserved": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71",
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/ev-hourly-retention-v1/freeze.json": "7b517c0b49ba47cb64e91d094c300da1391531db57a8d5bef03bc475c869164c",
+    "successors/ev-hourly-retention-v1/results/first-attempt.json": "11334f777cb44c5214856b14d32f6d3dcdb399c3d1470c1d5580b634a7735ec3",
+    "successors/ev-hourly-retention-v1/results/study.json": "9750a512a1e211e9d9a6f554801193502e7c43fef5c88ffd4f12db3efc59fa7e",
+    "successors/ev-hourly-retention-v1/results/audit.json": "2f1f45dcebe1f254ffe24d693d177ec97f832a8de333171025800138a0d1ee95",
+    "successors/ev-hourly-retention-v1/results/export-manifest.json": "94e12a9e0afdccf9b4bb87ff50874fdd975559b1f11ccef51dafdc439b89dc64",
+    "docs/results/2026/11-27/ev-hourly-retention-findings.md": "0eb171b8867485b35752eb8fb34014cb6aa97eb3f8b2146770bc4cb9face2cd8"
+  },
+  "scope": "Exact closing comparison for the recorded CoSSMic dataset under independently variable shared hourly retention. The repair keeps archived charging directions and a greedy chronological lattice. Peak protection is sufficient where reported. Thermal calibration, unmodeled charging directions, field transfer and operation remain open."
+}

@@ -1,0 +1,28 @@
+{
+  "frozen_at_utc": "2026-11-16T19:56:03.894508+00:00",
+  "original_and_predecessor_outcomes_observed": true,
+  "owner_commit": "1055c50ceedf2396b5554068cf7b9a9626bafc55",
+  "owner_input_files_sha256": {
+    "data/main-cases.json.gz": "4dc760f4bb10380cc718b13050904b5da59eef4d90c12679f0a22e49b7613dc6",
+    "docs/results/2026/11-04/verification.json": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71",
+    "experiments/main-freeze.json": "94e893cdc38bb3655f19dd89160f1a2da1535eca8a3b3d2e6bbfc5c4e5d5f495",
+    "experiments/main-protocol.json": "43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c",
+    "reports/main/analysis.json": "623b68396c03de15e61de087e47cfc203898f156ca99015ea470e01e1450d16d",
+    "results/main/execution.json": "ea9490bc45b38134fb6b5b8338f9b57651fffc945bd5109565c251daaac583ba",
+    "results/main/ledger.json.gz": "454714e34c31ca3aa5336d7712327e7ac58fc6045d07b38db9dc6ccfc1d539d9",
+    "results/main/source.tar.gz": "9bb61d536f8296cf98d930ef1665336697583e8779daa990ac2632a871a965b0"
+  },
+  "predecessor_archive_sha256": "e82b0ce83b156589ba0b899cf8823595bb89a5705745bdc72cb51d99f12287de",
+  "predecessor_freeze_sha256": "39cbab4f6865924ed8541a9cfef2bcb066536cebdfd30389a068b21b304784dd",
+  "protocol_id": "en05-complete-analysis-v1.0.1-all-stress-reference-consistency",
+  "schema_version": "en05-complete-analysis/1.0.1",
+  "scope": "Same arithmetic thresholds/physical outcomes; move reference consistency checks to all registered stresses. Preserve first source/evidence and all original repository freezes.",
+  "stage": "exploratory correction after original andfirstsuccessor outcomes; not external preregistration",
+  "successor_files_sha256": {
+    "audit.py": "d29dd4719675868eea04e0ebb578a4e153f79f8bb90ca500cfd476fa978d5aaa",
+    "protocol-v1.0.1.json": "056d65cb6987f29a863c9c559d119fa8f9a904967c27c36085eecc5b2a85ba8f",
+    "protocol.json": "e368f1eca8dd529c62315212a7ca9b79db7ad235e2ccc39497e87224c4abdb89",
+    "src/complete_flex_analysis_v1.py": "3491d70b67e5c501c64501a929150d0913b6bc01fb73d1383a7440144fd8038b",
+    "tests/test_primary_analysis.py": "faa0ade5c1b2bbe078ff65254facde1be3b127da088b9c31a2f385fbccc77a14"
+  }
+}

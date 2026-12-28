@@ -1,0 +1,9 @@
+{
+  "accessed_on": "2026-11-19",
+  "sources": [
+    {"url":"https://isa-afp.org/entries/Hermite_Lindemann.html","inspected":"Manuel Eberl entry abstract and stated Baker-form corollary:exponentials of distinct algebraic arguments have no nontrivial algebraic-coefficient linear relation. No local Isabelle session or proof-source build was performed."},
+    {"url":"https://arxiv.org/abs/2306.14352v2","inspected":"Sever Angel Popescu author abstract states linear independence over algebraic numbers for exponentials of distinct algebraic numbers. Abstract only;full proof not read or reproduced."}
+  ],
+  "own_application": "Derive arbitrary finite positive rational-partition RC endpoint normal form and exact-hold/information/cap feasibility consequences. Existing formalization does not formally verify this application,program or thermal model.",
+  "new_measurements": 0
+}

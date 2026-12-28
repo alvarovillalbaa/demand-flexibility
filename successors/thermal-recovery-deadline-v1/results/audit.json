@@ -1,0 +1,9 @@
+{
+  "deadline_caps_certified": 144,
+  "hourly_physics_steps_checked": 6912,
+  "largest_deadline_stock_residual_kWh_th": 4.440892098500626e-15,
+  "largest_power_residual_kW": 8.881784197001252e-16,
+  "status": "PASS",
+  "study_sha256": "e8a433e6a5d8ae0f173666f202b41d63402753dbfd621cbbc480fa0f05695684",
+  "whole_trajectories_replayed": 144
+}

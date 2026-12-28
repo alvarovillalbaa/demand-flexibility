@@ -1,0 +1,41 @@
+{
+  "owner_files": {
+    "AGENTS.md": "deee365106600f82e9e2e3abc6ec047a166c6ceeed6cf174b9d41cd7d7e63dad",
+    "docs/references/model.md": "3fac988d77e7794bb0192b07c0745325ab282c71884fa3c11c6c5594d5348185",
+    "docs/results/2026/11-17/finite-thermal-policy-v1-preparation.md": "cfab66ae8f803bf115337962162a26266194522506d5835ef644fe1d8294f9b6",
+    "docs/sources/EN-05-demand-flexibility.md": "6ac085e8cab2c5e7780272cc09b6d680f0d3f1f72cf084747e01129fd492ecb5",
+    "experiments/main-protocol.json": "43c42c7cf3327ac7d95e827d7eafda56838e7a4738a4d9eaadbd530d0870270c",
+    "successors/finite-thermal-policy-v1/freeze.json": "d75db26324bb782430f264e64fcb4935b86a97a3cd169c61cbf16fddd21703c0",
+    "successors/finite-thermal-policy-v1/protocol.json": "8e9b0afb9f9c9e014adf42d4e66170246121ac59e7d6c5d3848c3e247d515eff",
+    "successors/finite-thermal-policy-v1/reference.md": "d04ea7301f70b61dbe49a93db4206e8f70ca216804feeab75f37f4a06838548a",
+    "successors/finite-thermal-policy-v1/source-contract.json": "0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c"
+  },
+  "scope": "Data-only72contract source intake and a separate rational-command structural theorem. No frozen controller/plant execution,cap search,registered576slot capture or EN04write.",
+  "workspace_files": {
+    "demand-flexibility/successors/causal-thermal-admission-v1/README.md": "5a4cdc02f02b0a56a56289ac08ce3e3469b0c24534a048275934d38cee5b8d47",
+    "demand-flexibility/successors/causal-thermal-admission-v1/admission.py": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+    "demand-flexibility/successors/causal-thermal-admission-v1/freeze.json": "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+    "demand-flexibility/successors/causal-thermal-admission-v1/independent_check.py": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+    "demand-flexibility/successors/causal-thermal-admission-v1/matrix.json": "4555cbd14a2efb788db73f0d35fa0ef77307fdc8cbf112df105424936bda0e3d",
+    "demand-flexibility/successors/causal-thermal-admission-v1/protocol.json": "cfdd02a599320c52d74e3cc09c35237bb3545ba312a8dfc0b54964353a1f7549",
+    "demand-flexibility/successors/causal-thermal-admission-v1/reference.md": "a1a9f7fd46f9861e50e1dff5c9dc089971db53fdbe79f49bdeb9491d1a6e1a47",
+    "demand-flexibility/successors/causal-thermal-admission-v1/results/independent.json": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7",
+    "demand-flexibility/successors/causal-thermal-admission-v1/results/study.json.gz": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432",
+    "demand-flexibility/successors/causal-thermal-admission-v1/source-contract.json": "92fcae987e0fef64493245c6a7d01534b3c8638a0c58ccbb4ff1392325b96ed4",
+    "demand-flexibility/successors/causal-thermal-admission-v1/study.py": "4e32f456e08d1006bdae3db6e731ad0d9c65d86a90eb0d942033eeccd098beab",
+    "demand-flexibility/successors/causal-thermal-admission-v1/tests/test_admission.py": "97cf81612563516b44e388bf74922cdc4f3984553793d2bbc53e43aff6c9b2cb",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/README.md": "431a963ee407d54b7503827b4950ae0e4c24ba06853aba2fdaa14bc8bc2b5ce5",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/card.json": "8f35b5508d5d94ffd24b222c56bafd50212af0e4843ad00b0903bac1900586bb",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/causal_zone.py": "d91aeb6194f9786b935b80b283d391334a7749ce8c388a0addaadc238d321d16",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/freeze.json": "ddf882639d47f412a5c46971a33953bce61e10ee3919df14bdc4b3409f579323",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/independent_check.py": "2364f63dbf2d51b910bd0f0b9d6d3ee94ae345b4c053b39ad1625e93a9b23b12",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/matrix.json": "5bc3b4c391df6ae18dee3ff856c196e4aef0d96418cdd7bf175fea3b535ba3de",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/protocol.json": "da33d11e7c9c16263d49f376a186c61f14735f4c7ec159e804f1a13ac4534656",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/reference.md": "03475e1bcf984c779b12bf9f435d4eace85d03ce09597d5b6ba930a6952f4ea2",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/results/independent.json": "5e54e7f78e3a655f994e6b8cdd73fbd034caccb421c86f2bde9cc14c67e126a3",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/results/study.json.gz": "a09071d76b06314e6cfb1492142ca9bb2e6995aeef0acc73f22ac1bcc9fab01b",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/study.py": "e8084a4fee282a5d97674f5b770d192e118e285e78d6bade6fcacfe9bbfaa7fd",
+    "thermal-efficiency/successors/causal-zone-envelope-v1/tests/test_causal_zone.py": "e5842ba9094287481f5cf652858b82603cfbd93830d80f98f5bc2941a7dad17f",
+    "thermal-efficiency/successors/thermal-response-exchange-v1/results/producer.json": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0"
+  }
+}

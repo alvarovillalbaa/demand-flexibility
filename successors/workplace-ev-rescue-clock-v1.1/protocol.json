@@ -1,0 +1,7 @@
+{
+  "study": "en05/workplace-ev-rescue-clock/1.1.0",
+  "parent_freeze_sha256": "200646aa39123a78e17c95f6554a2d8c2dfb48f38f7bb32b32cf060b6dc91bf8",
+  "parent_study_sha256": "6f26cd9e6c7c92218b2aedcc8ebd410d87769ac8c900baf6087011721fdc9e5f",
+  "expiry": "Permit restoration after the modeled shortened end while past delivery remains fixed and the restored end is still in the future.",
+  "privacy": "Aggregate timing and counts only. No per-session rows or site-day identities."
+}

@@ -1,0 +1,834 @@
+[
+  {
+    "source": "docs/results/2026/11-25/causal-ev-shift-development.json",
+    "original_sha256": "2458734e946488112b405f60c0aefdbd99192daab1a09e1aacf3a7abfc82805a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/causal-ev-shift-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/causal-ev-shift-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/causal-ev-shift-first.json",
+    "original_sha256": "112b65b59c5c887f42b5e62bc7387c2ae30371144278a5d2e0590463ccf1e5d5",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/causal-ev-shift-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "86261581f155824e02cfa9329dcbd0bcb2184560cbcc84bcee8561bfa53f4aeb"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"scheduled_days\": 366, \"analyzed\": 73, \"sessions\": 103, \"oracle_event_opportunity_days\": 13, \"days_with_prior_complete_profile\": 72, \"policy_day_roles\": 292, \"checked_plan_hours\": 596, \"unavailable\": 271, \"no_charge\": 14, \"boundary_censored\": 8}, \"scientific_sha256\": {\"study\": \"e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc\", \"audit\": \"9b8e2121b1d8666142cd83bf317dae3da664371b8f8fabf6c3cdc8d2bf1398ca\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/causal-ev-shift-native.json",
+    "original_sha256": "f8f50e7f2b178d899b0fc2d0c98c89e8fdb7b75b7b6a2b5efea7b14d4e71d60d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 2.369s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 2.237s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "{workspace}/docs/results/2026/11-19/verify_rational_recovery_native.py"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"historical_receipt_hash_bytes_mtime_preserved\": true, \"historical_receipt_sha256\": \"4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71\", \"native_receipt\": {\"all_failures_retained\": true, \"duplicate_disturbance_trajectories\": 0, \"energy_sign_and_rebound_identity\": \"PASS\", \"gate\": 0.001, \"heldout_mix_days\": 36, \"independent_decimal_asset_intervals\": 774144, \"independent_event_days\": 60, \"maximum_normalized_decimal_residual\": 2.32e-14, \"nominal_service_constraints\": \"PASS\", \"paired_baseline_and_exogenous_realizations\": \"PASS\", \"scheduled\": 1920, \"service_failures_by_arm\": {\"intertemporal\": 20, \"no_intervention\": 12, \"pointwise\": 12, \"rule\": 12}}, \"status\": \"PASS\", \"unmodified_writing_CLI_executed\": false, \"writer_calls\": [{\"path\": \"docs/results/2026/11-04/verification.json\", \"receipt_equal\": true}]}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/causal-ev-shift-python311.json",
+    "original_sha256": "673f5837200bac9834d7b2417352e4e55241b6c41934a8479a20905fe24cdd56",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/causal-ev-shift-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "86261581f155824e02cfa9329dcbd0bcb2184560cbcc84bcee8561bfa53f4aeb"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"scheduled_days\": 366, \"analyzed\": 73, \"sessions\": 103, \"oracle_event_opportunity_days\": 13, \"days_with_prior_complete_profile\": 72, \"policy_day_roles\": 292, \"checked_plan_hours\": 596, \"unavailable\": 271, \"no_charge\": 14, \"boundary_censored\": 8}, \"scientific_sha256\": {\"study\": \"e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc\", \"audit\": \"9b8e2121b1d8666142cd83bf317dae3da664371b8f8fabf6c3cdc8d2bf1398ca\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/causal-ev-shift-python312.json",
+    "original_sha256": "6f7c7c21c48846aacc6f6e7442d35a9a7b71c0936fbe063241964eddcd213b10",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/demand-flexibility/successors/causal-ev-shift-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "86261581f155824e02cfa9329dcbd0bcb2184560cbcc84bcee8561bfa53f4aeb"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"scheduled_days\": 366, \"analyzed\": 73, \"sessions\": 103, \"oracle_event_opportunity_days\": 13, \"days_with_prior_complete_profile\": 72, \"policy_day_roles\": 292, \"checked_plan_hours\": 596, \"unavailable\": 271, \"no_charge\": 14, \"boundary_censored\": 8}, \"scientific_sha256\": {\"study\": \"e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc\", \"audit\": \"9b8e2121b1d8666142cd83bf317dae3da664371b8f8fabf6c3cdc8d2bf1398ca\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/causal-ev-shift-workspace.json",
+    "original_sha256": "a6c72a6a8d3218c30a3a18ecc4329df46f6c86a852be1818fce99331a560e34f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 4.831s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/forcing-threshold-analytic.json",
+    "original_sha256": "f97f7dde1782abd0074561a74e67b6ead18dc7223e2a1c40c4ec06555767ea79",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/forcing-lattice-obstruction-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/forcing-lattice-obstruction-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.015s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/forcing-lattice-obstruction-v1/analyze.py",
+            "--threshold-freeze-sha256",
+            "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+            "--freeze-sha256",
+            "6f8b1921d44ee9a830ea5cfeffd5516c6bc759f1312f0ec8c122ad28078c9c91",
+            "capture"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"analysis_sha256\":\"df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5\",\"counts\":{\"added_roles\":25,\"included_baseline_13kw\":9,\"quantum_1/10\":3,\"quantum_1/100\":3,\"quantum_1/1000\":3,\"roles_with_lattice_checkpoint_ceiling\":9}}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/forcing-lattice-obstruction-v1/analyze.py",
+            "--threshold-freeze-sha256",
+            "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+            "--freeze-sha256",
+            "6f8b1921d44ee9a830ea5cfeffd5516c6bc759f1312f0ec8c122ad28078c9c91",
+            "replay",
+            "--analysis-sha256",
+            "df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"analysis_sha256\":\"df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5\",\"counts\":{\"added_roles\":25,\"included_baseline_13kw\":9,\"quantum_1/10\":3,\"quantum_1/100\":3,\"quantum_1/1000\":3,\"roles_with_lattice_checkpoint_ceiling\":9}}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/demand-flexibility/successors/forcing-lattice-obstruction-v1/analyze.py",
+            "--threshold-freeze-sha256",
+            "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+            "--freeze-sha256",
+            "6f8b1921d44ee9a830ea5cfeffd5516c6bc759f1312f0ec8c122ad28078c9c91",
+            "replay",
+            "--analysis-sha256",
+            "df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"analysis_sha256\":\"df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5\",\"counts\":{\"added_roles\":25,\"included_baseline_13kw\":9,\"quantum_1/10\":3,\"quantum_1/100\":3,\"quantum_1/1000\":3,\"roles_with_lattice_checkpoint_ceiling\":9}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/forcing-threshold-development.json",
+    "original_sha256": "16e94abe55e04d43545886a738b92c509a02025e71d1c7f8dac755da1388c000",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/forcing-threshold-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/forcing-threshold-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/forcing-threshold-native.json",
+    "original_sha256": "a46eb6cfb79acebf4a548e627d27d25fac33b949931f7baf771cc3c1978367d3",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 1.990s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 1.554s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "{workspace}/docs/results/2026/11-19/verify_rational_recovery_native.py"
+          ],
+          "cwd": "demand-flexibility",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"historical_receipt_hash_bytes_mtime_preserved\": true, \"historical_receipt_sha256\": \"4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71\", \"native_receipt\": {\"all_failures_retained\": true, \"duplicate_disturbance_trajectories\": 0, \"energy_sign_and_rebound_identity\": \"PASS\", \"gate\": 0.001, \"heldout_mix_days\": 36, \"independent_decimal_asset_intervals\": 774144, \"independent_event_days\": 60, \"maximum_normalized_decimal_residual\": 2.32e-14, \"nominal_service_constraints\": \"PASS\", \"paired_baseline_and_exogenous_realizations\": \"PASS\", \"scheduled\": 1920, \"service_failures_by_arm\": {\"intertemporal\": 20, \"no_intervention\": 12, \"pointwise\": 12, \"rule\": 12}}, \"status\": \"PASS\", \"unmodified_writing_CLI_executed\": false, \"writer_calls\": [{\"path\": \"docs/results/2026/11-04/verification.json\", \"receipt_equal\": true}]}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-development-retry.json",
+    "original_sha256": "b523c47d745c23a39b41b964b16fee5446c904d143b5b2d456b381fa48cc8ae8",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 8.023s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 7.591s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-development.json",
+    "original_sha256": "6b7b4a4c7d8e62d2820c253bb6bf55125e26b19b69e009f742c86de6ebe1b744",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 1,
+          "stderr": "E\n======================================================================\nERROR: setUpClass (test_joint.JointForcingTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/demand-flexibility/successors/joint-forcing-v1/tests/test_joint.py\", line 17, in setUpClass\n    cls.card,cls.profiles,cls.old,cls.exact,cls.thresholds,_,_ = admit(cls.p)\n                                                                 ^^^^^^^^^^^^\n  File \"{workspace}/demand-flexibility/successors/joint-forcing-v1/joint_source.py\", line 42, in admit\n    need(local['status']=='PASS' and local['source_threshold_protocol_sha256']==record.sha(THRESHOLD/'protocol.json'),\n  File \"{workspace}/demand-flexibility/successors/noisy-forcing-v1/record.py\", line 23, in need\n    raise ValueError(message)\nValueError: directed checkpoint obstruction uses the same inputs\n\n----------------------------------------------------------------------\nRan 0 tests in 0.012s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 5,
+          "stderr": "E\n======================================================================\nERROR: setUpClass (test_joint.JointForcingTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"{workspace}/demand-flexibility/successors/joint-forcing-v1/tests/test_joint.py\", line 17, in setUpClass\n    cls.card,cls.profiles,cls.old,cls.exact,cls.thresholds,_,_ = admit(cls.p)\n                                                                 ^^^^^^^^^^^^\n  File \"{workspace}/demand-flexibility/successors/joint-forcing-v1/joint_source.py\", line 42, in admit\n    need(local['status']=='PASS' and local['source_threshold_protocol_sha256']==record.sha(THRESHOLD/'protocol.json'),\n  File \"{workspace}/demand-flexibility/successors/noisy-forcing-v1/record.py\", line 23, in need\n    raise ValueError(message)\nValueError: directed checkpoint obstruction uses the same inputs\n\n----------------------------------------------------------------------\nRan 0 tests in 0.008s\n\nFAILED (errors=1)\n",
+          "stdout": ""
+        }
+      ],
+      "status": "FAIL"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-first.json",
+    "original_sha256": "0dc723701730a16ccc5a1abac8b2717ab9c0277635f90bc68f3c8fe10139f884",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "4fb8285f15c4167579ed277cda3c613c4c83d63cfa6e4e06f995361a2594a7ed"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"equal_quarter_error_certificates\":0,\"exact_both_certificates\":8,\"exact_both_obstructions\":4,\"joint_numeric_probes\":402,\"method_counts\":{\"EXACT_GAIN_CERTIFICATE_TRANSFERS\":85,\"FULL_INFORMATION_REFUSAL_TRANSFERS\":41,\"JOINT_NUMERIC\":6,\"REUSED_EXACT_RECOVERY\":132,\"REUSED_IDENTICAL_INFORMATION\":288,\"UNAVAILABLE_PARENT_CAP\":24},\"source_roles\":576,\"transferred_checkpoint_ceilings\":18,\"transferred_thresholds\":50},\"scientific_sha256\":{\"audit\":\"ea4e2879fd9e713d3c5e9e3cb4a6899a3d0f9ba35e6582c791f4964674084dae\",\"study\":\"1eec2b938db0efa407c8a11c68f5d37c18af2cdd6e8da6e544a4f08ad64c6590\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-native.json",
+    "original_sha256": "1c32d50ec2e434eeaf7af3c2e44ef74594469bd191cd0618e64dfb259c535a66",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.796s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 1.618s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "{workspace}/docs/results/2026/11-19/verify_rational_recovery_native.py"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"historical_receipt_hash_bytes_mtime_preserved\": true, \"historical_receipt_sha256\": \"4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71\", \"native_receipt\": {\"all_failures_retained\": true, \"duplicate_disturbance_trajectories\": 0, \"energy_sign_and_rebound_identity\": \"PASS\", \"gate\": 0.001, \"heldout_mix_days\": 36, \"independent_decimal_asset_intervals\": 774144, \"independent_event_days\": 60, \"maximum_normalized_decimal_residual\": 2.32e-14, \"nominal_service_constraints\": \"PASS\", \"paired_baseline_and_exogenous_realizations\": \"PASS\", \"scheduled\": 1920, \"service_failures_by_arm\": {\"intertemporal\": 20, \"no_intervention\": 12, \"pointwise\": 12, \"rule\": 12}}, \"status\": \"PASS\", \"unmodified_writing_CLI_executed\": false, \"writer_calls\": [{\"path\": \"docs/results/2026/11-04/verification.json\", \"receipt_equal\": true}]}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-python311.json",
+    "original_sha256": "0d6ee51a5f235304c9fb04815a8dee4b8669281547160c6aeb6b30de0fcab448",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "4fb8285f15c4167579ed277cda3c613c4c83d63cfa6e4e06f995361a2594a7ed"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"equal_quarter_error_certificates\":0,\"exact_both_certificates\":8,\"exact_both_obstructions\":4,\"joint_numeric_probes\":402,\"method_counts\":{\"EXACT_GAIN_CERTIFICATE_TRANSFERS\":85,\"FULL_INFORMATION_REFUSAL_TRANSFERS\":41,\"JOINT_NUMERIC\":6,\"REUSED_EXACT_RECOVERY\":132,\"REUSED_IDENTICAL_INFORMATION\":288,\"UNAVAILABLE_PARENT_CAP\":24},\"source_roles\":576,\"transferred_checkpoint_ceilings\":18,\"transferred_thresholds\":50},\"scientific_sha256\":{\"audit\":\"ea4e2879fd9e713d3c5e9e3cb4a6899a3d0f9ba35e6582c791f4964674084dae\",\"study\":\"1eec2b938db0efa407c8a11c68f5d37c18af2cdd6e8da6e544a4f08ad64c6590\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-python312.json",
+    "original_sha256": "725140eef920325f622b9177648b694348001337259100e29e25a418bbfcf3e2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/demand-flexibility/successors/joint-forcing-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "4fb8285f15c4167579ed277cda3c613c4c83d63cfa6e4e06f995361a2594a7ed"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"equal_quarter_error_certificates\":0,\"exact_both_certificates\":8,\"exact_both_obstructions\":4,\"joint_numeric_probes\":402,\"method_counts\":{\"EXACT_GAIN_CERTIFICATE_TRANSFERS\":85,\"FULL_INFORMATION_REFUSAL_TRANSFERS\":41,\"JOINT_NUMERIC\":6,\"REUSED_EXACT_RECOVERY\":132,\"REUSED_IDENTICAL_INFORMATION\":288,\"UNAVAILABLE_PARENT_CAP\":24},\"source_roles\":576,\"transferred_checkpoint_ceilings\":18,\"transferred_thresholds\":50},\"scientific_sha256\":{\"audit\":\"ea4e2879fd9e713d3c5e9e3cb4a6899a3d0f9ba35e6582c791f4964674084dae\",\"study\":\"1eec2b938db0efa407c8a11c68f5d37c18af2cdd6e8da6e544a4f08ad64c6590\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/joint-forcing-workspace.json",
+    "original_sha256": "e95cea0657b51d3d444deff5d886542117d439f81b988869a149bf63f4326d9c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.11/bin/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.731s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-ev-shift-development.json",
+    "original_sha256": "d72ca9b321ac262759503eeb56bb8532c7467071014ac89fae4999c7544ca12e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/metered-ev-shift-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/demand-flexibility/successors/metered-ev-shift-v1/tests"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-ev-shift-first.json",
+    "original_sha256": "eb8fbbdcc7b60c79341468a7aca37ed889f170b30b54df7281086d4e532df062",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/metered-ev-shift-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"scheduled_days\": 366, \"hour_dispositions\": {\"available\": 5985, \"marked_interpolation\": 2798, \"negative_background\": 1}, \"exact_optimization_roles\": 438, \"sessions\": 103, \"charging_in_event_days\": 24, \"analyzed\": 73, \"unavailable\": 271, \"no_charge\": 14, \"boundary_censored\": 8}, \"scientific_sha256\": {\"study\": \"a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1\", \"audit\": \"2bc61ab88731608fed76bfb79f30aeecc77d0bd8dc110a5f1753ebfa9fbce08a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-ev-shift-native.json",
+    "original_sha256": "739c74b3fb9ef24a31fff0992fcf87ce68fb767391681858027c99a0588c5d33",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.654s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.692s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "{workspace}/docs/results/2026/11-19/verify_rational_recovery_native.py"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"historical_receipt_hash_bytes_mtime_preserved\": true, \"historical_receipt_sha256\": \"4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71\", \"native_receipt\": {\"all_failures_retained\": true, \"duplicate_disturbance_trajectories\": 0, \"energy_sign_and_rebound_identity\": \"PASS\", \"gate\": 0.001, \"heldout_mix_days\": 36, \"independent_decimal_asset_intervals\": 774144, \"independent_event_days\": 60, \"maximum_normalized_decimal_residual\": 2.32e-14, \"nominal_service_constraints\": \"PASS\", \"paired_baseline_and_exogenous_realizations\": \"PASS\", \"scheduled\": 1920, \"service_failures_by_arm\": {\"intertemporal\": 20, \"no_intervention\": 12, \"pointwise\": 12, \"rule\": 12}}, \"status\": \"PASS\", \"unmodified_writing_CLI_executed\": false, \"writer_calls\": [{\"path\": \"docs/results/2026/11-04/verification.json\", \"receipt_equal\": true}]}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-ev-shift-python311.json",
+    "original_sha256": "b12b21894a9d32e84bf8a3b785a45b58e706192b6002f89d3c06f89da7df51f5",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/demand-flexibility/successors/metered-ev-shift-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"scheduled_days\": 366, \"hour_dispositions\": {\"available\": 5985, \"marked_interpolation\": 2798, \"negative_background\": 1}, \"exact_optimization_roles\": 438, \"sessions\": 103, \"charging_in_event_days\": 24, \"analyzed\": 73, \"unavailable\": 271, \"no_charge\": 14, \"boundary_censored\": 8}, \"scientific_sha256\": {\"study\": \"a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1\", \"audit\": \"2bc61ab88731608fed76bfb79f30aeecc77d0bd8dc110a5f1753ebfa9fbce08a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-ev-shift-python312.json",
+    "original_sha256": "d34dcbb2d0b8921a7a8330e29fc4f13e63d293feb7a8e35ea80b8b0075ac0200",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/demand-flexibility/successors/metered-ev-shift-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "932cd7e9fbad83a987173078aa399e4da5bb295433ff7e7824b0f21fe691c14d"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"scheduled_days\": 366, \"hour_dispositions\": {\"available\": 5985, \"marked_interpolation\": 2798, \"negative_background\": 1}, \"exact_optimization_roles\": 438, \"sessions\": 103, \"charging_in_event_days\": 24, \"analyzed\": 73, \"unavailable\": 271, \"no_charge\": 14, \"boundary_censored\": 8}, \"scientific_sha256\": {\"study\": \"a2a8d0199e8ea5c758186a451717ce3c3628988ec40982f649dd0be28fb7edf1\", \"audit\": \"2bc61ab88731608fed76bfb79f30aeecc77d0bd8dc110a5f1753ebfa9fbce08a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/metered-ev-shift-workspace.json",
+    "original_sha256": "36ef6d0b907b41aa09a1f4a7a317bb10a9709320f46e2b50c5071c768b66b2b3",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.417s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "demand-flexibility",
+          "pythonpath": "{workspace}/demand-flexibility:{workspace}/demand-flexibility/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "study": "en05/thermal-recovery-local-cap/1.0.0",
+  "headroom_receipt_sha256": "82b3bdb38ff120236f1a2210eaab2119126f0371fcf87cd1c651573957888173",
+  "command": "largest nominal heat command compatible with the deadline upper stock bound",
+  "feedback": "exact opening stock each hour, no feeder announcements or restriction budget",
+  "local_enforcement": "clip heat to the actual hourly electrical cap and supply the balance from storage",
+  "registered_comparison": "every archived minimum or full-power exclusion and every archived plant witness",
+  "witness_energy_outcome": "24-hour electrical use minus informed-policy use on the same tape"
+}

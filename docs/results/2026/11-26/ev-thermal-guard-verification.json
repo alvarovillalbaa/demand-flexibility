@@ -1,0 +1,57 @@
+{
+  "study": "en05/ev-thermal-guard/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+    "producer": "energy-orchestration",
+    "producer_version": "en03/metered-peak-shaving/1.0.0",
+    "producer_hourly_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "source_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+    "carry_receipt_sha256": "dafca3996b088261cd83a338020b0e4a0659bacbc8ce76215679a6fb4473771e",
+    "calendar_days": 366,
+    "complete_runs": 20,
+    "complete_days": 95,
+    "charging_days": 73,
+    "power_boundaries": ["gross", "grid_net"],
+    "retention_per_hour": ["0", "1/4", "1/2", "3/4", "9/10", "99/100", "1"],
+    "event_hour_starts_utc": [16, 17, 18, 19]
+  },
+  "primary": {
+    "mean_event_reduction_W_rounded": {"post_guarded": 72.808, "whole": 0.014, "partial": 6.559},
+    "days_with_event_reduction": {"post_guarded": 13, "whole": 1, "partial": 3},
+    "fraction_of_summed_post_guarded_event_reduction_rounded": {"whole": 0.000188147, "partial": 0.090079398},
+    "partially_applied_schedules": 2,
+    "days_with_increased_daily_peak_or_closing_state_in_either_thermal_arm": 0
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "owner_unit_tests": 21,
+    "focused_tests_per_interpreter": 4,
+    "owner_native_verification": {"scheduled_synthetic_outcomes": 1920, "independent_decimal_asset_intervals": 774144,
+      "maximum_normalized_decimal_residual": 2.32e-14,
+      "preserved_historical_receipt_sha256": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71"},
+    "git_diff_check": "PASS",
+    "independent_audit": {"candidate_electrical_checks": 439, "candidate_fraction_limits": 878,
+      "complete_days": 95, "endpoint_lanes": 2660},
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_files": 75,
+      "logical_source_bytes": 19375106,
+      "source_manifest_sha256": "b2d0faae8cf1b89973368976e08373634fdf5be8fd70d4ed1947744a474ec74c",
+      "source_hash_readback": "PASS",
+      "byte_exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_controls_rejected": ["wrong pin", "changed guard code", "changed carry evidence", "changed EN-03 hourly data",
+        "changed exclusive declaration", "false closing state"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/ev-thermal-guard-v1/freeze.json": "a6c9cf6201d577607f608479c3ca790fe6e30f3aed3fbac1ec35b04e729fd917",
+    "successors/ev-thermal-guard-v1/results/first-attempt.json": "da0794ec78942fa5a429e4519a9145bcb82ea8cec30d9dc63c98cbfacf12ee5c",
+    "successors/ev-thermal-guard-v1/results/study.json": "8a74a1ee2905b46f2b333895a073e17c34633ac54aec2f984523eab53d22d1ae",
+    "docs/results/2026/11-26/ev-thermal-guard-findings.md": "f7db16c7fd9f1ff315436033d12a5a71950be2608aeb47abf720980d7c079bdc"
+  },
+  "scope": "Retrospective daily selection in an archived schedule library. Exact common-opening comparisons at the seven registered retentions. No chronological global optimum, transformer validation or cross-gap certificate."
+}

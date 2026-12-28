@@ -1,0 +1,46 @@
+{
+  "authenticated_vehicle_availability": false,
+  "counts": {
+    "analyzed": 73,
+    "boundary_censored": 8,
+    "checked_plan_hours": 596,
+    "days_with_prior_complete_profile": 72,
+    "no_charge": 14,
+    "oracle_event_opportunity_days": 13,
+    "policy_day_roles": 292,
+    "scheduled_days": 366,
+    "sessions": 103,
+    "unavailable": 271
+  },
+  "files_sha256": {
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-development.json": "2458734e946488112b405f60c0aefdbd99192daab1a09e1aacf3a7abfc82805a",
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-findings.md": "4116135e0f4eb1025e76b7c2c30ae7b92e1e6a2ffc9dd0f8b8766675d32ee190",
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-first.json": "112b65b59c5c887f42b5e62bc7387c2ae30371144278a5d2e0590463ccf1e5d5",
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-native.json": "f8f50e7f2b178d899b0fc2d0c98c89e8fdb7b75b7b6a2b5efea7b14d4e71d60d",
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-python311.json": "673f5837200bac9834d7b2417352e4e55241b6c41934a8479a20905fe24cdd56",
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-python312.json": "6f7c7c21c48846aacc6f6e7442d35a9a7b71c0936fbe063241964eddcd213b10",
+    "demand-flexibility/docs/results/2026/11-25/causal-ev-shift-workspace.json": "a6c72a6a8d3218c30a3a18ecc4329df46f6c86a852be1818fce99331a560e34f",
+    "demand-flexibility/successors/causal-ev-shift-v1/README.md": "14e21b78dfecae7e964f980e2cd8a36683b05ff247dbb0ddcf804e86c9695f39",
+    "demand-flexibility/successors/causal-ev-shift-v1/freeze.json": "86261581f155824e02cfa9329dcbd0bcb2184560cbcc84bcee8561bfa53f4aeb",
+    "demand-flexibility/successors/causal-ev-shift-v1/independent.py": "a808ca6c674b286f4f2693ae72c040b5f5f789a41062e5764a9a11ed5115fd40",
+    "demand-flexibility/successors/causal-ev-shift-v1/policy.py": "d3cdb06cad209257560e34593cc3e72fbb485f01b21c49e4efb6fe60a04fdece",
+    "demand-flexibility/successors/causal-ev-shift-v1/protocol.json": "2f8b14e763e856f12af498e917b0308aaddc9aab821213dc4146df0f9d889dae",
+    "demand-flexibility/successors/causal-ev-shift-v1/results/audit.json": "9b8e2121b1d8666142cd83bf317dae3da664371b8f8fabf6c3cdc8d2bf1398ca",
+    "demand-flexibility/successors/causal-ev-shift-v1/results/first-attempt.json": "a9c934517d59d8044c3625d417ad213aea0284dd939fa919b19073aeaf5f86df",
+    "demand-flexibility/successors/causal-ev-shift-v1/results/study.json": "e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc",
+    "demand-flexibility/successors/causal-ev-shift-v1/run.py": "bf60095c115512fcd765ab51dcbd75a218d1de4846718d82584dd431af42d7f3",
+    "demand-flexibility/successors/causal-ev-shift-v1/tests/test_policy.py": "df7ac98bfb8a16f491592a761c7474a37e9bb51a3ed27eb405508181fcb869d3"
+  },
+  "freeze_sha256": "86261581f155824e02cfa9329dcbd0bcb2184560cbcc84bcee8561bfa53f4aeb",
+  "fresh_installation": false,
+  "metered_profiles": true,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 442,
+  "scientific_sha256": {
+    "audit": "9b8e2121b1d8666142cd83bf317dae3da664371b8f8fabf6c3cdc8d2bf1398ca",
+    "study": "e2cba03ec9b81da2b469ad66505b61427d925d826592f8330040de874b19bbcc"
+  },
+  "status": "PASS"
+}

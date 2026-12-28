@@ -1,0 +1,1112 @@
+{
+  "baseline_information_and_service_nesting_checks": 39372,
+  "case_status_counts": {
+    "certified_bracket": 32,
+    "full_cap_infeasible": 6,
+    "standby_feasible": 34
+  },
+  "cases": [
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:observe_current:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_event_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-nominal:commit_all_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "0.274604949951171875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "0.274604949951171875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "0.274604949951171875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:observe_current:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "0.274604949951171875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "0.274604949951171875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "0.274604949951171875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "0.274604949951171875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:commit_event_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "0.274604949951171875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.2747039794921875"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": null,
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 1,
+      "status": "full_cap_infeasible",
+      "upper_kw": null
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": null,
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 1,
+      "status": "full_cap_infeasible",
+      "upper_kw": null
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "0.304907989501953125",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.30500701904296875"
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "0.304907989501953125",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-mild-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.30500701904296875"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "0.874822998046875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "0.874822998046875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "0.874822998046875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:observe_current:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "0.874822998046875",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_event_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-nominal:commit_all_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "0.874822998046875",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-nominal",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "0.874922027587890625"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "1.037726593017578125",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "1.037726593017578125",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "1.037726593017578125",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:observe_current:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "1.037726593017578125",
+      "mode": "observe_current",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": "1.037726593017578125",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": "1.037726593017578125",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "1.037726593017578125",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:commit_event_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "1.037726593017578125",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.03782562255859375"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": null,
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 1,
+      "status": "full_cap_infeasible",
+      "upper_kw": null
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": null,
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 1,
+      "status": "full_cap_infeasible",
+      "upper_kw": null
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": "1.07367431640625",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.073773345947265625"
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": "1.07367431640625",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-cold-box",
+      "query_count": 19,
+      "status": "certified_bracket",
+      "upper_kw": "1.073773345947265625"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:observe_current:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_event_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-nominal:commit_all_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-nominal",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:observe_current:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "observe_current",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:commit_event_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "commit_event_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0",
+      "epsilon_c": "0",
+      "lower_kw": null,
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 1,
+      "status": "full_cap_infeasible",
+      "upper_kw": null
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "epsilon_c": "0.0199",
+      "lower_kw": null,
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 1,
+      "status": "full_cap_infeasible",
+      "upper_kw": null
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.02",
+      "epsilon_c": "0.02",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.05",
+      "epsilon_c": "0.05",
+      "lower_kw": ".02",
+      "mode": "commit_all_heat",
+      "parent_case_id": "heating-warm-box",
+      "query_count": 2,
+      "status": "standby_feasible",
+      "upper_kw": ".02"
+    }
+  ],
+  "certified_negative_cases": [
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0",
+      "necessary_checkpoint_halfwidth_interval_c": [
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232376745",
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232380675"
+      ],
+      "witness": {
+        "committed": true,
+        "disturbance_width_kw": "0.8",
+        "index": 191,
+        "inner_next_width_c": "0",
+        "inner_width_gate": "fail",
+        "outer_next_width_c": "0",
+        "outer_width_gate": "fail",
+        "required_spread_c": [
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246475349",
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246476135"
+        ]
+      }
+    },
+    {
+      "case_id": "heating-mild-box:commit_all_heat:eps0.0199",
+      "necessary_checkpoint_halfwidth_interval_c": [
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232376745",
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232380675"
+      ],
+      "witness": {
+        "committed": true,
+        "disturbance_width_kw": "0.8",
+        "index": 191,
+        "inner_next_width_c": "0.0398",
+        "inner_width_gate": "fail",
+        "outer_next_width_c": "0.0398",
+        "outer_width_gate": "fail",
+        "required_spread_c": [
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246475349",
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246476135"
+        ]
+      }
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0",
+      "necessary_checkpoint_halfwidth_interval_c": [
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232376745",
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232380675"
+      ],
+      "witness": {
+        "committed": true,
+        "disturbance_width_kw": "0.8",
+        "index": 191,
+        "inner_next_width_c": "0",
+        "inner_width_gate": "fail",
+        "outer_next_width_c": "0",
+        "outer_width_gate": "fail",
+        "required_spread_c": [
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246475349",
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246476135"
+        ]
+      }
+    },
+    {
+      "case_id": "heating-cold-box:commit_all_heat:eps0.0199",
+      "necessary_checkpoint_halfwidth_interval_c": [
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232376745",
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232380675"
+      ],
+      "witness": {
+        "committed": true,
+        "disturbance_width_kw": "0.8",
+        "index": 191,
+        "inner_next_width_c": "0.0398",
+        "inner_width_gate": "fail",
+        "outer_next_width_c": "0.0398",
+        "outer_width_gate": "fail",
+        "required_spread_c": [
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246475349",
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246476135"
+        ]
+      }
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0",
+      "necessary_checkpoint_halfwidth_interval_c": [
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232376745",
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232380675"
+      ],
+      "witness": {
+        "committed": true,
+        "disturbance_width_kw": "0.8",
+        "index": 191,
+        "inner_next_width_c": "0",
+        "inner_width_gate": "fail",
+        "outer_next_width_c": "0",
+        "outer_width_gate": "fail",
+        "required_spread_c": [
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246475349",
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246476135"
+        ]
+      }
+    },
+    {
+      "case_id": "heating-warm-box:commit_all_heat:eps0.0199",
+      "necessary_checkpoint_halfwidth_interval_c": [
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232376745",
+        "0.019900332501663892852188045639926884455841837492325066232242509413704545662509409963568938441232380675"
+      ],
+      "witness": {
+        "committed": true,
+        "disturbance_width_kw": "0.8",
+        "index": 191,
+        "inner_next_width_c": "0.0398",
+        "inner_width_gate": "fail",
+        "outer_next_width_c": "0.0398",
+        "outer_width_gate": "fail",
+        "required_spread_c": [
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246475349",
+          "0.03980066500332778570437609127985376891168367498465013246448501882740909132501881992713787688246476135"
+        ]
+      }
+    }
+  ],
+  "comparison_groups": [
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-mild-nominal"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.0199",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-mild-nominal"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.02",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-mild-nominal"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.05",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-mild-nominal"
+    },
+    {
+      "all_commitment_status": "full_cap_infeasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": null,
+      "epsilon_c": "0",
+      "event_commitment_same_cap_bracket": true,
+      "parent_case_id": "heating-mild-box"
+    },
+    {
+      "all_commitment_status": "full_cap_infeasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": null,
+      "epsilon_c": "0.0199",
+      "event_commitment_same_cap_bracket": true,
+      "parent_case_id": "heating-mild-box"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0.030204010009765625",
+        "0.030402069091796875"
+      ],
+      "epsilon_c": "0.02",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-mild-box"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0.030204010009765625",
+        "0.030402069091796875"
+      ],
+      "epsilon_c": "0.05",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-mild-box"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "-0.000099029541015625",
+        "0.000099029541015625"
+      ],
+      "epsilon_c": "0",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-cold-nominal"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "-0.000099029541015625",
+        "0.000099029541015625"
+      ],
+      "epsilon_c": "0.0199",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-cold-nominal"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "-0.000099029541015625",
+        "0.000099029541015625"
+      ],
+      "epsilon_c": "0.02",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-cold-nominal"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "-0.000099029541015625",
+        "0.000099029541015625"
+      ],
+      "epsilon_c": "0.05",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-cold-nominal"
+    },
+    {
+      "all_commitment_status": "full_cap_infeasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": null,
+      "epsilon_c": "0",
+      "event_commitment_same_cap_bracket": true,
+      "parent_case_id": "heating-cold-box"
+    },
+    {
+      "all_commitment_status": "full_cap_infeasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": null,
+      "epsilon_c": "0.0199",
+      "event_commitment_same_cap_bracket": true,
+      "parent_case_id": "heating-cold-box"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0.03584869384765625",
+        "0.0360467529296875"
+      ],
+      "epsilon_c": "0.02",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-cold-box"
+    },
+    {
+      "all_commitment_status": "certified_bracket",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0.03584869384765625",
+        "0.0360467529296875"
+      ],
+      "epsilon_c": "0.05",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-cold-box"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-warm-nominal"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.0199",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-warm-nominal"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.02",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-warm-nominal"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.05",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-warm-nominal"
+    },
+    {
+      "all_commitment_status": "full_cap_infeasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": null,
+      "epsilon_c": "0",
+      "event_commitment_same_cap_bracket": true,
+      "parent_case_id": "heating-warm-box"
+    },
+    {
+      "all_commitment_status": "full_cap_infeasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": null,
+      "epsilon_c": "0.0199",
+      "event_commitment_same_cap_bracket": true,
+      "parent_case_id": "heating-warm-box"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.02",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-warm-box"
+    },
+    {
+      "all_commitment_status": "standby_feasible",
+      "all_minus_observed_minimum_cap_gap_enclosure_kw": [
+        "0",
+        "0"
+      ],
+      "epsilon_c": "0.05",
+      "event_commitment_same_cap_bracket": true,
+      "gap_support": "Conservative interval from certified endpoints; matching brackets do not prove equal real-valued optima.",
+      "parent_case_id": "heating-warm-box"
+    }
+  ],
+  "event_vs_observed_same_brackets": 24,
+  "full_kernel_nodes_per_enclosure": 193,
+  "full_kernel_width_witnesses_each": 192,
+  "independent_sha256": "3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7",
+  "limits": [
+    "The72variants are alternative model contracts for one physical/control key, not independent devices, samples or additive bids.",
+    "Identical brackets are equality only at the registered cap-search resolution, not a proof of equal exact optima.",
+    "Nonzero checkpoint halfwidth changes service; no energy comparison or new finite-controller delivery was computed.",
+    "The local checkpoint width lower bound is necessary, not sufficient for global feasibility; complete kernels provide the global certificates.",
+    "All statements depend on the authored RC/card/box/current-state observation/HP-first contracts."
+  ],
+  "model_imports_or_reruns": false,
+  "retained_cap_queries": 682,
+  "retained_case_count": 72,
+  "retained_full_kernels": 170,
+  "schema": "en05-causal-thermal-data-only-summary/1.0.0",
+  "status": "PASS_DATA_ONLY_COMPARISONS",
+  "study_gzip_sha256": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432"
+}

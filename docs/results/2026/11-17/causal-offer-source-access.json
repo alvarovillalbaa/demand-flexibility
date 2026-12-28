@@ -1,0 +1,33 @@
+{
+  "local_dataset_or_dependency_installation": false,
+  "new_independent_empirical_confirmation": false,
+  "physical_data_ingested": 0,
+  "purpose": "Primary methodological references for information order and directed exponential arithmetic, not thermal equipment data",
+  "recorded_at": "2026-11-17T04:57:45.445424+00:00",
+  "schema": "en05-causal-thermal-source-access/1.0.0",
+  "sources": [
+    {
+      "status": "tool_open_inaccessible",
+      "substitute": "Author-hosted copy of the same paper, no access barrier bypass",
+      "url": "https://doi.org/10.1007/s10107-003-0454-y"
+    },
+    {
+      "authors": "Ben-Tal, Goryashko, Guslitzer, Nemirovski",
+      "inspected_scope": "Returned opening text through printed page357; used definitions of adjustable/non-adjustable variables and ARC/RC on printed pages351-354. No claim of full-paper review.",
+      "pages": 26,
+      "publication": "Mathematical Programming99,351-376(2004)",
+      "status": "opened_text",
+      "title": "Adjustable robust solutions of uncertain linear programs",
+      "url": "https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf",
+      "used_for": "Information-set/quantifier distinction only; this paper supplies none of the thermal coefficients or study results.",
+      "workspace_PDF_download": false
+    },
+    {
+      "current_document_header": "Python3.12.16 documentation",
+      "runtime_versions_not_inferred_from_document": true,
+      "status": "opened_text",
+      "url": "https://docs.python.org/3.12/library/decimal.html#decimal.Decimal.exp",
+      "used_for": "Documented correctly rounded exponential and adjacent representable decimal values"
+    }
+  ]
+}

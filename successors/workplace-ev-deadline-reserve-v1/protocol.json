@@ -1,0 +1,9 @@
+{
+  "study": "en05/workplace-ev-deadline-reserve/1.0.0",
+  "parent_receipt_sha256": "209d4c5a63819e7ba63af6d13ec7750c7ab262e2bb1419ebcca420b1c38e5297",
+  "deadline_advances_s": [0, 900, 1800, 3600],
+  "reserve_search_ceiling_s": 3600,
+  "reserve_quantiles": [[1, 2], [9, 10]],
+  "privacy": "Only aggregate results, exact source hashes and verification counts persist. Erase task-owned input copies after replay. No public-source rows, identifiers, per-site schedules or cuts in repository artifacts.",
+  "scope": "Use the original publisher CSV at its pinned SHA-256 and the frozen 414-site-day, 1021-session cohort. Keep each energy obligation, arrival, rate, event and day-specific original feeder reference in all comparisons. Advance every recorded window end by the registered delay. Report exact continuous minimum event power, intrinsic service failures and shared-cap service failures separately at both rates and four original headroom placements. Search each original zero-event case for the largest whole-second simultaneous advance to 3600 seconds, reporting right censoring at that ceiling. All figures are retrospective consequences of the modeled windows."
+}

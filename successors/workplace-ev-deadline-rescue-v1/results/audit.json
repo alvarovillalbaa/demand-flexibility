@@ -1,0 +1,16 @@
+{
+  "archival_rows_independently_checked": 3395,
+  "attaining_rescue_flows": 116,
+  "deadline_attaining_flows": 132,
+  "deadline_flow_solves": 203,
+  "deadline_minima_checked": 136,
+  "deadline_strict_lower_cuts": 67,
+  "deadline_upper_exclusions": 4,
+  "fixed_extension_cap_arms": 136,
+  "flow_solves": 179,
+  "freeze_sha256": "fd5cbbaa6682a943378b402e81b06e4febeab4a025bec0b555de0e2edffc8418",
+  "status": "PASS",
+  "strict_cap_lower_cuts": 43,
+  "study_sha256": "284219600a27527442a22e4c646a360ab2a940a8d22c25852cc295348a4febda",
+  "unlimited_feeder_exclusions": 20
+}

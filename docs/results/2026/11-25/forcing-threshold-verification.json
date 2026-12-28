@@ -1,0 +1,68 @@
+{
+  "analytic_checkpoint_counts": {
+    "added_roles": 25,
+    "included_baseline_13kw": 9,
+    "quantum_1/10": 3,
+    "quantum_1/100": 3,
+    "quantum_1/1000": 3,
+    "roles_with_lattice_checkpoint_ceiling": 9
+  },
+  "analytic_sha256": "df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5",
+  "complete_numeric_python_versions": [
+    "3.11"
+  ],
+  "counts": {
+    "bounds": 100,
+    "probes": 1032,
+    "refusal_precedes_spread_upper": 100,
+    "roles_by_cap": {
+      "baseline_13kw": 15,
+      "capped": 10
+    },
+    "source_roles": {
+      "CERTIFIED_FINITE_LATTICE_POLICY": 280,
+      "CERTIFIED_IDEAL_LATTICE_OBSTRUCTION": 247,
+      "PARENT_ROLE_UNAVAILABLE": 24,
+      "added": 25
+    },
+    "wider_than_one_cell": 44
+  },
+  "field_sensor_tolerance_verified": false,
+  "files_sha256": {
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-admitted-python311.json": "b2107ca2898da3ef05ef97c0386654b512c610f049a7603ac780c086d53e071b",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-analysis.json": "6fde2d9925e9be3bcb9ff729eb311ee6e1990c515f535d302e8bc63c45b98c76",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-analytic.json": "f97f7dde1782abd0074561a74e67b6ead18dc7223e2a1c40c4ec06555767ea79",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-development.json": "16e94abe55e04d43545886a738b92c509a02025e71d1c7f8dac755da1388c000",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-findings.md": "3db55ad9211063fee40db57931eca905863bbab8981720264f89e6c28f1f9526",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-native.json": "a46eb6cfb79acebf4a548e627d27d25fac33b949931f7baf771cc3c1978367d3",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-serial-timeout.json": "c864989e2c0ab27f446613f2f770e4c700084bdb1e3e208403f458658d306e18",
+    "demand-flexibility/docs/results/2026/11-25/forcing-threshold-workspace.json": "7c9155cd465fe04224678a2f2db2ec07777746a7548cdcf00d246dc5afb1c293",
+    "demand-flexibility/successors/forcing-lattice-obstruction-v1/README.md": "6668ec633de4056c00f3a4224218d2cf897048938cee2d676d764f6b63d50091",
+    "demand-flexibility/successors/forcing-lattice-obstruction-v1/analyze.py": "cbd274a0e6c6f67782d46e9ac4770bd30edd794fd124a518a759f10753ff28eb",
+    "demand-flexibility/successors/forcing-lattice-obstruction-v1/freeze.json": "6f8b1921d44ee9a830ea5cfeffd5516c6bc759f1312f0ec8c122ad28078c9c91",
+    "demand-flexibility/successors/forcing-lattice-obstruction-v1/results/analysis.json": "df6d5fa4f588f1fc00a8c2d76e9fa8600d93a361ba85944d45a4b2f8114810e5",
+    "demand-flexibility/successors/forcing-lattice-obstruction-v1/results/first-attempt.json": "5113363276134585676e92dce1c1187fa13a3f03f58c72b875768c8d1edcd865",
+    "demand-flexibility/successors/forcing-lattice-obstruction-v1/tests/test_obstruction.py": "e00002f04f75d5bc6682930e636d77c04c2da620f3e6c1664678d8689db2975e",
+    "demand-flexibility/successors/forcing-threshold-v1/README.md": "64d7a6a4b5a25bd2c63191f35e0ccf9b57ca83266bfcb10f5b36b8683bebb461",
+    "demand-flexibility/successors/forcing-threshold-v1/freeze.json": "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+    "demand-flexibility/successors/forcing-threshold-v1/protocol.json": "303e396933a3d84cab0734c0cb2e7e2438bc9f6eef804c69a71d2ec1b663734d",
+    "demand-flexibility/successors/forcing-threshold-v1/results/audit.json": "e7fbe2657a3c0bb8bc63d26d931f7c663ab129009afb246d6513e3aa0b7a500c",
+    "demand-flexibility/successors/forcing-threshold-v1/results/first-attempt.json": "387f445d77ca2fb0cd834ae3dfe2494c85b33d8db94f81786cdc38f93035ca3e",
+    "demand-flexibility/successors/forcing-threshold-v1/results/study.json": "b16672ef0f07a2bca7556a04d75276ddac4491786ec4a8ac2255dc64f6e482e5",
+    "demand-flexibility/successors/forcing-threshold-v1/run.py": "89200cda26cb85b067082cb44690a88faf4b6cdf6bf15d746ee5860249ac5439",
+    "demand-flexibility/successors/forcing-threshold-v1/tests/test_thresholds.py": "8e7f04d5a3f9dbd14f20204604dd98ea0bc17abf6e73dafda8ec58cd39d21d8c",
+    "demand-flexibility/successors/forcing-threshold-v1/thresholds.py": "1250fa138649bc9213d345d5013551fba6be41750bc1f3554002d28564569db4"
+  },
+  "freeze_sha256": "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 379,
+  "scientific_sha256": {
+    "audit": "e7fbe2657a3c0bb8bc63d26d931f7c663ab129009afb246d6513e3aa0b7a500c",
+    "study": "b16672ef0f07a2bca7556a04d75276ddac4491786ec4a8ac2255dc64f6e482e5"
+  },
+  "serial_capture_status": "TIMEOUT",
+  "status": "PASS"
+}

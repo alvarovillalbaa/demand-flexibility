@@ -1,0 +1,266 @@
+{
+  "study": "en05/workplace-ev-recovery-guard/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "4becd026fa16b03f604c03d39ae82970a0095fff0e2bd4719b2f9fb173a0ff09",
+  "source": {
+    "dataset": "https://doi.org/10.7910/DVN/NFPQLW",
+    "original_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+    "original_csv_bytes": 455103,
+    "public_mirror_blob": "e982a32f18fa5767b087d36eb60183ade51cf252",
+    "public_mirror_url": "https://github.com/awais345/Ev_Charging_Stations/blob/master/station_data_dataverse.csv",
+    "verified_transformation": "CRLF restoration matches publisher SHA-256 and original MD5",
+    "temporary_source_copies_removed": true,
+    "parent_receipt": "docs/results/2026/11-27/workplace-ev-arrival-dispatch-verification.json",
+    "parent_receipt_sha256": "b0a988916e6376abbe9431158f553e668d997ed2cf9b5a5c17b3af82fb9bd6e1"
+  },
+  "primary": {
+    "scored_site_days_per_arm": 398,
+    "fixed_fractions": [
+      "0",
+      "1/20",
+      "1/10",
+      "1/5",
+      "3/10",
+      "1/2"
+    ],
+    "after_only_900_s": {
+      "3300": {
+        "fixed": {
+          "0": {
+            "avoidable_service_failure": 3,
+            "complete": 240,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 0,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "807133772312346931713185329737650830800478535777827164047/7268368298359351018673150634674578309906339165161600000",
+            "zero_event_and_complete": 100
+          },
+          "1/10": {
+            "avoidable_service_failure": 3,
+            "complete": 240,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 1,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "807133772312346931713185329737650830800478535777827164047/7268368298359351018673150634674578309906339165161600000",
+            "zero_event_and_complete": 99
+          },
+          "1/2": {
+            "avoidable_service_failure": 3,
+            "complete": 240,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 44,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "37661185963302058563626292907981978262670590853608332961/343576851730529473820522365146517528239486606720000000",
+            "zero_event_and_complete": 56
+          },
+          "1/20": {
+            "avoidable_service_failure": 3,
+            "complete": 240,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 0,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "807133772312346931713185329737650830800478535777827164047/7268368298359351018673150634674578309906339165161600000",
+            "zero_event_and_complete": 100
+          },
+          "1/5": {
+            "avoidable_service_failure": 3,
+            "complete": 240,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 13,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "807133772312346931713185329737650830800478535777827164047/7268368298359351018673150634674578309906339165161600000",
+            "zero_event_and_complete": 87
+          },
+          "3/10": {
+            "avoidable_service_failure": 3,
+            "complete": 240,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 20,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "802319632677590953953861623683535696585824733389696730183/7268368298359351018673150634674578309906339165161600000",
+            "zero_event_and_complete": 80
+          }
+        },
+        "from_history": {
+          "avoidable_service_failure": 3,
+          "complete": 240,
+          "gained_zero_success_vs_zero": 0,
+          "lost_service_vs_zero": 0,
+          "lost_zero_success_vs_zero": 1,
+          "recovered_service_vs_zero": 0,
+          "site_days": 398,
+          "unsupplied_kWh": "806517170105285948675566041575893880871814844743277925383/7268368298359351018673150634674578309906339165161600000",
+          "zero_event_and_complete": 99
+        },
+        "selection_counts": {
+          "0": 259,
+          "1/10": 0,
+          "1/2": 138,
+          "1/20": 0,
+          "1/5": 0,
+          "3/10": 1
+        }
+      },
+      "6600": {
+        "fixed": {
+          "0": {
+            "avoidable_service_failure": 11,
+            "complete": 363,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 0,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "11336276089391107970906497268485739611421598569230159738585206810448469025635484871793/206350661270901527408496183145118413285874751052782688856053022123152746735840000000",
+            "zero_event_and_complete": 196
+          },
+          "1/10": {
+            "avoidable_service_failure": 10,
+            "complete": 364,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 16,
+            "recovered_service_vs_zero": 1,
+            "site_days": 398,
+            "unsupplied_kWh": "210586653757933131272695182189582000296387459332650764604355780632011198972339069/3890905309431130676460921994436002747022665625565111670718519256914942400000000",
+            "zero_event_and_complete": 180
+          },
+          "1/2": {
+            "avoidable_service_failure": 6,
+            "complete": 368,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 130,
+            "recovered_service_vs_zero": 5,
+            "site_days": 398,
+            "unsupplied_kWh": "1153077285653244940159164797807031003746610750287063806314183131965705931/23930756464698433186543655701669568312752619414303893079675926848000000",
+            "zero_event_and_complete": 66
+          },
+          "1/20": {
+            "avoidable_service_failure": 11,
+            "complete": 363,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 9,
+            "recovered_service_vs_zero": 0,
+            "site_days": 398,
+            "unsupplied_kWh": "224995831102029329121240442076193373060181674749175277828619713984803336841710468283659/4127013225418030548169923662902368265717495021055653777121060442463054934716800000000",
+            "zero_event_and_complete": 187
+          },
+          "1/5": {
+            "avoidable_service_failure": 9,
+            "complete": 365,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 52,
+            "recovered_service_vs_zero": 2,
+            "site_days": 398,
+            "unsupplied_kWh": "9663624282314532008007732082527146289156108684544156957762153653748020152621431/181293815667303173057902319325852627178734950946169242742969228689151800000000",
+            "zero_event_and_complete": 144
+          },
+          "3/10": {
+            "avoidable_service_failure": 7,
+            "complete": 367,
+            "gained_zero_success_vs_zero": 0,
+            "lost_service_vs_zero": 0,
+            "lost_zero_success_vs_zero": 81,
+            "recovered_service_vs_zero": 4,
+            "site_days": 398,
+            "unsupplied_kWh": "131157745252997935680702653408682715194192475127882870079006728724936931074791/2531275765053476770306655181844098588281408318547994290502721162347200000000",
+            "zero_event_and_complete": 115
+          }
+        },
+        "from_history": {
+          "avoidable_service_failure": 6,
+          "complete": 368,
+          "gained_zero_success_vs_zero": 0,
+          "lost_service_vs_zero": 0,
+          "lost_zero_success_vs_zero": 37,
+          "recovered_service_vs_zero": 5,
+          "site_days": 398,
+          "unsupplied_kWh": "841277749708432147499386820610877054477565603464697964459239196798147725467/15960505569805114593480053558320820536751992779308089310579067299136000000",
+          "zero_event_and_complete": 159
+        },
+        "selection_counts": {
+          "0": 205,
+          "1/10": 38,
+          "1/2": 154,
+          "1/20": 0,
+          "1/5": 0,
+          "3/10": 1
+        }
+      }
+    }
+  },
+  "checks": {
+    "independent_guard_cap_checks": 110720,
+    "audited_fixed_policy_day_ledgers": 38208,
+    "walk_forward_selections": 6368,
+    "selected_policy_prefix_checks": 9408,
+    "independent_oracle_checks": 6368,
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "external_csv_bytes": 455103,
+      "external_csv_sha256": "5cefedfd1a1526f8f4868aec626a2bb6e8915e1c1d1a45ce3eb958eaeb80c31b",
+      "file_count": 66,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 265988,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "raw_session_data_retained": false,
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented history-selected service count",
+        "changed external CSV"
+      ]
+    },
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "native_unit_tests": 21,
+    "native_main_cases": 1920,
+    "native_independent_decimal_intervals": 774144,
+    "native_fnd01_envelopes": 16,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 4,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/workplace-ev-recovery-guard-v1/freeze.json": "4becd026fa16b03f604c03d39ae82970a0095fff0e2bd4719b2f9fb173a0ff09",
+    "successors/workplace-ev-recovery-guard-v1/results/first-attempt.json": "eae88a6d7e30c8c72769b324fd31b676d04aebda1b3f08926c29670c0cd34c28",
+    "successors/workplace-ev-recovery-guard-v1/results/study.json": "e8a9c046943fc274fac9b0a6868e894654dcea98b4d267d8c4e638194ed6b752",
+    "successors/workplace-ev-recovery-guard-v1/results/audit.json": "18804f51dd42c3fa8cd350ae6508a89bef6fe0a986c59a5ded8c1da9a210ba4e",
+    "successors/workplace-ev-recovery-guard-v1/results/export-manifest.json": "7a34ba244a849eb7af741ea495a2d2a63d44657e63c4beec6eedfbedcc34fece",
+    "docs/results/2026/11-27/workplace-ev-recovery-guard-findings.md": "f4d2e167830260d85dc721a6c07ba74677e377f785dcb58b5cabc03205acb0e6"
+  },
+  "evidence_boundary": "Retrospective causal execution with modeled caps and both required energy and closure known at arrival. Uses the same archived days. Live requests, physical equipment and delivery remain unverified."
+}

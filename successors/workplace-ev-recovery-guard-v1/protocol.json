@@ -1,0 +1,8 @@
+{
+  "study": "en05/workplace-ev-recovery-guard/1.0.0",
+  "parent_receipt_sha256": "b0a988916e6376abbe9431158f553e668d997ed2cf9b5a5c17b3af82fb9bd6e1",
+  "reserve_fractions": ["0", "1/20", "1/10", "1/5", "3/10", "1/2"],
+  "adaptation": "Select the fraction per site, rate, deadline scenario and cap placement using only earlier evaluated days, in order of fewest incomplete days, least unsupplied energy, most complete zero-event days and smallest fraction. Before any earlier evaluation use zero. Outcomes update the history after every policy has been scored for the current day.",
+  "guard": "Before 11:00, plan against the original post-event cap times one minus the chosen fraction, subject to relaxation up to the exact minimum recovery cap that can complete every visible request at full physical event power. Release any held capacity at 11:00, even without an arrival. Use the inherited true-caps fallback when visible requests are physically infeasible. A zero fraction exactly replays the prior event-aware controller.",
+  "scope": "Use the pinned original CSV, same admitted site-days, rates, walk-forward caps, four capacity placements, original and 15 minute earlier closures. Retain all fixed fractions and strictly prospective per-site history selections. Compare actual zero-event service gain or loss and recovered or newly incomplete service versus the inherited replanner. Only aggregate outputs survive. The evaluation reuses previously studied archived days."
+}

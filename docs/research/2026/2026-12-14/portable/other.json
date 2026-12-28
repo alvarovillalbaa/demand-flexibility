@@ -1,0 +1,71 @@
+[
+  {
+    "source": "successors/thermal-transition-admission-v1/results/replay-format-verification.json",
+    "original_sha256": "d74cd56f36773d51cb213261ed8b0f5f2b7701870643fdad17503df442bdf451",
+    "content": {
+      "FND": {
+        "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../research-contracts/src {python312} -m research_contracts validate successors/thermal-transition-admission-v1/results/admission.json.artifact.json --kind artifact --root successors/thermal-transition-admission-v1/results",
+        "errors": [],
+        "exit_code": 0,
+        "mode": "structure+semantics",
+        "payloads_checked": true,
+        "valid": true,
+        "validator_version": "0.1.0"
+      },
+      "admission_canonical_sha256": "0587999cc32761080291fdbbabe17c4b061f2cd616e5bba29b92e676b8ab992f",
+      "admission_id": "36080f8d387d116bcca7e50de7f94cc2b285aff13389ef36f651ffa53ff8c6e9",
+      "all_producer_cases_and_edges_retained_exactly": true,
+      "case_counts": {
+        "heating-cold": {
+          "attempted": 2352,
+          "refused": 204,
+          "valid": 2148
+        },
+        "heating-mild": {
+          "attempted": 2352,
+          "refused": 556,
+          "valid": 1796
+        },
+        "heating-warm": {
+          "attempted": 2352,
+          "refused": 900,
+          "valid": 1452
+        }
+      },
+      "checked_at_utc": "2026-11-16T23:50:37.349161Z",
+      "classification": "Read-only post-capture reference replay, format/integrity and retained-row verification; no new experiment",
+      "counts": {
+        "refused_edges": 1660,
+        "scheduled_cases": 3,
+        "scheduled_edges": 7056,
+        "scheduled_hours": 144,
+        "valid_edges": 5396,
+        "verified_edges": 7056,
+        "verified_hours": 144
+      },
+      "development_receipts_unchanged": 2,
+      "freeze_file_sha256": "35cbb7d16289389429ac8b95d570942361395aba204bb76ebae665794ada10b5",
+      "frozen_file_count": 7,
+      "git_diff_check": {
+        "exit_code": 0
+      },
+      "input_seal_canonical_sha256": "08da8e0ce9d638f3c76b20d57602eeb6fbd27283d0abe52473b6383b33418f6a",
+      "limits": "Graph arithmetic and input integrity only; root EN03 must still establish complete contiguous valid-edge paths, matched terminal stocks/temperature and every-quarter-hour electrical supply. Zero new empirical or independent confirmatory units.",
+      "local_date": "2026-11-17",
+      "python_reference": "3.12.14",
+      "reference_replay": {
+        "canonical_output_equal": true,
+        "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/thermal-transition-admission-v1/study.py replay --graph ../thermal-efficiency/successors/thermal-transition-graph-v1/results/graph.json --seal successors/thermal-transition-admission-v1/input-seal.json --seal-sha256 08da8e0ce9d638f3c76b20d57602eeb6fbd27283d0abe52473b6383b33418f6a --out successors/thermal-transition-admission-v1/results/admission.json",
+        "exit_code": 0
+      },
+      "retained_file_raw_sha256": {
+        "input-seal.json": "70398f70cf4daae73dfa251ba7a39965ec651bf022343bdfcfb8de6c13074963",
+        "results/admission.json": "934e7d074f9fa29bf32d0ba1d9c728e27f7173fbbc0d9050e04d964f1fd71ec2",
+        "results/admission.json.artifact.json": "b3d4911105a30e565cc76abca509ff1c7d5089b54c6f5cfd97bbff8d6d897958",
+        "results/first-capture.json": "7b1ccf81aa848b64b214429ed1db3c0ae108551d93f6dd2ee3a854e249fb512d",
+        "results/first-seal-capture.json": "992ef6e0f4180af9ca52f54ef3196afe14b3779fa1de67aa71bb798164960a32"
+      },
+      "schema": "en05-thermal-transition-admission-replay-verification/1.0.0"
+    }
+  }
+]

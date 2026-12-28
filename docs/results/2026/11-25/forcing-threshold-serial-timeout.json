@@ -1,0 +1,12 @@
+{
+  "status": "TIMEOUT",
+  "freeze_sha256": "a8ad61fce0feefe03ba0aff717c74aa6bc02440000805a0aa51ead91715cd64b",
+  "python": "/opt/homebrew/bin/python3.11",
+  "mode": "capture",
+  "recorded_attempt": "../../../../successors/forcing-threshold-v1/results/first-attempt.json",
+  "timeout_seconds": 600,
+  "study_written": false,
+  "audit_written": false,
+  "exception": "subprocess.TimeoutExpired",
+  "scientific_verdict": null
+}

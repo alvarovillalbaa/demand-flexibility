@@ -1,0 +1,14 @@
+{
+  "audited_site_days": 414,
+  "audited_source_rows": 3395,
+  "exact_event_minimum_checks": 9712,
+  "status": "PASS",
+  "status_totals": {
+    "individual_rate_infeasible": 3536,
+    "positive_event": 6008,
+    "shared_cap_infeasible": 2392,
+    "zero_event": 1312
+  },
+  "study_sha256": "dfd0d0a7297d32a0ad29508e568b2c2314fab5d2caec865fee37220d80f93a9d",
+  "whole_second_reserve_threshold_checks": 734
+}

@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "study": "en05/ev-thermal-rebound/1.0.0",
+  "scope": "Exact normalized periodic thermal proxy from held squared gross or signed net hourly power. Fixed schedules, authored thermal response and no physical temperature or network validation.",
+  "source": {
+    "frontier_receipt_sha256": "329c54a6716254e5fc4aeb474b518857cef5c863928839bd5b8fe1995af6984c",
+    "calendar_days": 366,
+    "charging_days": 73,
+    "power_boundaries": ["gross", "grid_net"],
+    "extensions_hours": [0, 2, 6]
+  },
+  "primary": {
+    "boundary": "gross",
+    "extension_h": 2,
+    "raised_some_retention": 9,
+    "first_capture_certified_nonincrease": 63,
+    "first_capture_unresolved": 1,
+    "combined_certified_nonincrease": 64,
+    "combined_unresolved_day_roles": 0,
+    "raised_with_no_higher_electrical_peak": 9,
+    "raised_at_three_quarters_gross": 5,
+    "raised_at_three_quarters_grid_net": 2,
+    "largest_gross_raise_at_three_quarters_kW2_rounded": 0.573
+  },
+  "checks": {
+    "frozen_files": 6,
+    "capture_python": "3.12.14",
+    "independently_verified_day_boundary_extension_proxies": 438,
+    "independent_dyadic_interval_audits": 1321,
+    "exact_periodic_anchor_audits": 2628,
+    "base_unresolved_interval_leaves": 76,
+    "base_unresolved_day_roles": 9,
+    "refinement": {
+      "version": "en05/ev-thermal-rebound/1.0.1-refinement",
+      "dominance_intervals_added": 15,
+      "new_day_role_nonincrease_certificates": 9,
+      "unclassified_day_roles_remaining": 0,
+      "unresolved_transition_intervals_in_already_classified_roles": 61,
+      "direct_translation_checked_against_dyadic_subdivision": true,
+      "gitless_replay_python": "3.11.16",
+      "gitless_export_files": 37,
+      "gitless_export_bytes": 16857631,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true
+    },
+    "base_gitless_replay": {
+      "python": "3.11.16",
+      "files": 32,
+      "bytes": 16844849,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 21,
+    "owner_native_verification": {
+      "scheduled_synthetic_outcomes": 1920,
+      "independent_decimal_asset_intervals": 774144,
+      "historical_receipt_sha256_preserved": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71"
+    },
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/ev-thermal-rebound-v1/freeze.json": "72987f110e8211589694fc250aacd8ce467bbedfb729c59117cb676b7e630edc",
+    "successors/ev-thermal-rebound-v1/results/first-attempt.json": "a1311f53b3984a78599b53ea0add4334f5721422f0a53607ea83f7100b3cbb5a",
+    "successors/ev-thermal-rebound-v1/results/study.json": "cce08be3f3a8489f17adfd6a9ed4ea3f380f06d644b30269cb20b13ea40b60fe",
+    "successors/ev-thermal-rebound-v1/refinement-freeze.json": "2d1c843e110b165a27051e9799791b99684893f9f45fc2e216e3d6f214e277ca",
+    "successors/ev-thermal-rebound-v1/results/refinement-first-attempt.json": "d2a2d16051d6ef22fae4a3426ade20dd87c1661888376077ef1d54729fcc848f",
+    "successors/ev-thermal-rebound-v1/results/refinement.json": "76b758c301352f0ec5d7b222d6141e4444708f6254c5a0b44b0680d8b01df43e",
+    "docs/results/2026/11-26/ev-thermal-rebound-findings.md": "4318abf28e5023c0009963634ca91c46e2d0ee32092e96faee4245c7eec00baf"
+  }
+}

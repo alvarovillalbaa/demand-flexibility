@@ -1,0 +1,68 @@
+{
+  "study": "en05/ev-thermal-retention/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "12854c1a357f94dc1a3b041fab4f91043648d9ba08549b78a0f3cd991cf8bb1c",
+  "source": {
+    "dataset": "https://data.open-power-system-data.org/household_data/2020-04-15",
+    "producer_repository": "energy-orchestration",
+    "producer_hourly_sha256": "15956440b27465686eae2abf5895cbc3dab80f934a891bcb2f4f944428e97d60",
+    "source_hour_tape_sha256": "5a1e8748e611d575acdf3b9ddd988804ae953eed0b0274fb040a7ece2fc0062e",
+    "seven_anchor_guard_receipt_sha256": "4cf3e8515a4e2d95273b7d0a2992706c2a5af66552b362f6f5df88683ea064ca",
+    "calendar_days": 366,
+    "complete_days": 95,
+    "analyzed_charging_days": 73,
+    "complete_runs": 20,
+    "retention_interval": ["0", "1"]
+  },
+  "primary": {
+    "parent_partial": {
+      "closing_refuted_days": 6,
+      "peak_refuted_days": 4,
+      "all_peak_refutations_on_later_days_with_unchanged_local_charging": true,
+      "first_closing_refutation": {"day": "2016-03-09", "boundary": "grid_net", "retention": "3/8", "delta_kW2_exact": "35316744243662730969/439804651110400000000000"},
+      "mean_event_reduction_W_rounded": 6.559
+    },
+    "parent_whole_certified_days": 95,
+    "repaired_certified_days": 95,
+    "repaired_positive_event_reduction_days": 2,
+    "repaired_mean_event_reduction_kW_exact": "3769/1825000",
+    "repaired_fraction_of_reference_benefit_exact": "3769/132875",
+    "repaired_exact_maximum_fraction_steps": {"2016-03-09": 234, "2016-08-13": 0, "2016-08-30": 1000},
+    "unresolved_reported_day_roles": 0
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "exact_meter_projection_redecode": true,
+    "independent_closing_sign_cells": 15,
+    "independent_candidate_hour_and_opening_faces": 2750,
+    "exact_positive_closing_witnesses_including_next_trials": 13,
+    "exact_positive_peak_witnesses": 7,
+    "changed_schedule_electrical_service_checks": 6,
+    "gitless_replay_python": "3.11.16",
+    "gitless_audit_python": "3.12.14",
+    "read_set_files": 86,
+    "read_set_logical_bytes": 19543010,
+    "read_set_sha256": "ca131479d6249b7e292290c36bcf3cb59db5665af52554ac964d503e170b83e8",
+    "both_read_sets_hash_verified": true,
+    "byte_exact_study_and_exclusive_marker": true,
+    "denial_probes": ["socket creation", "DNS", "original workspace read", "file write", "directory creation"],
+    "isolated_tamper_refusals": ["wrong freeze pin", "changed continuum source", "changed parent guard", "changed exclusive marker", "incorrect counterexample"],
+    "operator_units": 21,
+    "new_method_units_per_python": 5,
+    "workspace_units": 18,
+    "git_diff_check": "PASS",
+    "native_baseline": {
+      "scheduled_synthetic_outcomes": 1920,
+      "independent_decimal_asset_intervals": 774144,
+      "maximum_normalized_decimal_residual": 2.32e-14,
+      "preserved_historical_verification_receipt_sha256": "4494e68bf87d5cf3f7d5d495aeeeb083a66e3c0b09f3b2b99163621afb610a71"
+    }
+  },
+  "files_sha256": {
+    "successors/ev-thermal-retention-v1/freeze.json": "12854c1a357f94dc1a3b041fab4f91043648d9ba08549b78a0f3cd991cf8bb1c",
+    "successors/ev-thermal-retention-v1/results/first-attempt.json": "38100400d3d6530ebcdadc607a9e44a8ea5dc6572e5457dfd06c56cb36fbbdef",
+    "successors/ev-thermal-retention-v1/results/study.json": "d032d7f182376eb6e301c8c721add213cb2af0af70acf93cf21cfca6c81c2aa8",
+    "docs/results/2026/11-26/ev-thermal-retention-findings.md": "de7c19f0db2a5320beabdbe33dc8a43851eec30deae468f6329998aa343864bb"
+  },
+  "scope": "Exact sign and peak comparison of a squared-power proxy at fixed unknown retention within each complete run. The repair changes only the partial schedule fractions selected by the parent. Transformer metrology, variable retention, a wider schedule search and an independent site remain open."
+}

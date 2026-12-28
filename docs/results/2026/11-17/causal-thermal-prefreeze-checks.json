@@ -1,0 +1,85 @@
+{
+  "schema": "en05-causal-thermal-prefreeze-checks/1.0.0",
+  "status": "PASS_AUTHORED_CHECKS_BEFORE_MAIN",
+  "core_sha256": "4de545254555953eda8eb9920efb239f045d59c88f0920173d854f1a8b9a3352",
+  "tests_sha256": "97cf81612563516b44e388bf74922cdc4f3984553793d2bbc53e43aff6c9b2cb",
+  "driver_sha256": "4e32f456e08d1006bdae3db6e731ad0d9c65d86a90eb0d942033eeccd098beab",
+  "independent_sha256": "4e434c6f655204f21da90767a13b6a317a8135fb0b9db2da10ac33528629535e",
+  "checks_per_runtime": {
+    "core": 22,
+    "driver_mocks": 14,
+    "independent_selfchecks": 27,
+    "external_authored_adapter": 7601,
+    "external_compact_metadata": 6489,
+    "external_typed_metadata": 272
+  },
+  "runtimes": [
+    "Python3.12.14",
+    "Python3.11.16"
+  ],
+  "command_results": [
+    {
+      "name": "core_312",
+      "chunk_id": "fc9de8",
+      "wall_time_seconds": 0.132575125,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.129s\n\nOK\n",
+      "command_template": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/causal-thermal-admission-v1 EXISTING_PYTHON -B -m unittest discover -s successors/causal-thermal-admission-v1/tests"
+    },
+    {
+      "name": "core_311",
+      "chunk_id": "76d68b",
+      "wall_time_seconds": 0.205040666,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.147s\n\nOK\n",
+      "command_template": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/causal-thermal-admission-v1 PYTHON3_11 -B -m unittest discover -s successors/causal-thermal-admission-v1/tests"
+    },
+    {
+      "name": "driver_312",
+      "chunk_id": "2f5850",
+      "wall_time_seconds": 0.000010708,
+      "exit_code": 0,
+      "original_token_count": 50,
+      "output": "{\"authored_checks\": 14, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"T2 mock-driver, retained denominators/parity, confinement and deterministic-gzip checks only\", \"status\": \"PASS\"}\n",
+      "command_template": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B successors/causal-thermal-admission-v1/study.py --self-test"
+    },
+    {
+      "name": "driver_311",
+      "chunk_id": "ae4243",
+      "wall_time_seconds": 0.000006875,
+      "exit_code": 0,
+      "original_token_count": 50,
+      "output": "{\"authored_checks\": 14, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"T2 mock-driver, retained denominators/parity, confinement and deterministic-gzip checks only\", \"status\": \"PASS\"}\n",
+      "command_template": "PYTHONDONTWRITEBYTECODE=1 PYTHON3_11 -B successors/causal-thermal-admission-v1/study.py --self-test"
+    },
+    {
+      "name": "checker_312",
+      "chunk_id": "da5374",
+      "wall_time_seconds": 0.000014209,
+      "exit_code": 0,
+      "original_token_count": 36,
+      "output": "{\"Taylor_terms\": 60, \"authored_checks\": 27, \"precision\": 130, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"status\": \"PASS\"}\n",
+      "command_template": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B successors/causal-thermal-admission-v1/independent_check.py --self-test"
+    },
+    {
+      "name": "checker_311",
+      "chunk_id": "eae11a",
+      "wall_time_seconds": 0.000007541,
+      "exit_code": 0,
+      "original_token_count": 36,
+      "output": "{\"Taylor_terms\": 60, \"authored_checks\": 27, \"precision\": 130, \"registered_cases_solved\": 0, \"registered_matrix_read\": false, \"status\": \"PASS\"}\n",
+      "command_template": "PYTHONDONTWRITEBYTECODE=1 PYTHON3_11 -B successors/causal-thermal-admission-v1/independent_check.py --self-test"
+    }
+  ],
+  "external_exact_commands_receipt": "causal-thermal-independent-development-v1.0.2.json",
+  "external_receipt_sha256": "e564be44ee49e51475f0ccc800e2d600bc51defaf5a5b250239114db0a44f3f7",
+  "peer_receipt": "causal-thermal-prefreeze-peer-review.json",
+  "peer_receipt_sha256": "a2d131ce2ad1f56933d033718c3a5bc71d048ed21598af229149dc48e2c84b53",
+  "limits": [
+    "Authored fixtures and source-byte intake only; no registered72case solve.",
+    "Preserve earlier diagnostic/role review observations and their limits; do not convert them into a main study result.",
+    "Command templates use runtime aliases; no installation or new environment was performed."
+  ]
+}

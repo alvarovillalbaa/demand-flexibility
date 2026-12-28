@@ -1,0 +1,25 @@
+{
+  "schema": "research-source-access/1.0.0",
+  "study_id": "EN05-finite-thermal-policy-v1",
+  "accessed_date": "2026-11-17",
+  "sources": [
+    {
+      "url": "https://isa-afp.org/entries/Hermite_Lindemann.html",
+      "author": "Manuel Eberl",
+      "published_date": "2021-03-03",
+      "inspected": "Entry abstract and direct corollaries, including transcendence of exp(z) for nonzero algebraic z.",
+      "local_proof_build": false,
+      "downloaded_paper_or_dataset": false
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.14352v2",
+      "author": "Sever Angel Popescu",
+      "version_date": "2023-09-17",
+      "inspected": "Author abstract and version metadata only; exponential independence theorem statement.",
+      "full_paper_read": false,
+      "downloaded_paper_or_dataset": false
+    }
+  ],
+  "application": "Our fixed RC rational-command polynomial derivation uses the stated transcendence corollary. It is not a formal proof build or formal software verification.",
+  "physical_measurements": 0
+}

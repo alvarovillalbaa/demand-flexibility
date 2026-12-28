@@ -1,0 +1,21 @@
+{
+  "archive": "successors/complete-analysis-v1/history/1.0.0/source-evidence.tar.gz",
+  "archived_at_utc": "2026-11-16T19:54:34.122066+00:00",
+  "bytes": 12774,
+  "compared_byte_for_byte_before_correction": true,
+  "correction_reason": "Move existing no-intervention consistency checks to every registered case/stress before whole-matrix inference.",
+  "members_sha256": {
+    "docs/results/2026/11-16/complete-analysis-v1-initial.json": "852677b4d305c94c38172f536061312f687712e1517358e0e1ff6eeeb718d664",
+    "successors/complete-analysis-v1/audit.py": "e75340a7a943fd9f80ad66044615306dc7a8b01d982db816195d40b9cd2e3c64",
+    "successors/complete-analysis-v1/freeze.json": "39cbab4f6865924ed8541a9cfef2bcb066536cebdfd30389a068b21b304784dd",
+    "successors/complete-analysis-v1/protocol.json": "e368f1eca8dd529c62315212a7ca9b79db7ad235e2ccc39497e87224c4abdb89",
+    "successors/complete-analysis-v1/results/corrected-mutations.json": "6f5623f93326a65c470742a4502a3d818ee6365e446f1cbc2778fe61655f6194",
+    "successors/complete-analysis-v1/results/intact-analysis.json": "e3c845e7b0b77610f9e5ff811b54bc068fd7b18d26e598c5dcdf633fb38ca4dc",
+    "successors/complete-analysis-v1/results/legacy-counterexamples.json": "3343964fd29ad449118cdc6fc34497b79d7323db416a02d48360a5c1b3881716",
+    "successors/complete-analysis-v1/results/review-gap.json": "ee57f9406f4ae4555e2d5cb2d8fd701b6f49ad8de57a5b5f0a70e669fb326ac6",
+    "successors/complete-analysis-v1/src/complete_flex_analysis_v1.py": "b74b5dbc32b375277af780e736ecd22367d9ca2ea5aab2ea6e62cd2ac42be4cf",
+    "successors/complete-analysis-v1/tests/test_primary_analysis.py": "b44bb44d27dead6f7da3f3de66e4f4c1c433038218a22e9634470b2a2b1c15ff"
+  },
+  "schema_version": "en05-complete-analysis/1.0.0",
+  "sha256": "e82b0ce83b156589ba0b899cf8823595bb89a5705745bdc72cb51d99f12287de"
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.12/bin/python3.12",
+    "successors/thermal-transition-admission-v1/study.py",
+    "run",
+    "--graph",
+    "../thermal-efficiency/successors/thermal-transition-graph-v1/results/graph.json",
+    "--seal",
+    "successors/thermal-transition-admission-v1/input-seal.json",
+    "--seal-sha256",
+    "08da8e0ce9d638f3c76b20d57602eeb6fbd27283d0abe52473b6383b33418f6a",
+    "--out",
+    "successors/thermal-transition-admission-v1/results/admission.json"
+  ],
+  "exit_code": 0,
+  "finished_at_utc": "2026-11-16T23:49:17.816786Z",
+  "freeze_file_sha256": "35cbb7d16289389429ac8b95d570942361395aba204bb76ebae665794ada10b5",
+  "input_seal_canonical_sha256": "08da8e0ce9d638f3c76b20d57602eeb6fbd27283d0abe52473b6383b33418f6a",
+  "local_date": "2026-11-17",
+  "phase": "first-registered-independent-graph-admission",
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "started_at_utc": "2026-11-16T23:49:17.123804Z",
+  "stderr": "",
+  "stdout": "{\"admission_status\": \"admitted\", \"counts\": {\"scheduled_cases\": 3, \"scheduled_hours\": 144, \"scheduled_edges\": 7056, \"verified_hours\": 144, \"verified_edges\": 7056, \"valid_edges\": 5396, \"refused_edges\": 1660}, \"issues\": [], \"admission_id\": \"36080f8d387d116bcca7e50de7f94cc2b285aff13389ef36f651ffa53ff8c6e9\"}\n"
+}

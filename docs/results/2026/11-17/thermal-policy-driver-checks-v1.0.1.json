@@ -1,0 +1,75 @@
+{
+  "absolute_serialization_failure": "Retain an exclusive small capture-failure diagnostic and explicitly state that full trace data was not retained; do not claim scientific success.",
+  "capture_claim_exists": false,
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B demand-flexibility/successors/finite-thermal-policy-v1/study.py --self-test",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:22:08.638655+00:00",
+      "logs_truncated": false,
+      "name": "authored_driver_selftest_3_12",
+      "started_at": "2026-11-17T06:22:05.694230+00:00",
+      "stderr": "",
+      "stdin_python": null,
+      "stdout": "{\"authored_checks\": 16, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"Mock 576-slot retention, exact pair deltas, trace codec and bounded serialization only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON_3_11 -B demand-flexibility/successors/finite-thermal-policy-v1/study.py --self-test",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:22:08.981935+00:00",
+      "logs_truncated": false,
+      "name": "authored_driver_selftest_3_11",
+      "started_at": "2026-11-17T06:22:05.694285+00:00",
+      "stderr": "",
+      "stdin_python": null,
+      "stdout": "{\"authored_checks\": 16, \"model_calls\": 0, \"registered_matrix_read\": false, \"scope\": \"Mock 576-slot retention, exact pair deltas, trace codec and bounded serialization only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B -",
+      "exit_code": 0,
+      "finished_at": "2026-11-17T06:22:06.030211+00:00",
+      "logs_truncated": false,
+      "name": "read_only_parent_intake_and_prospective_protocol",
+      "started_at": "2026-11-17T06:22:05.694371+00:00",
+      "stderr": "",
+      "stdin_python": "from pathlib import Path\nimport importlib.util,json,hashlib\np=Path('demand-flexibility/successors/finite-thermal-policy-v1/study.py');s=importlib.util.spec_from_file_location('finite_driver_readonly_intake',p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m)\nraw=(p.parent/'source-contract.json').read_bytes();contract=m.strict_json(raw);parents=m.source_inputs(Path('.'),contract)\nprotocol=m.strict_json((p.parent/'protocol.json').read_bytes())\nslots=[{'case_id':parent+':'+path+':'+arm,'parent_case_id':parent,'path':path,'arm':arm} for parent in parents for path in m.PATHS for arm in m.ARMS]\nmatrix={'schema':'en05-finite-thermal-policy-matrix/1.0.0','study_id':m.STUDY_ID,'source_contract_sha256':m.sha(raw),'cases':slots}\nm.matrix_shape(raw,matrix,protocol,parents)\nprint(json.dumps({'status':'PASS','parent_raw_pins':len(contract['workspace_files_sha256']),'parent_wrapper_digests':len(parents),'source_negatives':sum(r['status']=='full_cap_infeasible' for r in parents.values()),'authored_prospective_slot_shape':len(slots),'new_matrix_file_read':False,'new_core_imported':False,'model_calls':0,'source_contract_sha256':m.sha(raw),'protocol_sha256':m.sha((p.parent/'protocol.json').read_bytes())},sort_keys=True))\n",
+      "stdout": "{\"authored_prospective_slot_shape\": 576, \"model_calls\": 0, \"new_core_imported\": false, \"new_matrix_file_read\": false, \"parent_raw_pins\": 25, \"parent_wrapper_digests\": 72, \"protocol_sha256\": \"8e9b0afb9f9c9e014adf42d4e66170246121ac59e7d6c5d3848c3e247d515eff\", \"source_contract_sha256\": \"0fabf6aac25673a7d5b3ba9c9e52e17839c99101fe0f66244709f8741418da6c\", \"source_negatives\": 6, \"status\": \"PASS\"}\n"
+    }
+  ],
+  "correction": "Pre-freeze review: diagnostic-only failed/interrupted capture cannot automatically restart execution during --check. The immutable exclusive claim remains the at-most-one capture boundary. No registered outcomes exist.",
+  "driver": {
+    "bytes": 39169,
+    "path": "demand-flexibility/successors/finite-thermal-policy-v1/study.py",
+    "sha256": "faaa3859e7a46160ec4a2fbb1cbcce54fc4c1b8eff5e92e025564fc787adadaf"
+  },
+  "first_result_exists": false,
+  "limits": [
+    "The separate one-case authored192quarter physics probe does not supply registered576slot outcomes or physical evidence.",
+    "Point pair deltas are descriptive. Exact outward interval differences carry mathematical signs; strict service and numerical support remain separate.",
+    "Neither energy optimization nor true equipment efficiency, availability, telemetry authenticity or operating authority is established."
+  ],
+  "previous_checks": {
+    "path": "demand-flexibility/docs/results/2026/11-17/thermal-policy-driver-checks.json",
+    "sha256": "4b08a77a5b818143f3c8fd4d35d04752536159831d8b10a777b629b5567abfca"
+  },
+  "recorded_at": "2026-11-17T06:22:09.008528+00:00",
+  "registered_capture_status": "PENDING_STORAGE_RESERVE",
+  "registered_matrix_read": false,
+  "registered_source_model_executed": false,
+  "schema": "en05-finite-thermal-driver-checks/1.0.1",
+  "scope": "Final authored mock576slot/288pair/gates/trace/atomicclaim/no-restart checks and data-only25pin/72wrapper parent intake. No registered finite execution.",
+  "started_at": "2026-11-17T06:22:05.693651+00:00",
+  "static": {
+    "AST": "PASS",
+    "git_diff_exit_code": 0,
+    "git_diff_stderr": "",
+    "git_diff_stdout": "",
+    "whitespace": "PASS"
+  },
+  "status": "PASS",
+  "targets": {
+    "absolute_decoded_bytes": 1073741824,
+    "compressed_bytes": 33554432,
+    "decoded_bytes": 536870912
+  }
+}

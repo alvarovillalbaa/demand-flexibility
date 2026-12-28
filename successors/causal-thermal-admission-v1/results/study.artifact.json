@@ -1,0 +1,37 @@
+{
+  "artifact_id": "EN-05:e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432",
+  "artifact_type": "CausalThermalAdmissionStudyGzip",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "The payload digest covers raw compressed study.json.gz bytes. This helper does not decompress, replay or numerically validate the study.",
+    "Freeze, study, independent-report, source-contract, matrix and protocol raw digests are checked separately against caller-supplied pins. FND-01 itself verifies the primary payload locator, not digest-only source_refs.",
+    "The thirteen-parent-file closure and physical/control identities are checked separately by the sealed study driver and independent checker; this helper does not traverse or admit that closure.",
+    "The registered variants are alternative contracts for one hypothetical physical control, not additive scalar capacity. This envelope grants neither domain admission nor actuator authority.",
+    "Authored numerical certificates do not establish physical equipment validation, statistical availability, empirical confirmation, finite execution, energy savings or optimality.",
+    "Hashes do not authenticate authorship, data rights, registration chronology or trusted storage-owner rewrites. No installation or source-export proof is supplied."
+  ],
+  "payload_path": "study.json.gz",
+  "payload_schema": "en05-causal-thermal-study/1.0.0",
+  "payload_sha256": "e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432",
+  "producer_version": "en05-causal-thermal-study/1.0.0",
+  "project_id": "EN-05",
+  "provenance": {
+    "created_at": "2026-11-17T05:20:17.400511Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+    "source_refs": [
+      "freeze.json SHA256 9296bae42e53727c6ee7a79c363693ddc78645113c240fe4f0f60ca8bb543a38",
+      "results/study.json.gz SHA256 e1a1ff0d347173270625390d969523db69ab1b50f25ff4fba07bc84b95da5432",
+      "results/independent.json SHA256 3098f82e51fb84db4927d5c96409c0678eace745cd9b495e05e06b53ac9cc2d7",
+      "source-contract.json SHA256 92fcae987e0fef64493245c6a7d01534b3c8638a0c58ccbb4ff1392325b96ed4",
+      "matrix.json SHA256 4555cbd14a2efb788db73f0d35fa0ef77307fdc8cbf112df105424936bda0e3d",
+      "protocol.json SHA256 cfdd02a599320c52d74e3cc09c35237bb3545ba312a8dfc0b54964353a1f7549"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "power": "kW",
+    "temperature": "degC",
+    "time": "h"
+  }
+}
