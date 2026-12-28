@@ -9,6 +9,9 @@ Last updated: 2026-12-04
 EN-05: offline, service-constrained demand-flexibility SDK and synthetic
 counterfactual benchmark. Python 3.11+; standard library only.
 
+Use the [portable export launcher](tools/README.md) to replay archived
+verification commands on systems with a different temporary directory.
+
 Reserving hours 0–21 matches all 24 hours with two backup
 outages, including the exact opening-stock sets. Allowing
 separated outages costs one guaranteed restricted hour in
