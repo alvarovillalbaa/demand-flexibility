@@ -2,13 +2,13 @@
 
 ## Study inputs
 
-The [original specification](docs/sources/EN-05-demand-flexibility.md) records the proposed scope. Use the [current research unit](docs/research/demand-flexibility/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/EN-05-demand-flexibility.md) records the proposed scope. Use the [current research unit](docs/research/demand-flexibility/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [03-execution-plan.md](docs/sources/03-execution-plan.md)
-- [archive-provenance.json](docs/sources/archive-provenance.json)
-- [references.md](docs/sources/references.md)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
+- [archive-provenance.json](docs/provenance/archive-provenance.json)
+- [Original source notes](docs/provenance/source-notes.md)
 
 ## Publication evidence
 
@@ -35,3 +35,7 @@ These entries locate review copies in the published JSON. Match the source field
 - Source `docs/results/2026/11-24/partial-forcing-verification.json`
 - [Portable record](docs/results/2026/12-14/portable/11-24.json)
 - Original SHA-256 `d6dff061ba6be7ff60b37090b48242b6bc660a18111a24e62555ff98abae0919`
+
+## Frozen evidence
+
+The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/demand-flexibility/tree/fa9805bf95cafe107533d71bb15cee450bd970af).

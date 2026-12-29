@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/EN-05-demand-flexibility.md). Apparent flexibility may shrink once deferred service is restored.
+Working interpretation of the [study scope](../../../docs/provenance/EN-05-demand-flexibility.md). Apparent flexibility may shrink once deferred service is restored.
 
 ## Reasoning
 

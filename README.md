@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 Last updated: 2026-12-04
 
 EN-05: offline, service-constrained demand-flexibility SDK and synthetic
@@ -396,7 +398,7 @@ PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 PYTHONPATH=src python3.12 scripts/verify.py
 ```
 
-Start with the [source specification](docs/sources/EN-05-demand-flexibility.md),
+Start with the [source specification](docs/provenance/EN-05-demand-flexibility.md),
 [model and accounting boundary](docs/references/model.md),
 [commands](docs/references/commands.md), and [thesis](reports/thesis.md).
 The public JSON interfaces are `estimate`, `compose`, `schedule` and `verify`.
