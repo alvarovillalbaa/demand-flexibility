@@ -2,13 +2,13 @@
 
 ## Study inputs
 
-The [original specification](docs/provenance/EN-05-demand-flexibility.md) records the proposed scope. Use the [current research unit](docs/research/demand-flexibility/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/sources/EN-05-demand-flexibility.md) records the proposed scope. Use the [current research unit](docs/research/demand-flexibility/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/provenance/01-research-method.md)
-- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
-- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
-- [archive-provenance.json](docs/provenance/archive-provenance.json)
-- [Original source notes](docs/provenance/source-notes.md)
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [03-execution-plan.md](docs/sources/03-execution-plan.md)
+- [archive-provenance.json](docs/sources/archive-provenance.json)
+- [Original source notes](docs/sources/references.md)
 
 ## Publication evidence
 
