@@ -1,0 +1,68 @@
+{
+  "consumers": {
+    "AGENTS.md": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json",
+      "successors/rational-recovery-v1/source-binding.json"
+    ],
+    "docs/sources/01-research-method.md": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json"
+    ],
+    "docs/sources/02-interface-contracts.md": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json"
+    ],
+    "docs/sources/03-execution-plan.md": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json"
+    ],
+    "docs/sources/EN-05-demand-flexibility.md": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json",
+      "successors/rational-recovery-v1/source-binding.json"
+    ],
+    "docs/sources/archive-provenance.json": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json"
+    ],
+    "docs/sources/references.md": [
+      "successors/lattice-feedback-v1/source-binding.json",
+      "successors/lattice-hold-v1/source-binding.json",
+      "successors/noisy-forcing-v1/source-binding.json",
+      "successors/partial-forcing-v1/source-binding.json"
+    ]
+  },
+  "locations": {
+    "AGENTS.md": "successors/source-layout-v2/originals/AGENTS.md.snapshot",
+    "README.md": "successors/source-layout-v2/originals/README.md.snapshot",
+    "docs/research/2026/2026-12-14/additional-review.md": "docs/results/2026/12-14/additional-review.md",
+    "docs/research/2026/2026-12-14/portable/11-17.json": "docs/results/2026/12-14/portable/11-17.json",
+    "docs/research/2026/2026-12-14/portable/11-19.json": "docs/results/2026/12-14/portable/11-19.json",
+    "docs/research/2026/2026-12-14/portable/11-21.json": "docs/results/2026/12-14/portable/11-21.json",
+    "docs/research/2026/2026-12-14/portable/11-24.json": "docs/results/2026/12-14/portable/11-24.json",
+    "docs/research/2026/2026-12-14/portable/11-25.json": "docs/results/2026/12-14/portable/11-25.json",
+    "docs/research/2026/2026-12-14/portable/README.md": "docs/results/2026/12-14/portable/README.md",
+    "docs/research/2026/2026-12-14/portable/other.json": "docs/results/2026/12-14/portable/other.json",
+    "docs/research/2026/2026-12-14/publication.json": "docs/results/2026/12-14/publication.json",
+    "docs/sources/01-research-method.md": "docs/provenance/01-research-method.md",
+    "docs/sources/02-interface-contracts.md": "docs/provenance/02-interface-contracts.md",
+    "docs/sources/03-execution-plan.md": "docs/provenance/03-execution-plan.md",
+    "docs/sources/EN-05-demand-flexibility.md": "docs/provenance/EN-05-demand-flexibility.md",
+    "docs/sources/archive-provenance.json": "docs/provenance/archive-provenance.json",
+    "docs/sources/references.md": "docs/provenance/source-notes.md"
+  },
+  "symlinks": {}
+}

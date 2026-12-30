@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
-Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
 
 Last updated: 2026-12-04
 
@@ -398,7 +398,7 @@ PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 PYTHONPATH=src python3.12 scripts/verify.py
 ```
 
-Start with the [source specification](docs/sources/EN-05-demand-flexibility.md),
+Start with the [source specification](docs/provenance/EN-05-demand-flexibility.md),
 [model and accounting boundary](docs/references/model.md),
 [commands](docs/references/commands.md), and [thesis](reports/thesis.md).
 The public JSON interfaces are `estimate`, `compose`, `schedule` and `verify`.
