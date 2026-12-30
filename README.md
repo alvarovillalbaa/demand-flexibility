@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 Last updated: 2026-12-04
 
 EN-05: offline, service-constrained demand-flexibility SDK and synthetic
@@ -324,7 +326,7 @@ The [bounded-report successor](successors/noisy-forcing-v1/README.md) retains al
 original electrical cap and fifteen use the 13 kW comparison. The two
 channels have identical audited sets at both tested error levels.
 [Findings](docs/results/2026/11-24/noisy-forcing-findings.md) ·
-[Verification](docs/results/2026/11-24/noisy-forcing-verification.json)
+[Verification](SOURCES.md#noisy-forcing-verification)
 
 The [partial forcing successor](successors/partial-forcing-v1/README.md)
 tests reading just outdoor temperature or just internal gain during
@@ -332,7 +334,7 @@ previously committed quarters. Either signal certifies 25 previously
 obstructed roles, including ten at their original cap and fifteen at
 13 kW. Both signals produce the same audited sets on this cohort.
 [Findings](docs/results/2026/11-24/partial-forcing-findings.md) ·
-[Verification](docs/results/2026/11-24/partial-forcing-verification.json)
+[Verification](SOURCES.md#partial-forcing-verification)
 
 The [lattice-feedback successor](successors/lattice-feedback-v1/README.md)
 now certifies 97 roles at their original event cap and 183 at the 13 kW reference
@@ -340,7 +342,7 @@ budget per state decoder, retaining all 576 roles and both decoder variants.
 The [findings](docs/results/2026/11-21/lattice-feedback-findings.md) separate
 constructive policies, ideal-lattice obstructions and parent-role absences.
 Both complete runtime replays, independent audit and artifact checks pass;
-the [verification receipt](docs/results/2026/11-21/lattice-feedback-verification.json)
+the [verification receipt](SOURCES.md#lattice-feedback-verification)
 records preservation and proof limits. No physical delivery or energy saving
 is established; the older sampled finite-policy capture remains deferred.
 
@@ -396,7 +398,7 @@ PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 PYTHONPATH=src python3.12 scripts/verify.py
 ```
 
-Start with the [source specification](docs/sources/EN-05-demand-flexibility.md),
+Start with the [source specification](docs/provenance/EN-05-demand-flexibility.md),
 [model and accounting boundary](docs/references/model.md),
 [commands](docs/references/commands.md), and [thesis](reports/thesis.md).
 The public JSON interfaces are `estimate`, `compose`, `schedule` and `verify`.
@@ -418,3 +420,5 @@ can still prevent service completion. Correlation-aware calibration remains
 inconclusive under the declared paired uncertainty test.
 No real customer control, market qualification or capacity guarantee is implied.
 No code redistribution license is assigned.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
